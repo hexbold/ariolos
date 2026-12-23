@@ -1,0 +1,29 @@
+[package]
+name = "ariolos-engrave"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Music engraver for strict Ariolos notation: SVG, PDF and a scene dump"
+
+
+[dependencies]
+# The parser's lexer: tokens of post-events, tuplets and verses for source positions (`src/source.rs`).
+ariolos-lex = { path = "../ariolos-lex" }
+ariolos-score = { path = "../ariolos-score" }
+# Font parsing and glyph outlines; no dependencies. MIT OR Apache-2.0. `glyph-names`: Emmentaler
+# glyphs are found by name (`Face::glyph_index_by_name`); `opentype-layout`: the text font's
+# GPOS pair kerning (`src/text.rs`), no extra dependencies.
+ttf-parser = { version = "=0.25.1", default-features = false, features = ["std", "glyph-names", "opentype-layout"] }
+# PDF writing. MIT OR Apache-2.0.
+pdf-writer = "=0.15.0"
+# Subsets of the text font for embedding in PDF (CFF kept CID-keyed, CID = new glyph id).
+# MIT OR Apache-2.0; released 2026-06-04 (crates.io). Without the default `variable-fonts`
+# feature its only dependency is rustc-hash 2.1.3 (Apache-2.0 OR MIT, released 2026-07-02).
+subsetter = { version = "=0.2.6", default-features = false }
+# SMuFL metadata (Bravura.json). MIT OR Apache-2.0; the versions ariolos-score pins.
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = { version = "=1.0.150", features = ["float_roundtrip"] }
+
+[dev-dependencies]
+# Test images of our SVG only. Apache-2.0 OR MIT (tiny-skia inside: BSD-3-Clause).
+resvg = { version = "=0.48.1", default-features = false }

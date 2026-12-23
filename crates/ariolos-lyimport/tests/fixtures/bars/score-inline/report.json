@@ -1,0 +1,35 @@
+[
+  {
+    "bars": [],
+    "code": "ly.assembly_named",
+    "count": 3,
+    "details": [
+      "violin",
+      "viola",
+      "cello"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 6,
+    "details": [
+      "violin",
+      "viola",
+      "cello"
+    ]
+  },
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.heads_added",
+    "count": 2,
+    "details": [
+      "\\bar"
+    ]
+  }
+]

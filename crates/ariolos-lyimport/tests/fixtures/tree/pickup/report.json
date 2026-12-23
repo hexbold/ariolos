@@ -1,0 +1,13 @@
+[
+  {
+    "bars": [
+      "0"
+    ],
+    "code": "ly.pickup",
+    "count": 2,
+    "details": [
+      "upperPickup",
+      "lowerPickup"
+    ]
+  }
+]

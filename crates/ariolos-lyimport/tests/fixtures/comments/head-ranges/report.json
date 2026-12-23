@@ -1,0 +1,16 @@
+[
+  {
+    "bars": [],
+    "code": "ly.bar_header",
+    "count": 4,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.heads_ordered",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  }
+]

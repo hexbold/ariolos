@@ -1,0 +1,26 @@
+[
+  {
+    "bars": [
+      "3",
+      "4"
+    ],
+    "code": "ly.relabelled",
+    "count": 2,
+    "details": [
+      "gtr.1>3",
+      "gtr.2>4"
+    ]
+  },
+  {
+    "bars": [
+      "3",
+      "4"
+    ],
+    "code": "ly.unfolded",
+    "count": 2,
+    "details": [
+      "gtr.1",
+      "gtr.2"
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+[package]
+name = "ariolos-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "The score display setting and the error codes shared by the Ariolos commands"
+
+[dependencies]
+serde_json.workspace = true

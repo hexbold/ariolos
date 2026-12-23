@@ -1,0 +1,39 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.bar_header",
+    "count": 2,
+    "details": []
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_moved",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.reordered",
+    "count": 2,
+    "details": [
+      "brass.1",
+      "brass.2"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.stream_banner",
+    "count": 1,
+    "details": [
+      "brass"
+    ]
+  }
+]

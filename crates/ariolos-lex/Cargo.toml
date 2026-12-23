@@ -1,0 +1,12 @@
+[package]
+name = "ariolos-lex"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "LilyPond lexer for the Ariolos score model"
+
+[lib]
+path = "src/lib.rs"
+
+[dev-dependencies]
+serde_json = "=1.0.150"

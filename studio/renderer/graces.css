@@ -1,0 +1,55 @@
+#modal.graceDialog{width:min(616px,94vw)}
+.graceDialog #dialogBody,.graceForm{grid-template-columns:minmax(0,1fr)}
+.graceForm{display:grid;gap:8px;font-variant-numeric:tabular-nums}
+.graceForm button{font-size:14px;min-height:34px;padding:6px 9px}
+.graceForm>.label,.graceHeader{margin-top:7px}
+.graceStyles,.graceSteps,.graceAlters,.graceValues,.graceDots{display:grid;gap:5px}
+.graceForm [aria-pressed]{min-width:0;padding:5px 3px;border:1px solid var(--line);line-height:1.2}
+.graceForm [aria-pressed=true],.graceForm [aria-pressed=true]:hover{
+  background:var(--pale);color:var(--deep);border-color:var(--deep)
+}
+.graceStyles{grid-template-columns:repeat(4,minmax(0,1fr))}
+.graceStyles button[aria-pressed]{flex-direction:column;gap:4px;padding-block:10px}
+.graceStyles small{font-size:12px}
+.graceStyles [aria-pressed=true] small{color:inherit}
+.graceHeader,.graceLine,.graceSequence,.graceTarget,.graceOptions,.graceOctaves,.graceRhythm,.graceActions{
+  display:flex;align-items:center;gap:8px
+}
+.graceHeader small{margin-right:auto;white-space:nowrap}
+.graceHeader button{gap:4px;font-size:13px;color:var(--deep);padding:4px 7px;min-height:29px}
+.graceHeader button svg{width:15px;height:15px}
+#graceAdd{background:var(--pale)}
+#graceAdd:hover:not(:disabled){box-shadow:inset 0 0 0 1px var(--deep)}
+.graceLine{padding:3px 14px 3px 3px;background:var(--bg);border:1px solid var(--line);border-radius:11px}
+.graceSequence{min-width:0;gap:6px;padding:4px;overflow-x:auto;scrollbar-width:thin;overscroll-behavior:contain}
+.graceSequence button[aria-pressed]{min-width:57px;flex-direction:column;gap:2px;scroll-margin-inline:5px;padding:7px 5px}
+.graceSequence button[aria-pressed=false]:not(:hover){background:var(--panel)}
+.graceSequence button[aria-pressed=true]{background:var(--deep);color:var(--panel)}
+.graceSequence strong,.graceTarget strong{font-size:17px}
+.graceSequence button[aria-pressed=true] small{color:inherit}
+.graceTarget{gap:10px}
+.graceTarget svg{color:var(--dim)}
+.graceSteps{grid-template-columns:repeat(7,1fr)}
+.graceSteps button{font-size:16px}
+.graceAlters{grid-template-columns:repeat(5,1fr);flex:1}
+.graceAlters button,.graceDots button{font:20px/1 Georgia,serif}
+.graceOctaves{gap:4px;background:var(--bg);border:1px solid var(--line);border-radius:8px;font-size:14px}
+.graceOctaves button{font-size:17px;min-height:32px;line-height:1;padding:5px 12px}
+.graceOctaves span{min-width:66px;text-align:center}
+.graceValues{grid-template-columns:repeat(8,1fr);flex:1}
+.graceValues button{font-size:13px}
+.graceDots{grid-template-columns:repeat(2,36px)}
+.graceDots button[aria-pressed]{font-weight:bold;font-size:22px;line-height:1}
+.graceHint{margin-block:2px}
+.graceActions{justify-content:flex-end;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:12px}
+.graceActions button{min-height:38px;padding-inline:14px}
+#graceRemove{margin-right:auto;padding-inline:5px}
+@media(max-width:590px){
+  .graceStyles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .graceStyles button[aria-pressed]{padding-block:6px}
+  .graceValues{grid-template-columns:repeat(4,1fr)}
+  .graceDots{grid-template-columns:38px}
+  .graceOptions,.graceHeader{flex-wrap:wrap}
+  .graceAlters{min-width:185px}
+  .graceOctaves{flex-grow:1;justify-content:space-between}
+}

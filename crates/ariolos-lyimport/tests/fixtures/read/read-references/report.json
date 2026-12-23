@@ -1,0 +1,20 @@
+[
+  {
+    "bars": [],
+    "code": "ly.absolute",
+    "count": 5,
+    "details": [
+      "\\relative",
+      "\\fixed",
+      "\\absolute"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 1,
+    "details": [
+      "cue"
+    ]
+  }
+]

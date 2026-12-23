@@ -1,0 +1,58 @@
+[
+  {
+    "bars": [
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "code": "ly.bar_header",
+    "count": 4,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "4"
+    ],
+    "code": "ly.comment_renumbered",
+    "count": 2,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "code": "ly.relabelled",
+    "count": 9,
+    "details": [
+      "mel.17>1",
+      "mel.18>2",
+      "mel.19>3",
+      "mel.20>4",
+      "mel.21>5",
+      "mel.22>6",
+      "mel.23>7",
+      "mel.23>8"
+    ]
+  },
+  {
+    "bars": [
+      "8"
+    ],
+    "code": "ly.unfolded",
+    "count": 2,
+    "details": [
+      "melody",
+      "mel.23"
+    ]
+  }
+]

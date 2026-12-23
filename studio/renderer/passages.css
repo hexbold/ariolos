@@ -1,0 +1,86 @@
+.passageOrigin{font-weight:600;line-height:1.45;color:var(--deep);font-variant-numeric:tabular-nums}
+.passageForm .changeTabs{grid-template-columns:repeat(auto-fit,minmax(104px,1fr))}
+.passageForm .changeTabs.twoRows{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:4px}
+.passageForm .changeTabs button{padding-inline:3px}
+.settingsForm:is(.passageForm,.similarForm) fieldset{grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}
+.passageForm .wide,.passageForm .settingHint{grid-column:1/-1}
+.passageForm .dynamicSequence{
+  grid-column:1/-1;padding:10px 16px;border-radius:8px;color:var(--deep);background:var(--pale);
+  font:italic 600 21px/1.35 Georgia,serif;word-spacing:6px;max-height:5.2em;overflow:auto
+}
+.dynamicSequence svg{width:28px;height:20px;vertical-align:middle}
+.dynamicHeader,.dynamicRow,.dynamicRow label{display:flex;align-items:center;gap:10px;font-size:14px}
+.dynamicHeader{justify-content:space-between;margin-bottom:-9px}
+.dynamicHeader button{font-size:14px;color:var(--deep);min-height:30px}
+.dynamicDestinations{max-height:min(28vh,245px);overflow:auto;border:1px solid var(--line);border-radius:8px}
+.dynamicRow{padding-inline:12px;min-height:42px}
+.dynamicRow+.dynamicRow{border-top:1px solid var(--line)}
+.dynamicRow label{flex:1;cursor:pointer;min-height:42px;overflow-wrap:anywhere}
+.dynamicRow input{accent-color:var(--deep);width:17px;height:17px;margin:0;flex:none}
+.dynamicRow select{min-width:92px;height:30px;padding:0 6px;font-size:13px;border:1px solid var(--line)}
+.dynamicRow:has(:checked){background:var(--pale);color:var(--deep)}
+.dynamicRow.invalid{color:var(--red);box-shadow:inset 3px 0 var(--red)}
+.passageForm .passageHarmony{display:flex;align-items:center;gap:8px;grid-column:1/-1;background:var(--pale);color:var(--deep);font-size:14px;font-weight:600;border-radius:8px;padding:10px 12px;cursor:pointer}
+.passageForm .passageHarmony input{margin:0;width:17px;height:17px;flex:none;accent-color:var(--deep)}
+.passageHarmony small{margin-left:auto;max-width:45%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+
+.passageForm .settingHint{min-height:2.9em}
+.rebarInfo .passageWarning{color:var(--red);font-weight:600}
+#editStrip [data-tool=paste]{color:var(--deep);background:var(--pale)}
+#editStrip [data-tool=paste].pendingMove{box-shadow:inset 0 0 0 1px var(--deep)}
+#editStrip #phraseTools .editGroup{flex-wrap:nowrap}
+@container(max-width:1390px){
+  #editStrip [data-tool=transform] .caption{display:none}
+}
+@container(min-width:1000px){
+  #editStrip .changePitch:not(:has(:is([data-tool=tieScope],[data-tool=headTie],[data-tool=paste]):not([hidden]))) [data-tool=transform] .caption{display:inline}
+}
+@container(max-width:1370px){
+  #editStrip #phraseTools :is([data-tool=phraseRepeat],[data-tool=phraseBeams]) .caption{display:none}
+}
+@container(max-width:1190px){
+  #editStrip #phraseTools [data-tool=commonTies] .caption{display:none}
+  #editStrip #phraseTools .editGroup{gap:1px}
+}
+@container(max-width:1050px){
+  #editStrip #phraseName{min-width:0;font-size:12px}
+}
+@container(max-width:950px){
+  #editStrip #phraseTools [data-tool=copy] .caption{display:none}
+}
+@container(max-width:890px){
+  #editStrip #noteTools .expression{gap:0}
+  #editStrip #noteTools .editGroup+.editGroup{padding-left:3px}
+  #editStrip #noteTools button:has(>svg:only-child){min-width:24px;padding-inline:3px}
+}
+.similarHeader,.similarRow,.similarRow label{display:flex;align-items:center;gap:10px}
+.similarHeader,.similarRow{padding:5px 10px;font-size:14px}
+.similarHeader{background:var(--pale);color:var(--deep);font-weight:600;min-height:36px;border-radius:8px 8px 0 0}
+.similarForm input[type=checkbox]{width:16px;height:16px;margin:0;accent-color:var(--deep);flex:none}
+.similarRows{border:1px solid var(--line);border-radius:0 0 8px 8px;margin-top:-15px;max-height:30vh;overflow:auto}
+.similarRow label{cursor:pointer;flex:1;min-width:0;overflow-wrap:anywhere;min-height:30px}
+.similarRow:has(:focus-visible),.similarRow:hover{background:var(--soft)}
+.similarRow+.similarRow{border-top:1px solid var(--line)}
+.similarRow button{height:30px;padding:0 8px;color:var(--deep)}
+@container(max-width:1120px){
+  #editStrip #markTools:has([data-tool=similar]:not([hidden])) #markHint{display:none}
+}
+.pitchConditions,.pitchConditions label,.similarHeader label{display:flex;align-items:center;gap:8px}
+.pitchConditions{gap:6px 16px;flex-wrap:wrap;font-size:14px}
+.pitchConditions label,.similarHeader label{cursor:pointer;min-height:26px}
+.similarHeader .rebarNav{gap:5px}
+.similarHeader button{font-size:20px;height:26px;width:26px}
+.similarForm #setting-scope{width:100%}
+.similarCriteria{display:grid;gap:12px;min-width:0}
+.similarCombine{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.similarCombine button{font-size:14px;color:var(--deep);height:30px;background:var(--pale)}
+.similarCombine #similarReset{margin-left:auto;background:none}
+.similarTitle{font-size:15px;color:var(--deep)}
+.similarForm .passageOrigin{font-size:14px}
+.similarForm .similarRows{max-height:clamp(90px,85vh - 485px,300px)}
+.similarForm:has(.similarCriteria[hidden],.similarTitle:not([hidden])) .similarRows{max-height:clamp(120px,85vh - 365px,356px)}
+.similarForm .similarRow{min-height:36px}
+.similarForm .settingControls{padding-top:10px}
+.selectionMenu .findSimilar{justify-content:flex-start;border-radius:8px;font-size:14px;background:var(--soft);gap:10px}
+.findSimilar kbd{margin-left:auto;font:500 12px Geist,monospace}
+.findSimilar svg{width:16px}

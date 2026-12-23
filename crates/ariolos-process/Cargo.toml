@@ -1,0 +1,9 @@
+[package]
+name = "ariolos-process"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Resource limits and the parent watch of a score worker (POSIX)"
+
+[target.'cfg(unix)'.dependencies]
+libc.workspace = true

@@ -1,0 +1,16 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.relabelled",
+    "count": 4,
+    "details": [
+      "mel.i>1",
+      "mel.ii>2",
+      "gtr.i>1",
+      "gtr.ii>2"
+    ]
+  }
+]

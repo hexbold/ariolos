@@ -1,0 +1,18 @@
+[
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "upper"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.scores_merged",
+    "count": 1,
+    "details": [
+      "articulate"
+    ]
+  }
+]

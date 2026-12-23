@@ -1,0 +1,22 @@
+[
+  {
+    "bars": [],
+    "code": "ly.heads_ordered",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.layout_removed",
+    "count": 5,
+    "details": [
+      "\\dynamicDown",
+      "\\paper",
+      "\\layout",
+      "\\midi",
+      "\\break"
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "electron": {
+    "version": "44.13.3",
+    "bytes": 130382792,
+    "sha256": "ec1389a42e478861756d7d5d3ff57c32ae91ba925d364d6e3df1719fdef56ca6",
+    "ffmpeg": "6e1655d3656759dade13d9efe6e977a1bc52595fff1a3ac096345e213b4c7c82",
+    "chromiumCodecs": {
+      "bytes": 606981,
+      "sha256": "6ff4921f24e966ec036dd0cf194ab1c17af46a76cefb492610adbcb822d93a91",
+      "library": "7f7720925aca0afa2bd5ac70192a6350c3147ba2ca15361efb89b52f65ece65e"
+    },
+    "LICENSE.electron.txt": "5154e165bd6c2cc0cfbcd8916498c7abab0497923bafcd5cb07673fe8480087d",
+    "LICENSES.chromium.html": "c3a370091bac108959f4853ab308321e20ea544a9e74e324e589a003af94d2c7",
+    "ffmpegRevision": "2b68d2babae73714846961fb0ee47e3b3d2e39a9"
+  },
+  "electronZIPs": {
+    "win32-x64": {
+      "runtime": { "bytes": 158841923, "sha256": "0f3c0bc3c1b41eece303c88aa87755c7368b3394cba0d643079a45b4d5b23ced" },
+      "codecs": { "bytes": 779907, "sha256": "fe59f1dd24e6012384b9516bc44a5274408e1055dc22cef72339a890923c1787" }
+    },
+    "linux-x64": {
+      "runtime": { "bytes": 123505938, "sha256": "a0d99f3d753967b721265ecdd6d53ce57877604add9e63e345559a22e5d28bf2" },
+      "codecs": { "bytes": 1508914, "sha256": "bb604e25dd83633331c2fc305f6643d84eda11ca43cd061e68c02ba5527af573" }
+    }
+  },
+  "soundfont": "59808788ee5d6e1b908f2b5ec717aba529c96973903c68139a35835f6db8d511",
+  "assets": {
+    "brand/favicon-192.png": "0c33fe10c74b0ea15185e8d8c7ddb96dd80a2273f61c46c60e74bb6206d74ad3",
+    "fonts/LICENSES.txt": "9b3869c7eef982ccf46632ebc613d78585d86006ed4ffd5e559d784665f73194",
+    "fonts/geist-mono-400-latin-ext.woff2": "745994b5cd950ec201b66526375f057d540847cccfc70f4f24f5f571d26d3923",
+    "fonts/geist-mono-400-latin.woff2": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+    "fonts/geist-mono-500-latin-ext.woff2": "745994b5cd950ec201b66526375f057d540847cccfc70f4f24f5f571d26d3923",
+    "fonts/geist-mono-500-latin.woff2": "5f3d6ad60f29d6cb708414ec6887163d63bf197377ef5417d2483ff31ace6c3b",
+    "fonts/hanken-grotesk-400-latin-ext.woff2": "a1376a563717f1efa2f5286ab23da2b61ae8dec827a77b97adfa01cad4ec4ee2",
+    "fonts/hanken-grotesk-400-latin.woff2": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59",
+    "fonts/hanken-grotesk-500-latin-ext.woff2": "a1376a563717f1efa2f5286ab23da2b61ae8dec827a77b97adfa01cad4ec4ee2",
+    "fonts/hanken-grotesk-500-latin.woff2": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59",
+    "fonts/hanken-grotesk-600-latin-ext.woff2": "a1376a563717f1efa2f5286ab23da2b61ae8dec827a77b97adfa01cad4ec4ee2",
+    "fonts/hanken-grotesk-600-latin.woff2": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59",
+    "fonts/hanken-grotesk-700-latin-ext.woff2": "a1376a563717f1efa2f5286ab23da2b61ae8dec827a77b97adfa01cad4ec4ee2",
+    "fonts/hanken-grotesk-700-latin.woff2": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59",
+    "fonts/hanken-grotesk-800-latin-ext.woff2": "a1376a563717f1efa2f5286ab23da2b61ae8dec827a77b97adfa01cad4ec4ee2",
+    "fonts/hanken-grotesk-800-latin.woff2": "1f21c6eaa0000f3329cfcfac966b43d5bebf5aa610303e33294ac31bc6f4bb59",
+    "fonts/instrument-serif-400-italic-latin-ext.woff2": "a04fc7ed18a8037149ce0bfda58076709d8e0840e136ed00abbdc196b7992443",
+    "fonts/instrument-serif-400-italic-latin.woff2": "6ee678c33f388dd7ba59700ebea635deb98821baafd817b09891f7927177f702",
+    "fonts/instrument-serif-400-latin-ext.woff2": "a8c4bd7cd7073180e740d2d83a616b5cb0845579b73207eeafeae8532e70c901",
+    "fonts/instrument-serif-400-latin.woff2": "60c06664b5a95c7de6cc3e00d1f9034d78bd1e40b564016b241674449a067d4d"
+  },
+  "licenses": {
+    "esbuild.txt": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681",
+    "Bravura-FONTLOG.txt": "ead28a670d1429aebc3350c52bc13a479b5912726cd42bd1e9edd367076ccd22",
+    "Bravura.txt": "61c3cd337ef405b0d005c301c0f8d77b2c64872993463e9e1abbfe5ecbbb89dc",
+    "Emmentaler.txt": "e61b99c199fa3815e8d7c1838247504277613343a58698c1f407fd2468dfa7ff",
+    "GUST-FONT-LICENSE.txt": "5eb61bb836bb1845ef668717cb15b382e997748ce2629e4388cc5e4c3fa4e433",
+    "LGPL-2.1.txt": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30",
+    "LPPL-1.3c.txt": "c1ae6e179a6d28bbd5c483fbacc744acc75e922d598281dc3390aab26126e163",
+    "MPL-2.0.txt": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+    "Mantle.txt": "285eede6f638adc9c352be7d66134611e5ea95044095a84de9867fb864e66eab",
+    "MuseScore_General_HQ-Debian.txt": "7a761c89b1ddcfc932e8c9d827f469ec7e6748f5efa62ad587471304f7ed727a",
+    "MuseScore_General_HQ.txt": "8d5696e38e863c0b807da15b27c48038b444c70fea22e445de0a1385ef547bc5",
+    "ReactiveObjC.txt": "095fec1a3d6ad029fe0661fa6092a272d50af016b1771992e0bba9b2a73e7763",
+    "TeX-Gyre-Schola.txt": "3f91b3c7bcb8c2c25cccbef22ff056db618cdb873cf91aa6214b67e8ff973dd2",
+    "Unicode-3.0.txt": "4a60e361e6a726bacf1ac8dec01cee65bdfdd555f825d4b48c9f0b17e9734e52"
+  },
+  "fonts": {
+    "texgyreschola-bold.otf": "988c7b2a0ff0eae77d1df3338751b3c47a5e759117734a375b8e7f9de80e698b",
+    "texgyreschola-bolditalic.otf": "95f085da44c04817771f2a3a754b6eeb442b9a79e79f51dc3b0612e3cc0d75cc",
+    "texgyreschola-italic.otf": "2f45b8c394037951aaec73d947f0b0c3af715950f8f207c9f4290ba37a53a4d2",
+    "texgyreschola-regular.otf": "935b82e25f56b1d1276ca82793205e8ce254fbb37ebd38bedf7388cef21fbf44"
+  }
+}

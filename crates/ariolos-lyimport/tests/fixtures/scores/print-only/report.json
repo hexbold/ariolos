@@ -1,0 +1,24 @@
+[
+  {
+    "bars": [],
+    "code": "ly.header",
+    "count": 1,
+    "details": [
+      "\\header"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.layout_removed",
+    "count": 1,
+    "details": [
+      "\\stemDown"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.scores_merged",
+    "count": 1,
+    "details": []
+  }
+]

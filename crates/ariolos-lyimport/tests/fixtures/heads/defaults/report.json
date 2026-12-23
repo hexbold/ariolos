@@ -1,0 +1,14 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 3,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time"
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "bars": [
+      "2",
+      "3"
+    ],
+    "code": "ly.heads_added",
+    "count": 7,
+    "details": [
+      "\\key",
+      "\\time",
+      "\\bar",
+      "\\clef"
+    ]
+  },
+  {
+    "bars": [
+      "2",
+      "3"
+    ],
+    "code": "ly.heads_moved",
+    "count": 5,
+    "details": [
+      "\\key",
+      "\\time",
+      "\\clef",
+      "\\bar"
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.slur_order",
+    "count": 2,
+    "details": [
+      "cl.1",
+      "cl.2"
+    ]
+  }
+]

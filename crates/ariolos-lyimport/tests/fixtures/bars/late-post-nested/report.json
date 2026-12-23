@@ -1,0 +1,41 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "code": "ly.barified",
+    "count": 6,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 2,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [
+      "3"
+    ],
+    "code": "ly.grace_braced",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.late_post",
+    "count": 4,
+    "details": [
+      "melody"
+    ]
+  }
+]

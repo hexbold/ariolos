@@ -1,0 +1,38 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.barified",
+    "count": 3,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 1,
+    "details": [
+      "motif"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.unfolded",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.unused_removed",
+    "count": 1,
+    "details": [
+      "motif"
+    ]
+  }
+]

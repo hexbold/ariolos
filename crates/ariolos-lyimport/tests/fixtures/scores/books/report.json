@@ -1,0 +1,19 @@
+[
+  {
+    "bars": [],
+    "code": "ly.books_dropped",
+    "count": 2,
+    "details": [
+      "parts-Cello",
+      "piano"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

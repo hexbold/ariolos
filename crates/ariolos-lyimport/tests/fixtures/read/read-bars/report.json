@@ -1,0 +1,19 @@
+[
+  {
+    "bars": [],
+    "code": "ly.absolute",
+    "count": 1,
+    "details": [
+      "\\relative"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.relative_expanded",
+    "count": 2,
+    "details": [
+      "mel.1",
+      "mel.2"
+    ]
+  }
+]

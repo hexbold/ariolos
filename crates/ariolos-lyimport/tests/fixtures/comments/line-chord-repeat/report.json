@@ -1,0 +1,75 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.barified",
+    "count": 4,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.chord_repeat",
+    "count": 9,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 7,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 3,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.language",
+    "count": 1,
+    "details": [
+      "nederlands"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 4,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bars": [],
+    "code": "ly.alternative_lifted",
+    "count": 1,
+    "details": [
+      "mel"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.heads_ordered",
+    "count": 1,
+    "details": [
+      "mel"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.volta_removed",
+    "count": 3,
+    "details": [
+      "mel"
+    ]
+  }
+]

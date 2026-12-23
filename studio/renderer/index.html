@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ariolos Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="compose.css">
+  <link rel="stylesheet" href="editor.css">
+  <link rel="stylesheet" href="markings.css">
+  <link rel="stylesheet" href="settings.css">
+  <link rel="stylesheet" href="ensemble-dialog.css">
+  <link rel="stylesheet" href="voice-map.css">
+  <link rel="stylesheet" href="arrange-staves.css">
+  <link rel="stylesheet" href="part-switcher.css">
+  <link rel="stylesheet" href="print-preview.css">
+  <link rel="stylesheet" href="piano.css">
+  <link rel="stylesheet" href="drum-pads.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><img src="brand/favicon-192.png" alt="">Ariolos</div>
+    <div id="crumb" hidden>
+      <button data-cmd="sidebar" data-icon="panel" data-tip="Projektliste ein- oder ausblenden|Toggle projects"></button>
+      <button id="path" data-cmd="path"><span id="parentPath"></span><strong id="projectName"></strong></button>
+    </div>
+    <div class="flex"></div>
+    <button id="lang" data-cmd="lang" class="quiet">DE</button>
+    <label id="appearance" data-tip="Erscheinungsbild|Appearance">
+      <select id="theme" data-tip="Erscheinungsbild|Appearance">
+        <option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option>
+      </select>
+    </label>
+    <button data-cmd="guide" data-icon="help" data-tip="Handbuch|Manual"></button>
+    <button id="compose" data-cmd="compose" data-icon="compose" data-l="Mit KI komponieren|Compose with AI" data-shortcut="J" aria-haspopup="dialog"></button>
+    <div id="outputs" hidden>
+      <button data-cmd="archive" data-proj data-icon="package" data-tip="Projekt verpacken|Package project"></button>
+      <button class="primary" data-cmd="export" data-icon="download" data-l="Exportieren|Export"></button>
+    </div>
+  </header>
+
+  <main id="welcome">
+    <section class="intro">
+      <div class="eyebrow"><i></i> ARIOLOS STUDIO</div>
+      <h1 data-l="Deine Partitur|Your score"></h1>
+      <p data-l="Öffne ein Ariolos-Projekt oder einen Ordner mit mehreren Projekten.|Open an Ariolos project or a folder of projects."></p>
+      <button class="primary" data-cmd="new" data-icon="plus" data-l="Neues Projekt|New project"></button>
+      <button class="outline" data-cmd="open" data-icon="folder" data-l="Öffnen …|Open…"></button>
+      <div class="options">
+        <button data-cmd="library" class="separateLibrary" data-icon="folders" data-l="Projekte durchsuchen|Browse projects"></button>
+        <button data-cmd="import" data-icon="import" data-l="Importieren · MIDI, MusicXML, LilyPond|Import MIDI, MusicXML, LilyPond"></button>
+      </div>
+    </section>
+    <section class="demo">
+      <div id="demoPage"></div>
+      <div class="demoFoot">
+        <button data-cmd="demo" data-icon="play" class="round" disabled data-tip="Beispiel abspielen|Play example"></button>
+        <div><strong data-l="Klavierminiatur|Piano miniature"></strong><small data-l="Beispiel · 4 Takte|Example · 4 bars"></small></div>
+        <div class="flex"></div>
+        <button data-cmd="example" data-l="Als Projekt öffnen|Use as project" data-icon="arrow" class="trailing"></button>
+      </div>
+    </section>
+  </main>
+  <main id="workspace" hidden>
+    <aside id="sidebar">
+      <div class="sideTop">
+        <button data-cmd="new" data-icon="plus" data-l="Neues Projekt|New project"></button>
+        <button data-cmd="open" data-icon="folder" data-l="Öffnen …|Open…"></button>
+        <button data-cmd="library" class="separateLibrary" data-icon="folders" data-l="Projekte durchsuchen|Browse projects"></button>
+        <button data-cmd="import" data-icon="import" data-l="Importieren …|Import…"></button>
+      </div>
+      <div class="sideHeading">
+        <span class="label" data-l="Projekte|Projects"></span>
+        <div class="flex"></div>
+        <button id="reloadLibrary" hidden data-cmd="reloadLibrary" data-icon="refresh" data-tip="Liste aktualisieren|Refresh list"></button>
+      </div>
+      <div id="libraryPath" hidden>
+        <button data-cmd="up" data-icon="up" data-tip="Übergeordneten Ordner öffnen|Open parent folder"></button>
+        <strong id="directory"></strong>
+      </div>
+      <nav id="libraryItems"></nav>
+      <div id="sidebarTools" hidden>
+        <button data-cmd="assets" data-proj data-icon="files" data-l="Exporte und Aufnahmen|Exports &amp; recordings"></button>
+        <button data-cmd="show" data-icon="folder" data-l="Im Ordner zeigen|Show in folder"></button>
+        <button data-cmd="brief" data-icon="copy" data-l="KI-Auftrag kopieren|Copy instructions for AI" data-tip="Dateipfad und Bearbeitungshinweis kopieren|Copy file path and editing instructions"></button>
+      </div>
+    </aside>
+    <section id="chooseScore" hidden>
+      <span class="eyebrow"><i></i> ARIOLOS STUDIO</span>
+      <h2 data-l="Wähle links eine Partitur|Choose a score on the left"></h2>
+      <p data-l="Das Ariolos-Symbol kennzeichnet Projekte. Öffne einen Unterordner, um weitere Partituren zu sehen.|The Ariolos icon marks a project. Open a subfolder to explore more scores."></p>
+      <button class="primary" data-cmd="new" data-icon="plus" data-l="Neues Projekt|New project"></button>
+    </section>
+    <section id="scoreView" class="work" hidden>
+      <div class="toolbar">
+        <div id="writeMode" data-proj>
+          <button id="editToggle" aria-pressed="false" data-icon="pencil" data-l="Bearbeiten|Edit" data-tip="Bearbeiten · N für Noteneingabe|Edit · N for note input" disabled></button>
+          <button id="sourceToggle" data-icon="code" data-tip="Quelltext bearbeiten · score.ly|Edit source · score.ly" disabled></button>
+        </div>
+        <div id="versions" data-proj>
+          <button data-cmd="undo" data-icon="undo" data-tip="Vorherigen Stand wiederherstellen|Restore previous version" disabled></button>
+          <button data-cmd="redo" data-icon="redo" data-tip="Nächsten Stand wiederherstellen|Restore next version" disabled></button>
+          <button data-cmd="history" data-icon="clock" data-tip="Verlauf öffnen|Show history"></button>
+        </div>
+        <button data-cmd="play" class="round" data-icon="play" data-tip="Wiedergabe · Leertaste|Playback · Space" disabled></button>
+        <button data-cmd="stop" data-icon="stop" data-tip="Zum Anfang|Return to start"></button>
+        <button data-cmd="loop" data-icon="loop" aria-pressed="false" aria-keyshortcuts="Shift+Space" disabled></button>
+        <button id="practiceTempo" popovertarget="tempoPanel" aria-haspopup="dialog" disabled>1×</button>
+        <div id="tempoPanel" popover role="dialog" aria-labelledby="speedLabel">
+          <div class="speedHeader">
+            <label id="speedLabel" for="playbackSpeed" data-l="Übetempo|Practice speed"></label>
+            <output for="playbackSpeed" id="speedValue">100 %</output>
+          </div>
+          <input id="playbackSpeed" type="range" min="25" max="200" value="100" step="5" autofocus>
+          <div class="speedPresets">
+            <button data-speed="50">50 %</button>
+            <button data-speed="75">75 %</button>
+            <button data-speed="100">100 %</button>
+            <button data-speed="125">125 %</button>
+          </div>
+          <small data-l="Gilt nur für die Wiedergabe. Das Tempo im Notentext bleibt erhalten.|Playback only. The tempo in the score stays the same."></small>
+        </div>
+        <span class="time" id="position">0:00</span>
+        <input type="range" min="0" max="1" step="0.01" value="0" id="seek" aria-label="Position">
+        <span class="time" id="duration">0:00</span>
+        <button data-cmd="mute" data-icon="volume" data-tip="Ton an / aus|Mute or unmute"></button>
+        <input type="range" min="0" max="1" step="0.01" value=".8" id="volume" aria-label="Volume">
+        <div class="spacer"></div>
+        <button data-cmd="navigate" data-icon="navigate" data-tip="Zu Takt oder Probenzeichen springen · ⌘/Strg G|Go to bar or rehearsal mark · Cmd/Ctrl G" aria-haspopup="dialog" disabled></button>
+        <label id="zoomGroup">
+          <span id="scale" aria-hidden="true">100%</span>
+          <span data-icon="chevron" aria-hidden="true"></span>
+          <select id="zoomPreset" data-tip="Notenbild zoomen · Zwei Finger auf dem Trackpad oder Strg + Mausrad|Score zoom · Pinch on the trackpad or Ctrl + scroll"></select>
+        </label>
+      </div>
+      <section id="editStrip" hidden>
+        <div class="editRow">
+          <div class="editModes">
+            <button data-tool="select" data-icon="select" data-l="Auswahl|Select" data-tip="Noten auswählen · Esc|Select notes · Esc"></button>
+            <button data-tool="input" data-icon="pencil" data-l="Eingabe|Input" data-tip="Fortlaufende Eingabe · N|Step input · N"><kbd>N</kbd></button>
+            <button data-tool="inputOptions" data-icon="chevron" data-tip="Eingabeart wählen · Rhythmus oder Tonhöhe|Choose input mode · Rhythm or pitch" aria-haspopup="dialog"></button>
+          </div>
+          <div id="measureActions" hidden>
+            <button data-tool="chooseBars" aria-haspopup="dialog"><span id="measureName" aria-live="polite"></span><span data-icon="chevron"></span></button>
+            <button data-tool="allRows" data-icon="ensemble" data-l="Alle Zeilen|All staves" data-tip="Alle Notenzeilen einbeziehen|Include all staves"></button>
+            <div class="editGroup">
+              <button data-tool="insertBars" data-icon="plus" data-l="Einfügen|Insert" data-tip="Leere Takte einfügen|Insert empty measures" aria-haspopup="dialog"></button>
+              <button data-tool="duplicateBars" data-icon="copy" data-l="Duplizieren|Duplicate" data-tip="Ganze Takte für alle Notenzeilen duplizieren|Duplicate full measures across all staves"></button>
+              <button data-tool="joinBars" data-icon="join" data-l="Verbinden|Join" data-tip="Ausgewählte Takte in allen Zeilen verbinden|Join selected bars across all staves"></button>
+              <button data-tool="removeBars" data-icon="minus" data-l="Entfernen|Remove" data-tip="Takte in allen Zeilen entfernen · ⌘/Ctrl ⌫|Remove measures across all staves · ⌘/Ctrl ⌫"></button>
+            </div>
+            <button data-tool="exitBars" data-icon="close" data-tip="Bereich aufheben · Esc|Clear selection · Esc"></button>
+          </div>
+          <div class="editGroup" id="noteValues"></div>
+          <div class="editGroup marks">
+            <button data-tool="dot" data-tip="Punktierung · .|Dotted value · .">·</button>
+            <button data-tool="doubleDot" data-tip="Doppelte Punktierung · ⌥/Alt + Punkt|Double dotted · ⌥/Alt + period">··</button>
+            <button data-tool="rest" data-icon="rest" data-tip="Pause · 0|Rest · 0" data-l="Pause|Rest"></button>
+            <button data-tool="tie" data-icon="tie" data-tip="Haltebogen · T|Tie · T"></button>
+            <button data-tool="tieOptions" data-icon="chevron" data-tip="Haltebögen und Gesamtdauer · Enter|Ties and total duration · Enter" aria-haspopup="dialog"></button>
+          </div>
+          <div class="editGroup accidentals">
+            <button data-tool="flat" data-tip="Be · −|Flat · −">♭</button>
+            <button data-tool="natural" data-tip="Auflösen · =|Natural · =">♮</button>
+            <button data-tool="sharp" data-tip="Kreuz · +|Sharp · +">♯</button>
+            <button data-tool="alterations" data-icon="chevron" data-tip="Vorzeichen und enharmonische Verwechslung · J|Accidentals and enharmonic spelling · J" aria-haspopup="dialog"></button>
+          </div>
+          <div class="editGroup division">
+            <button data-tool="tuplet" data-tip="Triole|Triplet"><span id="tupletNumber">3</span></button>
+            <button data-tool="division" data-icon="chevron" data-tip="Weitere Teilungen|More tuplets" aria-haspopup="dialog"></button>
+          </div>
+          <select id="voice" data-tip="Stimme im Takt|Voice in measure"></select>
+          <button data-tool="changes" data-icon="switch" data-l="Wechsel|Changes" data-tip="Schlüssel, Tonart, Taktart, Tempo oder Probenzeichen|Clef, key, time signature, tempo or rehearsal mark" aria-haspopup="dialog"></button>
+          <div class="editEnd">
+            <span class="entryPicker">
+              <span aria-hidden="true" data-icon="entry" data-l="Einsatz|Start"></span>
+              <select id="restOffset" hidden data-tip="Einsatz innerhalb der Pause · ⌥ ← → oder ⌥ + Klick|Start within the rest · Alt ← → or Alt-click"></select>
+            </span>
+            <button data-tool="append" data-icon="plus" data-l="Takt|Bar" data-tip="Takt für alle Stimmen anhängen|Append a measure to all parts"></button>
+            <button data-tool="bars" data-icon="chevron" data-tip="Takte, Taktstriche und Wiederholungen|Measures, barlines and repeats" aria-haspopup="dialog"></button>
+            <button data-tool="ensemble" data-icon="ensemble" data-tip="Besetzung bearbeiten · ⇧ I|Edit instruments · ⇧ I" aria-haspopup="dialog"></button>
+            <button data-tool="settings" data-icon="settings" data-l="Partitur|Score" data-tip="Titel, Komponist, Tempo, Tonart und Taktart|Title, composer, tempo, key and meter"></button>
+            <button data-tool="help" data-icon="keys" data-tip="Bedienung und Tastenkürzel|Controls and shortcuts"></button>
+          </div>
+        </div>
+        <div class="editRow inspector" id="noteTools">
+          <div class="editGroup stepper">
+            <button data-tool="prev" data-icon="arrow" data-tip="Zurück · ←|Previous · ←"></button>
+            <button id="noteName" data-tool="noteObjects" aria-haspopup="dialog" aria-live="polite"></button>
+            <button data-tool="next" data-icon="arrow" data-tip="Weiter · →|Next · →"></button>
+          </div>
+          <div class="editGroup">
+            <button data-tool="piano" data-icon="keyboard" data-l="Klaviatur|Piano" data-tip="Klaviatur ein- oder ausblenden · K|Show or hide piano · K" aria-controls="pianoDock"></button>
+          </div>
+          <div class="editGroup changePitch">
+            <button data-tool="down" data-icon="up" data-tip="Halbton tiefer · ↓|Semitone down · ↓"></button>
+            <button data-tool="up" data-icon="up" data-tip="Halbton höher · ↑|Semitone up · ↑"></button>
+            <button data-tool="chord" data-l="+ Akkord|+ Chord" data-tip="Nächsten Ton zum Akkord hinzufügen · ⇧ A–G|Add the next pitch to the chord · ⇧ A–G"></button>
+            <button data-tool="tieScope" data-icon="switch" hidden><span class="caption"></span></button>
+            <button data-tool="headTie" data-icon="tie" data-l="Einzelton|One pitch" data-tip="Nur diesen Akkordton binden oder lösen · ⇧ T|Tie or untie only this chord tone · ⇧ T" hidden></button>
+            <button data-tool="phrase" data-l="Phrase|Phrase" data-tip="Bereich auswählen · ⇧ + Klick oder ⇧ + Pfeiltasten|Select a range · Shift + click or Shift + arrows"></button>
+            <button data-tool="transform" data-icon="switch" data-l="Umformen|Transform" data-tip="Transponieren, Stimme wechseln oder übertragen · ⇧ Enter|Transpose, change voice or transfer · Shift Enter" aria-haspopup="dialog"></button>
+            <button data-tool="beams" data-icon="score" data-tip="Balken|Beams" aria-haspopup="dialog"></button>
+            <button data-tool="paste" data-icon="copy" data-l="Einsetzen|Paste" data-tip="Hier einsetzen · Mit ⇧ für weitere Optionen|Paste here · Hold Shift for more options" hidden></button>
+          </div>
+          <div class="editGroup expression">
+            <button data-tool="restVisibility" data-icon="hideRest" data-tip="Sichtbarkeit von Pausen · ⇧ V|Rest visibility · ⇧ V" aria-haspopup="dialog" hidden></button>
+            <button data-tool="fingers" data-l="Fingersatz|Fingering" data-tip="Fingersätze fortlaufend eingeben · I|Enter fingerings in sequence · I" aria-controls="fingerTools"></button>
+            <select id="dynamic" data-tip="Dynamik|Dynamics"></select>
+            <button data-tool="markings" data-l="Spielzeichen|Markings" data-tip="Artikulationen, Fermaten und Verzierungen|Articulations, fermatas and ornaments" aria-haspopup="dialog"></button>
+            <button data-tool="graces" data-l="Vorschlag|Grace" data-tip="Vorschläge vor dieser Note · V|Grace notes before this note · V" aria-haspopup="dialog"></button>
+            <button data-tool="harmony" data-tip="Akkordsymbol · ⌘/Ctrl K|Chord symbol · ⌘/Ctrl K" aria-haspopup="dialog">C⁷</button>
+            <button data-tool="text" data-l="Text|Staff text" data-tip="Text über oder unter der Note|Staff text above or below the note" aria-haspopup="dialog"></button>
+            <button data-tool="lyrics" data-l="Liedtext|Lyrics" data-tip="Liedtext zu dieser Stimme · ⌘/Ctrl L|Lyrics for this voice · ⌘/Ctrl L" aria-haspopup="dialog" hidden></button>
+            <button data-tool="delete" data-icon="erase" data-tip="Ton löschen · ⌫|Delete note · ⌫"></button>
+          </div>
+        </div>
+        <div class="editRow inspector" id="fingerTools" hidden>
+          <div class="editGroup stepper">
+            <button data-tool="fingerPrev" data-icon="arrow" data-tip="Vorige Note · ←|Previous note · ←"></button>
+            <output id="fingerStatus" aria-live="polite"></output>
+            <button data-tool="fingerNext" data-icon="arrow" data-tip="Nächste Note · →|Next note · →"></button>
+          </div>
+          <div class="editModes" id="fingerScope" hidden>
+            <button data-tool="perHead" data-l="Akkordton|Chord tone"></button>
+            <button data-tool="perChord" data-l="Ganzer Akkord|Whole chord"></button>
+          </div>
+          <button data-tool="fingerOrder" data-tip="Reihenfolge der Akkordtöne umkehren|Reverse chord tone order" hidden></button>
+          <div class="editGroup" id="fingerDigits">
+            <span data-l="Fingersatz|Fingering"></span>
+          </div>
+          <span id="fingerHint"></span>
+          <div class="editGroup">
+            <button data-tool="fingerClear" data-icon="erase" data-tip="Fingersatz entfernen · ⌫|Remove fingering · ⌫"></button>
+            <button data-tool="fingerExit" data-icon="close" data-l="Fertig|Done" data-tip="Zur Auswahl · Esc|Return to selection · Esc"></button>
+          </div>
+        </div>
+        <div class="editRow inspector" id="measureTools" hidden>
+          <div class="editGroup">
+            <button data-tool="barFilter" data-icon="filter" data-l="Noten filtern|Filter notes" data-tip="Notenzeilen, Stimmen und Akkordtöne auswählen · ⌘/Ctrl F|Select staves, voices and chord tones · ⌘/Ctrl F" aria-haspopup="dialog"></button>
+            <button data-tool="barArrange" data-icon="arrange" data-l="Akkorde|Chords" data-tip="Akkorde auf Zeilen verteilen oder zusammenführen · A|Distribute or combine chords across staves · A" aria-haspopup="dialog" hidden></button>
+            <button data-tool="barLower" data-icon="up" data-tip="Tiefer · ↓|Transpose down · ↓"></button>
+            <button data-tool="barRaise" data-icon="up" data-tip="Höher · ↑|Transpose up · ↑"></button>
+            <button data-tool="barTranspose" data-icon="transpose" data-l="Mit Tonart|With key" data-tip="Mit Tonart transponieren · ⇧ Enter|Transpose with key signatures · ⇧ Enter" aria-haspopup="dialog"></button>
+            <select id="barDynamic" data-tip="Dynamik am Anfang der ausgewählten Zeilen|Dynamic at the start of each selected staff"></select>
+            <button data-tool="barMarkings" data-icon="score" data-l="Spielzeichen|Markings" data-tip="Spielzeichen in allen gewählten Stimmen|Markings in all selected voices" aria-haspopup="dialog"></button>
+          </div>
+          <div class="editGroup">
+            <button data-tool="barCopy" data-icon="copy" data-l="Kopieren|Copy" data-tip="Taktinhalt kopieren · ⌘/Ctrl C|Copy contents · ⌘/Ctrl C"></button>
+            <button data-tool="barCut" data-icon="cut" data-l="Ausschneiden|Cut" data-tip="Beim Einsetzen verschieben · ⌘/Ctrl X|Move when pasting · ⌘/Ctrl X"></button>
+            <button data-tool="barPaste" data-icon="clipboard" data-l="Einsetzen|Paste" data-tip="Ab hier einsetzen · ⌘/Ctrl V|Paste from here · ⌘/Ctrl V"></button>
+            <button data-tool="barVoiceMap" data-icon="chevron" data-tip="Stimmen beim Einsetzen zuordnen · ⌘/Ctrl ⇧ V|Choose voices to paste · ⌘/Ctrl Shift V" aria-haspopup="dialog" hidden></button>
+            <button data-tool="exchange" data-icon="switch" data-l="Tauschen|Exchange" data-tip="Takte mit dem kopierten Bereich tauschen · ⌘/Ctrl ⇧ X|Exchange bars with copied selection · ⌘/Ctrl Shift X" aria-haspopup="dialog" hidden></button>
+            <button data-tool="barRepeat" data-icon="repeatMusic" data-l="Wiederholen|Repeat" data-tip="Danach wiederholen · R|Repeat after selection · R"></button>
+            <button data-tool="barClear" data-icon="erase" data-l="Leeren|Clear" data-tip="Musik durch Pausen ersetzen · ⌫|Replace music with rests · ⌫"></button>
+          </div>
+        </div>
+        <div class="editRow inspector" id="phraseTools" hidden>
+          <output id="phraseName" aria-live="polite"></output>
+          <div class="editGroup">
+            <button data-tool="lower" data-icon="up" data-tip="Phrase tiefer · ↓|Transpose down · ↓"></button>
+            <button data-tool="raise" data-icon="up" data-tip="Phrase höher · ↑|Transpose up · ↑"></button>
+          </div>
+          <div class="editGroup">
+            <button data-tool="slur" data-icon="slur" data-l="Legato|Slur" data-tip="Legatobogen setzen oder entfernen · S|Toggle slur · S"></button>
+            <button data-tool="commonTies" data-icon="tie" data-l="Gemeinsame Töne|Common tones" data-tip="Gemeinsame Töne der Phrase binden oder lösen · T|Tie or untie common tones in the selection · T"></button>
+            <button data-tool="crescendo" data-icon="cresc" data-tip="Crescendo setzen oder entfernen|Toggle crescendo"></button>
+            <button data-tool="decrescendo" data-icon="dim" data-tip="Decrescendo setzen oder entfernen|Toggle diminuendo"></button>
+            <button data-tool="phraseLines" data-l="Linien|Lines" data-tip="Bögen, Gabeln, Pedal und Triller|Slurs, hairpins, pedal and trills" aria-haspopup="dialog"></button>
+            <button data-tool="phraseRepeat" data-icon="repeat" data-l="Wiederholung|Repeat" aria-haspopup="dialog"></button>
+            <button data-tool="phraseMarkings" data-l="Spielzeichen|Markings" aria-haspopup="dialog"></button>
+            <button data-tool="phraseBeams" data-icon="score" data-l="Balken|Beams" aria-haspopup="dialog"></button>
+          </div>
+          <div class="editGroup">
+            <button data-tool="phraseTransform" data-icon="switch" data-l="Umformen|Transform" data-tip="Transponieren, Stimme wechseln oder übertragen · ⇧ Enter|Transpose, change voice or transfer · Shift Enter" aria-haspopup="dialog"></button>
+            <button data-tool="filterPitches" data-icon="navigate" data-tip="Noten oder Pausen filtern · ⌘/Ctrl F|Filter notes or rests · ⌘/Ctrl F" aria-haspopup="dialog"></button>
+            <button data-tool="copy" data-icon="copy" data-l="Kopieren|Copy" data-tip="Phrase in Ariolos kopieren · ⌘/Ctrl C|Copy phrase within Ariolos · ⌘/Ctrl C"></button>
+            <button data-tool="cut" data-icon="cut" data-tip="Beim Einsetzen verschieben · ⌘/Ctrl X|Move when pasting · ⌘/Ctrl X"></button>
+            <button data-tool="repeatMusic" data-icon="repeatMusic" data-tip="Musik direkt danach wiederholen · R|Repeat music immediately after selection · R"></button>
+            <button data-tool="clear" data-icon="erase" data-tip="Durch Pausen ersetzen|Replace with rests"></button>
+          </div>
+          <button data-tool="collapse" data-icon="close" data-tip="Bereich aufheben · Esc|Clear selection · Esc"></button>
+        </div>
+        <div class="editRow inspector" id="markTools" hidden>
+          <button id="markName" data-tool="markObjects" aria-haspopup="dialog" aria-live="polite"></button>
+          <div id="markBrowse" hidden>
+            <button data-tool="likePrev" data-icon="chevron" aria-keyshortcuts="Alt+ArrowLeft" data-tip="Voriges Zeichen derselben Art · Alt ←|Previous marking of this kind · Alt ←"></button>
+            <button id="markRank" popovertarget="markOptions" aria-haspopup="dialog" aria-live="polite"></button>
+            <button data-tool="likeNext" data-icon="chevron" aria-keyshortcuts="Alt+ArrowRight" data-tip="Nächstes Zeichen derselben Art · Alt →|Next marking of this kind · Alt →"></button>
+          </div>
+          <div class="editGroup" id="hairpinLevels" hidden>
+            <select id="hairpinFrom" data-tip="Anfangsdynamik|Starting dynamic"></select>
+            <span data-icon="arrow" aria-hidden="true"></span>
+            <select id="hairpinTo" data-tip="Zieldynamik|Ending dynamic"></select>
+          </div>
+          <select id="markValue" data-tip="Zeichen ändern|Change marking"></select>
+          <div class="editGroup" id="markPlacement" hidden>
+            <select id="markSide" data-tip="Platzierung im Notensatz|Placement in the score"></select>
+            <button data-tool="flipMark" data-icon="switch" data-tip="Seite wechseln · X|Flip direction · X"></button>
+          </div>
+          <select id="fingerTarget" data-tip="Fingersatz einem anderen Ton zuordnen|Assign fingering to a different pitch" hidden></select>
+          <button data-tool="changeHarmony" data-l="Akkordsymbol ändern|Edit chord symbol" aria-haspopup="dialog" hidden></button>
+          <button data-tool="changeText" data-l="Text ändern|Edit text" aria-haspopup="dialog" hidden></button>
+          <button data-tool="changeGraces" data-l="Vorschläge ändern|Edit grace notes" aria-haspopup="dialog" hidden></button>
+          <button data-tool="changeLyrics" data-l="Liedtext ändern|Edit lyrics" aria-haspopup="dialog" hidden></button>
+          <button data-tool="editTie" data-l="Haltebögen und Dauer|Ties and duration" aria-haspopup="dialog" hidden></button>
+          <button data-tool="beamGroup" data-l="Balken|Beams" aria-haspopup="dialog" hidden></button>
+          <button data-tool="changeSignature" aria-haspopup="dialog" hidden></button>
+          <span id="markHint"></span>
+          <div class="editGroup">
+            <button data-tool="markPrev" data-icon="arrow" data-tip="Zur vorigen Position · ←|Move to previous position · ←"></button>
+            <button data-tool="markNext" data-icon="arrow" data-tip="Zur nächsten Position · →|Move to next position · →"></button>
+            <button data-tool="reverse" data-icon="switch" data-l="Umkehren|Reverse" data-tip="Richtung der Gabel umkehren|Reverse hairpin"></button>
+            <button data-tool="untuplet" data-l="Auflösen|Dissolve" data-tip="Teilung auflösen · ⌫|Dissolve tuplet · ⌫"></button>
+            <button data-tool="regroup" data-l="Verhältnis|Ratio" data-tip="Teilung mit allen Noten ändern · Enter|Change the tuplet while retaining its notes · Enter" aria-haspopup="dialog"></button>
+            <button data-tool="similar" data-l="Ähnliche|Similar" data-tip="Ähnliche Zeichen finden und bearbeiten|Find and edit similar markings" aria-haspopup="dialog"></button>
+            <button data-tool="copyDynamics" data-icon="copy" data-tip="Dynamik mit verbundenen Gabeln auf eine andere Notenzeile übertragen · ⇧ Enter|Copy dynamics and connected hairpins to another staff · Shift Enter" aria-haspopup="dialog" hidden></button>
+            <button data-tool="eraseMark" data-icon="erase" data-l="Entfernen|Remove" data-tip="Nur dieses Zeichen entfernen · ⌫|Remove only this marking · ⌫"></button>
+            <button data-tool="toNote" data-icon="score" data-l="Zur Note|Go to note" data-tip="Zur zugehörigen Note · Esc|Go to attached note · Esc"></button>
+          </div>
+        </div>
+        <div id="pickList" hidden></div>
+        <div class="editRow inspector" id="pickTools" hidden>
+          <output id="pickCount" aria-live="polite"></output>
+          <div class="editGroup">
+            <button data-tool="pickDown" data-icon="up" data-tip="Alle ausgewählten Töne tiefer · ↓|Lower selected pitches · ↓"></button>
+            <button data-tool="pickUp" data-icon="up" data-tip="Alle ausgewählten Töne höher · ↑|Raise selected pitches · ↑"></button>
+            <button data-tool="pickMarks" data-l="Spielzeichen|Markings" data-tip="Artikulation für ausgewählte Noten und Akkorde · ⇧ S für Staccato|Articulation for selected notes and chords · Shift+S for staccato" aria-haspopup="dialog"></button>
+            <button data-tool="pickHide" data-icon="hideRest" data-l="Ausblenden|Hide" data-tip="Gewählte Pausen ausblenden · V|Hide selected rests · V" aria-haspopup="dialog" hidden></button>
+            <button data-tool="pickReview" data-icon="switch" data-l="Auswahl bearbeiten|Edit selection" data-tip="Auswahl prüfen, ergänzen und ändern · Enter|Review, add to or edit the selection · Enter" aria-haspopup="dialog"></button>
+            <button data-tool="pickErase" data-icon="erase" data-l="Entfernen|Remove" data-tip="Gewählte Zeichen entfernen · ⌫|Remove the selected markings · Backspace"></button>
+          </div>
+          <button data-tool="pickExit" data-icon="close" data-tip="Mehrfachauswahl beenden · Esc|End multiple selection · Esc"></button>
+        </div>
+        <div id="editFeedback" role="status" hidden></div>
+      </section>
+      <div id="warning" hidden><span></span><button data-cmd="reload" data-icon="refresh" data-l="Erneut prüfen|Check again"></button></div>
+      <div id="selection" hidden>
+        <strong id="range"></strong>
+        <select id="part" aria-label="Instrument"></select>
+        <button data-cmd="brief" data-icon="copy" data-l="Auswahl für KI kopieren|Copy selection for AI"></button>
+        <button data-cmd="deselect" data-icon="close" data-tip="Auswahl aufheben|Clear selection"></button>
+      </div>
+      <div id="pages" class="pages" tabindex="0"></div>
+      <section id="pianoDock" hidden>
+        <div id="pianoHeader">
+          <button id="pianoLeft" data-icon="arrow" data-tip="Eine Oktave nach links|One octave left"></button>
+          <button id="pianoCenter" data-tip="Mittleres C anzeigen|Center on middle C">C4</button>
+          <button id="pianoRight" data-icon="arrow" data-tip="Eine Oktave nach rechts|One octave right"></button>
+          <output id="pianoReadout"></output>
+          <span class="flex"></span>
+          <div id="drumControls" hidden></div>
+          <span id="pianoHint"></span>
+          <button id="midiSetup" aria-haspopup="dialog" aria-pressed="false" data-tip="MIDI-Eingang wählen|Choose MIDI input">MIDI</button>
+          <button id="pianoInput" data-icon="pencil"></button>
+          <button id="pianoClose" data-icon="close" data-tip="Klaviatur ausblenden · K|Hide piano · K"></button>
+        </div>
+        <div id="drumPads" hidden></div>
+        <div id="pianoScroll"><div id="pianoKeys" role="group" data-tip="Klaviatur · A0 bis C8|Piano · A0 to C8"></div></div>
+      </section>
+      <footer>
+        <button id="status" data-cmd="reload"><span class="dot"></span><span id="statusText"></span></button>
+        <button id="notices" hidden data-cmd="warnings" data-icon="info"></button>
+        <div class="flex"></div>
+        <button id="partView" hidden aria-haspopup="dialog"></button>
+        <span id="meta"></span><span id="pageNo"></span>
+      </footer>
+    </section>
+  </main>
+  <div id="markOptions" popover role="dialog" aria-labelledby="markScopeLabel">
+    <label id="markScopeLabel" for="markScope" data-l="Zeichen durchgehen|Browse markings"></label>
+    <select id="markScope" autofocus></select>
+    <label id="markExactLabel"><input type="checkbox" id="markExact"><span data-l="Nur gleicher Wert|Same value only"></span></label>
+    <button id="markReset" data-l="Alle zeigen|Show all"></button>
+  </div>
+  <dialog id="modal" aria-labelledby="modalTitle">
+    <div class="panelTitle"><h2 id="modalTitle"></h2><button data-cmd="dismiss" data-icon="close" data-tip="Schließen|Close"></button></div>
+    <section id="dialogBody"></section>
+  </dialog>
+  <div id="toast" hidden role="status"></div>
+  <div id="busy" hidden role="status"><div class="spinner"></div><span></span></div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+node_modules/
+/bin/
+/assets/MuseScore_General_HQ.sf3
+/assets/*.partial

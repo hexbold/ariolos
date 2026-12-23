@@ -1,0 +1,206 @@
+\language "english"
+
+% first lead
+%{  block lead  %}
+
+% orphan after blank
+
+\header {
+  title = "Variants"
+  tagline = ##f
+  % inside
+  composer = "X"
+}
+
+\paper {}
+
+\paper { indent = 0 ragged-last = ##t }
+
+\layout {
+  \context { \Score proportionalNotationDuration = #(ly:make-moment 1/16) }
+  \context {}
+}
+
+\midi {
+  x = "yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy"
+}
+
+helperVar = { c'4 }
+
+emptyHelper = { }
+
+wide = {
+  c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8
+  c'8 c'8 c'8 c'8 c'8 c'8
+}
+
+assembly = {
+  \up.1 \up.2 | \up.4 \up.5 | \up.7 \up.8 | \up.10 \up.11 |
+  \up.13 \up.14 | \up.16 \up.17 | \up.19 \up.20 | \up.22 \up.23 |
+  \up.25 \up.26 | \up.28 \up.29 | \up.31 \up.32 | \up.34 \up.35 |
+  \up.37 \up.38 |
+}
+
+ctxs = <<
+  \new Staff = "a\"b" \with { instrumentName = "One" } { c'4 }
+  \new Staff \with {
+    % c
+    x = 1
+  } { d'4 }
+  \new Staff \with {} { }
+  \context Voice { r1 }
+>>
+
+inlineSim = << { c'4 } \\ { e'4 } >>
+
+widesim = <<
+  {
+    c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8
+    c'8 c'8 c'8 c'8 c'8 c'8
+  }
+  {
+    c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8
+    c'8 c'8 c'8 c'8 c'8 c'8
+  }
+>>
+
+repeats = {
+  \repeat volta 2 { c'1 } \alternative { { d'1 } { e'1 } }
+  \repeat unfold { c'1 }
+  \repeat volta 2 {
+    c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8
+    c'8 c'8 c'8 c'8 c'8 c'8
+  } \alternative {
+    {
+      c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8
+      c'8 c'8 c'8 c'8 c'8 c'8 c'8
+    }
+    {
+      c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8
+      c'8 c'8 c'8 c'8 c'8 c'8 c'8
+    }
+  }
+  \repeat percent 3 {
+    c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8
+    c'8 c'8 c'8 c'8 c'8 c'8
+  }
+}
+
+words = \lyrics { Glo -- ry4. __ _ \markup x and }
+
+words2 = \lyricmode {
+  a
+  %{  in lyrics %}
+  b
+}
+
+words3 = \addlyrics {
+  word0 -- word1 -- word2 -- word3 -- word4 -- word5 -- word6 -- word7 -- word8 --
+  word9 -- word10 -- word11 -- word12 -- word13 -- word14 -- word15 -- word16 -- word17 --
+  word18 -- word19 -- word20 -- word21 -- word22 -- word23 -- word24 -- word25 --
+  word26 -- word27 -- word28 -- word29 --
+  % mid
+  w0 w1 w2 w3 w4 w5 w6 w7 w8 w9 w10 w11 w12 w13 w14 w15 w16 w17 w18 w19 w20 w21 w22 w23
+  w24 w25 w26 w27 w28 w29 w30 w31 w32 w33 w34 w35 w36 w37 w38 w39
+}
+
+wordsto = \lyricsto "vo\"ice" \lyricmode { x }
+
+addl = \addlyrics \lyricmode { x }
+
+modes = {
+  \drummode { bd4 }
+  \drums { }
+  \notemode {
+    c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8 c'8
+    c'8 c'8 c'8 c'8 c'8 c'8
+  }
+}
+
+withComments = {
+  % before
+  c'4
+  %{  after %}
+}
+
+repeatWithComment = \repeat volta 2 {
+  % in repeat
+  c'1
+} \alternative {
+  { d'1 }
+}
+
+repeatAltComment = \repeat volta 2 { c'1 } \alternative {
+  {
+    % alt
+    d'1
+  }
+  { e'1 }
+}
+
+lyricsToWide = \lyricsto "v" \lyricmode {
+  a
+  % c
+  b
+}
+
+addLyricsWide = \addlyrics \lyricmode {
+  w0 w1 w2 w3 w4 w5 w6 w7 w8 w9 w10 w11 w12 w13 w14 w15 w16 w17 w18 w19 w20 w21 w22 w23
+  w24 w25 w26 w27 w28 w29 w30 w31 w32 w33 w34 w35 w36 w37 w38 w39 w40 w41 w42 w43 w44 w45
+  w46 w47 w48 w49 w50 w51 w52 w53 w54 w55 w56 w57 w58 w59
+}
+
+longNote = c'4-"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+commentValue = %{  value  %}
+
+assemblyWithPrefix = {
+  \clef treble \key c \major \time 4/4
+  \up.1 | \up.2 | \up.3 | \up.4 |
+  \up.5 | \up.6 | \up.7 | \up.8 |
+  \up.9 | \up.10 | \up.11 | \up.12 |
+  \up.13 | \up.14 | \up.15 | \up.16 |
+  \up.17 | \up.18 | \up.19 | \up.20 |
+  \up.21 | \up.22 | \up.23 | \up.24 |
+  \up.25 | \up.26 | \up.27 | \up.28 |
+  \up.29 | \bar "|."
+}
+
+nestedSimInSeq = {
+  << { c'4 } { d'4 } >>
+}
+
+% first
+%second  
+up.1 =           { \clef treble \clef "treble_8" \clef percussion \key ef \major \key fs \minor \time 12/8 \tempo "Allegro" 4. = 96 \tempo \markup { \italic Largo } 2 = 60-66 \tempo "Presto" \tempo 8 = 120 \tempo \partial 4. \mark \default \ottava #-1 \ottava #0 \change Staff = "lower" \voiceOne \breathe \transposition bf \override Stem.color = #red %{ spaced   words %} %{ line comment %} \helperVar c'4.~^~(_)\(^\)[]\p_\sfz\<^\!-.^>_--^-+-!-_\fermata_\trill\arpeggio^\startTrillSpan-3^x_-1\2-"dolce \"molto\" \\x"_"dim"-\markup { \bold A } ^\markup foo -\tweak color #red \parenthesize dss''!8: eff?16*2/3:4 fqs'32 gqf,64 atqs,,,128 btqf'''''\breve c\longa.. d'\maxima*3 e'1... bd4 a'4\rest\fermata R1\fermata s2\f <c' ef'!-3 \parenthesize g'? sn \tweak color #red \once \hide bs'-\markup x y>4..:8~ \tuplet 3/2 { c'8 d'8 e'8 }( \tuplet 5/4 8. { c'16 c'16 c'16 c'16 c'16 } \tuplet 2/3 { \tuplet 3/2 { c'8 c'8 c'8 } r8 } \grace { c''16 d''16 } \acciaccatura e''8 \appoggiatura { e''8 } \slashedGrace { e''8 } \afterGrace 3/4 c''2 { b'16 } \afterGrace c''2 b'16 << { c''4 } \\ { e'4 } >> { } { c'4 } <<  >> \bar "|." | \up.1 \repeat tremolo 4 { c'16 } } % tail words
+lo.1 =           { c1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             }
+% first
+%second  
+up.1 =           { \clef treble \clef "treble_8" \clef percussion \key ef \major \key fs \minor \time 12/8 \tempo "Allegro" 4. = 96 \tempo \markup { \italic Largo } 2 = 60-66 \tempo "Presto" \tempo 8 = 120 \tempo \partial 4. \mark \default \ottava #-1 \ottava #0 \change Staff = "lower" \voiceOne \breathe \transposition bf \override Stem.color = #red %{ spaced   words %} %{ line comment %} \helperVar c'4.~^~(_)\(^\)[]\p_\sfz\<^\!-.^>_--^-+-!-_\fermata_\trill\arpeggio^\startTrillSpan-3^x_-1\2-"dolce \"molto\" \\x"_"dim"-\markup { \bold A } ^\markup foo -\tweak color #red \parenthesize dss''!8: eff?16*2/3:4 fqs'32 gqf,64 atqs,,,128 btqf'''''\breve c\longa.. d'\maxima*3 e'1... bd4 a'4\rest\fermata R1\fermata s2\f <c' ef'!-3 \parenthesize g'? sn \tweak color #red \once \hide bs'-\markup x y>4..:8~ \tuplet 3/2 { c'8 d'8 e'8 }( \tuplet 5/4 8. { c'16 c'16 c'16 c'16 c'16 } \tuplet 2/3 { \tuplet 3/2 { c'8 c'8 c'8 } r8 } \grace { c''16 d''16 } \acciaccatura e''8 \appoggiatura { e''8 } \slashedGrace { e''8 } \afterGrace 3/4 c''2 { b'16 } \afterGrace c''2 b'16 << { c''4 } \\ { e'4 } >> { } { c'4 } <<  >> \bar "|." | \up.1 \repeat tremolo 4 { c'16 } } % tail words
+dr.1 = \drummode { bd4 hh8                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    hh8      r2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         }
+
+% why
+up.2a = \relative c' { c4 d e f } %
+lo.2a =           { \clef bass \set x = 1 }
+% why
+up.2a = \relative c' { c4 d e f } %
+dr.2a = \drummode { r1                    } % z
+
+lo.x = { c2 r2 }
+
+oneLine = \foo
+
+{ c'1 }
+
+\score {
+  <<
+    \new Staff = "upper" \assembly
+    \new Staff \helperVar
+  >>
+  % in score
+  \layout {}
+  \midi { tempoWholesPerMinute = #(ly:make-moment 90 4) }
+  \header { piece = "P" }
+}
+
+% trailing lead

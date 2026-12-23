@@ -1,0 +1,98 @@
+[
+  {
+    "bars": [],
+    "code": "ly.absolute",
+    "count": 2,
+    "details": [
+      "\\relative"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.barified",
+    "count": 6,
+    "details": [
+      "upper",
+      "lower"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.commands_merged",
+    "count": 2,
+    "details": [
+      "upper",
+      "lower"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 2,
+    "details": [
+      "upper"
+    ]
+  },
+  {
+    "bars": [
+      "3"
+    ],
+    "code": "ly.heads_added",
+    "count": 2,
+    "details": [
+      "\\time"
+    ]
+  },
+  {
+    "bars": [
+      "3"
+    ],
+    "code": "ly.heads_moved",
+    "count": 2,
+    "details": [
+      "\\time"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 2,
+    "details": [
+      "global"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "upper"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.tagline",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.unused_removed",
+    "count": 1,
+    "details": [
+      "global"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

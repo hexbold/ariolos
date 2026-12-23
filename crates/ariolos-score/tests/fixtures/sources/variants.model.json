@@ -1,0 +1,5470 @@
+{
+ "format": "ariolos-score",
+ "version": 1,
+ "lilypond_version": "",
+ "head": [
+  {
+   "type": "comment",
+   "text": " first lead"
+  },
+  {
+   "type": "comment",
+   "text": " block lead ",
+   "block": true,
+   "blank_after": true
+  },
+  {
+   "type": "comment",
+   "text": " orphan after blank",
+   "blank_after": true
+  },
+  {
+   "type": "block",
+   "head": "\\header",
+   "items": [
+    {
+     "type": "assign",
+     "name": "title",
+     "value": "\"Variants\""
+    },
+    {
+     "type": "assign",
+     "name": "tagline",
+     "value": "##f"
+    },
+    {
+     "type": "comment",
+     "text": " inside"
+    },
+    {
+     "type": "verbatim",
+     "lily": "composer = \"X\""
+    }
+   ]
+  },
+  {
+   "type": "block",
+   "head": "\\paper",
+   "items": []
+  },
+  {
+   "type": "block",
+   "head": "\\paper",
+   "items": [
+    {
+     "type": "assign",
+     "name": "indent",
+     "value": "0"
+    },
+    {
+     "type": "verbatim",
+     "lily": "ragged-last = ##t"
+    }
+   ]
+  },
+  {
+   "type": "block",
+   "head": "\\layout",
+   "items": [
+    {
+     "type": "block",
+     "head": "\\context",
+     "items": [
+      {
+       "type": "verbatim",
+       "lily": "\\Score"
+      },
+      {
+       "type": "assign",
+       "name": "proportionalNotationDuration",
+       "value": "#(ly:make-moment 1/16)"
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "head": "\\context",
+     "items": []
+    }
+   ]
+  },
+  {
+   "type": "block",
+   "head": "\\midi",
+   "items": [
+    {
+     "type": "assign",
+     "name": "x",
+     "value": "\"yyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyyy\""
+    }
+   ]
+  },
+  {
+   "type": "assign",
+   "name": "helperVar",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 4
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "emptyHelper",
+   "value": {
+    "type": "seq",
+    "items": []
+   }
+  },
+  {
+   "type": "assign",
+   "name": "wide",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 8
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "assembly",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "1"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "2"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "4"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "5"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "7"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "8"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "10"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "11"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "13"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "14"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "16"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "17"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "19"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "20"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "22"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "23"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "25"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "26"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "28"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "29"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "31"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "32"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "34"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "35"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "37"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "38"
+     },
+     {
+      "type": "barcheck"
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "ctxs",
+   "value": {
+    "type": "sim",
+    "items": [
+     {
+      "type": "context",
+      "keyword": "new",
+      "context": "Staff",
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 4
+         }
+        }
+       ]
+      },
+      "name": "a\"b",
+      "with": [
+       {
+        "type": "assign",
+        "name": "instrumentName",
+        "value": "\"One\""
+       }
+      ]
+     },
+     {
+      "type": "context",
+      "keyword": "new",
+      "context": "Staff",
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "d",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 4
+         }
+        }
+       ]
+      },
+      "with": [
+       {
+        "type": "comment",
+        "text": " c"
+       },
+       {
+        "type": "assign",
+        "name": "x",
+        "value": "1"
+       }
+      ]
+     },
+     {
+      "type": "context",
+      "keyword": "new",
+      "context": "Staff",
+      "music": {
+       "type": "seq",
+       "items": []
+      },
+      "with": []
+     },
+     {
+      "type": "context",
+      "keyword": "context",
+      "context": "Voice",
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "rest",
+         "dur": {
+          "base": 1
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "inlineSim",
+   "value": {
+    "type": "sim",
+    "items": [
+     {
+      "type": "seq",
+      "items": [
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 4
+        }
+       }
+      ]
+     },
+     {
+      "type": "voice_sep"
+     },
+     {
+      "type": "seq",
+      "items": [
+       {
+        "type": "note",
+        "pitch": {
+         "step": "e",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 4
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "widesim",
+   "value": {
+    "type": "sim",
+    "items": [
+     {
+      "type": "seq",
+      "items": [
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       }
+      ]
+     },
+     {
+      "type": "seq",
+      "items": [
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 8
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "repeats",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "repeat",
+      "kind": "volta",
+      "count": 2,
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 1
+         }
+        }
+       ]
+      },
+      "alternatives": [
+       {
+        "type": "seq",
+        "items": [
+         {
+          "type": "note",
+          "pitch": {
+           "step": "d",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 1
+          }
+         }
+        ]
+       },
+       {
+        "type": "seq",
+        "items": [
+         {
+          "type": "note",
+          "pitch": {
+           "step": "e",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 1
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "repeat",
+      "kind": "unfold",
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 1
+         }
+        }
+       ]
+      }
+     },
+     {
+      "type": "repeat",
+      "kind": "volta",
+      "count": 2,
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        }
+       ]
+      },
+      "alternatives": [
+       {
+        "type": "seq",
+        "items": [
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         }
+        ]
+       },
+       {
+        "type": "seq",
+        "items": [
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         },
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 8
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "type": "repeat",
+      "kind": "percent",
+      "count": 3,
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "words",
+   "value": {
+    "type": "lyrics",
+    "keyword": "lyrics",
+    "items": [
+     {
+      "text": "Glo",
+      "hyphen": true
+     },
+     {
+      "text": "ry",
+      "dur": {
+       "base": 4,
+       "dots": 1
+      },
+      "extender": true
+     },
+     {
+      "skip": true
+     },
+     {
+      "lily": "\\markup x"
+     },
+     {
+      "text": "and"
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "words2",
+   "value": {
+    "type": "lyrics",
+    "items": [
+     {
+      "text": "a"
+     },
+     {
+      "type": "comment",
+      "text": " in lyrics",
+      "block": true
+     },
+     {
+      "text": "b"
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "words3",
+   "value": {
+    "type": "lyrics",
+    "keyword": "addlyrics",
+    "items": [
+     {
+      "text": "word0",
+      "hyphen": true
+     },
+     {
+      "text": "word1",
+      "hyphen": true
+     },
+     {
+      "text": "word2",
+      "hyphen": true
+     },
+     {
+      "text": "word3",
+      "hyphen": true
+     },
+     {
+      "text": "word4",
+      "hyphen": true
+     },
+     {
+      "text": "word5",
+      "hyphen": true
+     },
+     {
+      "text": "word6",
+      "hyphen": true
+     },
+     {
+      "text": "word7",
+      "hyphen": true
+     },
+     {
+      "text": "word8",
+      "hyphen": true
+     },
+     {
+      "text": "word9",
+      "hyphen": true
+     },
+     {
+      "text": "word10",
+      "hyphen": true
+     },
+     {
+      "text": "word11",
+      "hyphen": true
+     },
+     {
+      "text": "word12",
+      "hyphen": true
+     },
+     {
+      "text": "word13",
+      "hyphen": true
+     },
+     {
+      "text": "word14",
+      "hyphen": true
+     },
+     {
+      "text": "word15",
+      "hyphen": true
+     },
+     {
+      "text": "word16",
+      "hyphen": true
+     },
+     {
+      "text": "word17",
+      "hyphen": true
+     },
+     {
+      "text": "word18",
+      "hyphen": true
+     },
+     {
+      "text": "word19",
+      "hyphen": true
+     },
+     {
+      "text": "word20",
+      "hyphen": true
+     },
+     {
+      "text": "word21",
+      "hyphen": true
+     },
+     {
+      "text": "word22",
+      "hyphen": true
+     },
+     {
+      "text": "word23",
+      "hyphen": true
+     },
+     {
+      "text": "word24",
+      "hyphen": true
+     },
+     {
+      "text": "word25",
+      "hyphen": true
+     },
+     {
+      "text": "word26",
+      "hyphen": true
+     },
+     {
+      "text": "word27",
+      "hyphen": true
+     },
+     {
+      "text": "word28",
+      "hyphen": true
+     },
+     {
+      "text": "word29",
+      "hyphen": true
+     },
+     {
+      "type": "comment",
+      "text": " mid"
+     },
+     {
+      "text": "w0"
+     },
+     {
+      "text": "w1"
+     },
+     {
+      "text": "w2"
+     },
+     {
+      "text": "w3"
+     },
+     {
+      "text": "w4"
+     },
+     {
+      "text": "w5"
+     },
+     {
+      "text": "w6"
+     },
+     {
+      "text": "w7"
+     },
+     {
+      "text": "w8"
+     },
+     {
+      "text": "w9"
+     },
+     {
+      "text": "w10"
+     },
+     {
+      "text": "w11"
+     },
+     {
+      "text": "w12"
+     },
+     {
+      "text": "w13"
+     },
+     {
+      "text": "w14"
+     },
+     {
+      "text": "w15"
+     },
+     {
+      "text": "w16"
+     },
+     {
+      "text": "w17"
+     },
+     {
+      "text": "w18"
+     },
+     {
+      "text": "w19"
+     },
+     {
+      "text": "w20"
+     },
+     {
+      "text": "w21"
+     },
+     {
+      "text": "w22"
+     },
+     {
+      "text": "w23"
+     },
+     {
+      "text": "w24"
+     },
+     {
+      "text": "w25"
+     },
+     {
+      "text": "w26"
+     },
+     {
+      "text": "w27"
+     },
+     {
+      "text": "w28"
+     },
+     {
+      "text": "w29"
+     },
+     {
+      "text": "w30"
+     },
+     {
+      "text": "w31"
+     },
+     {
+      "text": "w32"
+     },
+     {
+      "text": "w33"
+     },
+     {
+      "text": "w34"
+     },
+     {
+      "text": "w35"
+     },
+     {
+      "text": "w36"
+     },
+     {
+      "text": "w37"
+     },
+     {
+      "text": "w38"
+     },
+     {
+      "text": "w39"
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "wordsto",
+   "value": {
+    "type": "lyricsto",
+    "voice": "vo\"ice",
+    "music": {
+     "type": "lyrics",
+     "items": [
+      {
+       "text": "x"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "assign",
+   "name": "addl",
+   "value": {
+    "type": "addlyrics",
+    "music": {
+     "type": "lyrics",
+     "items": [
+      {
+       "text": "x"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "assign",
+   "name": "modes",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "mode",
+      "mode": "drummode",
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "drum": "bd",
+         "dur": {
+          "base": 4
+         }
+        }
+       ]
+      }
+     },
+     {
+      "type": "mode",
+      "mode": "drums",
+      "music": {
+       "type": "seq",
+       "items": []
+      }
+     },
+     {
+      "type": "mode",
+      "mode": "notemode",
+      "music": {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "withComments",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "comment",
+      "text": " before"
+     },
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 4
+      }
+     },
+     {
+      "type": "comment",
+      "text": " after",
+      "block": true
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "repeatWithComment",
+   "value": {
+    "type": "repeat",
+    "kind": "volta",
+    "count": 2,
+    "music": {
+     "type": "seq",
+     "items": [
+      {
+       "type": "comment",
+       "text": " in repeat"
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 1
+       }
+      }
+     ]
+    },
+    "alternatives": [
+     {
+      "type": "seq",
+      "items": [
+       {
+        "type": "note",
+        "pitch": {
+         "step": "d",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 1
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "repeatAltComment",
+   "value": {
+    "type": "repeat",
+    "kind": "volta",
+    "count": 2,
+    "music": {
+     "type": "seq",
+     "items": [
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 1
+       }
+      }
+     ]
+    },
+    "alternatives": [
+     {
+      "type": "seq",
+      "items": [
+       {
+        "type": "comment",
+        "text": " alt"
+       },
+       {
+        "type": "note",
+        "pitch": {
+         "step": "d",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 1
+        }
+       }
+      ]
+     },
+     {
+      "type": "seq",
+      "items": [
+       {
+        "type": "note",
+        "pitch": {
+         "step": "e",
+         "alter": 0,
+         "octave": 4
+        },
+        "dur": {
+         "base": 1
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "lyricsToWide",
+   "value": {
+    "type": "lyricsto",
+    "voice": "v",
+    "music": {
+     "type": "lyrics",
+     "items": [
+      {
+       "text": "a"
+      },
+      {
+       "type": "comment",
+       "text": " c"
+      },
+      {
+       "text": "b"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "assign",
+   "name": "addLyricsWide",
+   "value": {
+    "type": "addlyrics",
+    "music": {
+     "type": "lyrics",
+     "items": [
+      {
+       "text": "w0"
+      },
+      {
+       "text": "w1"
+      },
+      {
+       "text": "w2"
+      },
+      {
+       "text": "w3"
+      },
+      {
+       "text": "w4"
+      },
+      {
+       "text": "w5"
+      },
+      {
+       "text": "w6"
+      },
+      {
+       "text": "w7"
+      },
+      {
+       "text": "w8"
+      },
+      {
+       "text": "w9"
+      },
+      {
+       "text": "w10"
+      },
+      {
+       "text": "w11"
+      },
+      {
+       "text": "w12"
+      },
+      {
+       "text": "w13"
+      },
+      {
+       "text": "w14"
+      },
+      {
+       "text": "w15"
+      },
+      {
+       "text": "w16"
+      },
+      {
+       "text": "w17"
+      },
+      {
+       "text": "w18"
+      },
+      {
+       "text": "w19"
+      },
+      {
+       "text": "w20"
+      },
+      {
+       "text": "w21"
+      },
+      {
+       "text": "w22"
+      },
+      {
+       "text": "w23"
+      },
+      {
+       "text": "w24"
+      },
+      {
+       "text": "w25"
+      },
+      {
+       "text": "w26"
+      },
+      {
+       "text": "w27"
+      },
+      {
+       "text": "w28"
+      },
+      {
+       "text": "w29"
+      },
+      {
+       "text": "w30"
+      },
+      {
+       "text": "w31"
+      },
+      {
+       "text": "w32"
+      },
+      {
+       "text": "w33"
+      },
+      {
+       "text": "w34"
+      },
+      {
+       "text": "w35"
+      },
+      {
+       "text": "w36"
+      },
+      {
+       "text": "w37"
+      },
+      {
+       "text": "w38"
+      },
+      {
+       "text": "w39"
+      },
+      {
+       "text": "w40"
+      },
+      {
+       "text": "w41"
+      },
+      {
+       "text": "w42"
+      },
+      {
+       "text": "w43"
+      },
+      {
+       "text": "w44"
+      },
+      {
+       "text": "w45"
+      },
+      {
+       "text": "w46"
+      },
+      {
+       "text": "w47"
+      },
+      {
+       "text": "w48"
+      },
+      {
+       "text": "w49"
+      },
+      {
+       "text": "w50"
+      },
+      {
+       "text": "w51"
+      },
+      {
+       "text": "w52"
+      },
+      {
+       "text": "w53"
+      },
+      {
+       "text": "w54"
+      },
+      {
+       "text": "w55"
+      },
+      {
+       "text": "w56"
+      },
+      {
+       "text": "w57"
+      },
+      {
+       "text": "w58"
+      },
+      {
+       "text": "w59"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "type": "assign",
+   "name": "longNote",
+   "value": {
+    "type": "note",
+    "pitch": {
+     "step": "c",
+     "alter": 0,
+     "octave": 4
+    },
+    "dur": {
+     "base": 4
+    },
+    "post": [
+     {
+      "kind": "text",
+      "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "commentValue",
+   "value": {
+    "type": "comment",
+    "text": " value ",
+    "block": true
+   }
+  },
+  {
+   "type": "assign",
+   "name": "assemblyWithPrefix",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "clef",
+      "value": "treble"
+     },
+     {
+      "type": "key",
+      "tonic": {
+       "step": "c",
+       "alter": 0
+      },
+      "mode": "major"
+     },
+     {
+      "type": "time",
+      "value": "4/4"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "1"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "2"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "3"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "4"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "5"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "6"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "7"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "8"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "9"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "10"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "11"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "12"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "13"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "14"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "15"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "16"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "17"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "18"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "19"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "20"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "21"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "22"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "23"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "24"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "25"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "26"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "27"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "28"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "bar_ref",
+      "stream": "up",
+      "label": "29"
+     },
+     {
+      "type": "barcheck"
+     },
+     {
+      "type": "barline",
+      "value": "|."
+     }
+    ]
+   }
+  },
+  {
+   "type": "assign",
+   "name": "nestedSimInSeq",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "sim",
+      "items": [
+       {
+        "type": "seq",
+        "items": [
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 4
+          }
+         }
+        ]
+       },
+       {
+        "type": "seq",
+        "items": [
+         {
+          "type": "note",
+          "pitch": {
+           "step": "d",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 4
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "streams": [
+  "up",
+  "lo",
+  "up",
+  "dr",
+  "ghost"
+ ],
+ "measures": [
+  {
+   "label": "1",
+   "bars": {
+    "up": {
+     "items": [
+      {
+       "type": "clef",
+       "value": "treble"
+      },
+      {
+       "type": "clef",
+       "value": "treble_8"
+      },
+      {
+       "type": "clef",
+       "value": "percussion"
+      },
+      {
+       "type": "key",
+       "tonic": {
+        "step": "e",
+        "alter": -1
+       },
+       "mode": "major"
+      },
+      {
+       "type": "key",
+       "tonic": {
+        "step": "f",
+        "alter": 1
+       },
+       "mode": "minor"
+      },
+      {
+       "type": "time",
+       "value": "12/8"
+      },
+      {
+       "type": "tempo",
+       "text": "Allegro",
+       "unit": {
+        "base": 4,
+        "dots": 1
+       },
+       "bpm": [
+        96
+       ]
+      },
+      {
+       "type": "tempo",
+       "text_lily": "\\markup { \\italic Largo }",
+       "unit": {
+        "base": 2
+       },
+       "bpm": [
+        60,
+        66
+       ]
+      },
+      {
+       "type": "tempo",
+       "text": "Presto"
+      },
+      {
+       "type": "tempo",
+       "unit": {
+        "base": 8
+       },
+       "bpm": [
+        120
+       ]
+      },
+      {
+       "type": "tempo"
+      },
+      {
+       "type": "partial",
+       "dur": {
+        "base": 4,
+        "dots": 1
+       }
+      },
+      {
+       "type": "mark",
+       "value": "default"
+      },
+      {
+       "type": "ottava",
+       "value": -1
+      },
+      {
+       "type": "ottava",
+       "value": 0
+      },
+      {
+       "type": "change",
+       "context": "Staff",
+       "to": "lower"
+      },
+      {
+       "type": "command",
+       "name": "voiceOne"
+      },
+      {
+       "type": "command",
+       "name": "breathe"
+      },
+      {
+       "type": "transposition",
+       "pitch": {
+        "step": "b",
+        "alter": -1
+       }
+      },
+      {
+       "type": "verbatim",
+       "kind": "override",
+       "lily": "\\override Stem.color = #red"
+      },
+      {
+       "type": "comment",
+       "text": " spaced   words ",
+       "block": true
+      },
+      {
+       "type": "comment",
+       "text": "line comment"
+      },
+      {
+       "type": "ref",
+       "name": "helperVar"
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 4,
+        "dots": 1
+       },
+       "post": [
+        {
+         "kind": "tie"
+        },
+        {
+         "kind": "tie",
+         "dir": "up"
+        },
+        {
+         "kind": "slur",
+         "value": "("
+        },
+        {
+         "kind": "slur",
+         "value": ")",
+         "dir": "down"
+        },
+        {
+         "kind": "phrasing_slur",
+         "value": "("
+        },
+        {
+         "kind": "phrasing_slur",
+         "value": ")",
+         "dir": "up"
+        },
+        {
+         "kind": "beam",
+         "value": "["
+        },
+        {
+         "kind": "beam",
+         "value": "]"
+        },
+        {
+         "kind": "dynamic",
+         "value": "p"
+        },
+        {
+         "kind": "dynamic",
+         "value": "sfz",
+         "dir": "down"
+        },
+        {
+         "kind": "hairpin",
+         "value": "<"
+        },
+        {
+         "kind": "hairpin",
+         "value": "!",
+         "dir": "up"
+        },
+        {
+         "kind": "articulation",
+         "name": "staccato"
+        },
+        {
+         "kind": "articulation",
+         "name": "accent",
+         "dir": "up"
+        },
+        {
+         "kind": "articulation",
+         "name": "tenuto",
+         "dir": "down"
+        },
+        {
+         "kind": "articulation",
+         "name": "marcato"
+        },
+        {
+         "kind": "articulation",
+         "name": "stopped"
+        },
+        {
+         "kind": "articulation",
+         "name": "staccatissimo"
+        },
+        {
+         "kind": "articulation",
+         "name": "portato"
+        },
+        {
+         "kind": "articulation",
+         "name": "fermata"
+        },
+        {
+         "kind": "articulation",
+         "name": "trill",
+         "dir": "down"
+        },
+        {
+         "kind": "command",
+         "name": "arpeggio"
+        },
+        {
+         "kind": "command",
+         "name": "startTrillSpan",
+         "dir": "up"
+        },
+        {
+         "kind": "fingering",
+         "value": 3
+        },
+        {
+         "kind": "fingering",
+         "value": "x",
+         "dir": "up"
+        },
+        {
+         "kind": "fingering",
+         "value": -1,
+         "dir": "down"
+        },
+        {
+         "kind": "string_number",
+         "value": 2
+        },
+        {
+         "kind": "text",
+         "text": "dolce \"molto\" \\x"
+        },
+        {
+         "kind": "text",
+         "text": "dim",
+         "dir": "down"
+        },
+        {
+         "kind": "markup",
+         "lily": "\\markup { \\bold A }"
+        },
+        {
+         "kind": "markup",
+         "lily": "\\markup foo",
+         "dir": "up"
+        },
+        {
+         "kind": "verbatim",
+         "lily": "-\\tweak color #red"
+        },
+        {
+         "kind": "verbatim",
+         "lily": "\\parenthesize"
+        }
+       ]
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "d",
+        "alter": 2,
+        "octave": 5
+       },
+       "accidental": "force",
+       "dur": {
+        "base": 8
+       },
+       "tremolo": 0
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "e",
+        "alter": -2,
+        "octave": 3
+       },
+       "accidental": "cautionary",
+       "dur": {
+        "base": 16,
+        "scale": [
+         2,
+         3
+        ]
+       },
+       "tremolo": 4
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "f",
+        "alter": 0.5,
+        "octave": 4
+       },
+       "dur": {
+        "base": 32
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "g",
+        "alter": -0.5,
+        "octave": 2
+       },
+       "dur": {
+        "base": 64
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "a",
+        "alter": 1.5,
+        "octave": 0
+       },
+       "dur": {
+        "base": 128
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "b",
+        "alter": -1.5,
+        "octave": 8
+       },
+       "dur": {
+        "base": "breve"
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0
+       },
+       "dur": {
+        "base": "longa",
+        "dots": 2
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "d",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": "maxima",
+        "scale": [
+         3,
+         1
+        ]
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "e",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 1,
+        "dots": 3
+       }
+      },
+      {
+       "type": "note",
+       "drum": "bd",
+       "dur": {
+        "base": 4
+       }
+      },
+      {
+       "type": "rest",
+       "dur": {
+        "base": 4
+       },
+       "position": {
+        "step": "a",
+        "alter": 0,
+        "octave": 4
+       },
+       "post": [
+        {
+         "kind": "verbatim",
+         "lily": "\\fermata"
+        }
+       ]
+      },
+      {
+       "type": "mrest",
+       "dur": {
+        "base": 1
+       },
+       "post": [
+        {
+         "kind": "articulation",
+         "name": "fermata"
+        }
+       ]
+      },
+      {
+       "type": "skip",
+       "dur": {
+        "base": 2
+       },
+       "post": [
+        {
+         "kind": "dynamic",
+         "value": "f"
+        }
+       ]
+      },
+      {
+       "type": "chord",
+       "dur": {
+        "base": 4,
+        "dots": 2
+       },
+       "tremolo": 8,
+       "post": [
+        {
+         "kind": "tie"
+        }
+       ],
+       "notes": [
+        {
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         }
+        },
+        {
+         "pitch": {
+          "step": "e",
+          "alter": -1,
+          "octave": 4
+         },
+         "accidental": "force",
+         "post": [
+          {
+           "kind": "fingering",
+           "value": 3
+          }
+         ]
+        },
+        {
+         "pre": [
+          "\\parenthesize"
+         ],
+         "pitch": {
+          "step": "g",
+          "alter": 0,
+          "octave": 4
+         },
+         "accidental": "cautionary"
+        },
+        {
+         "drum": "sn"
+        },
+        {
+         "pre": [
+          "\\tweak color #red",
+          "\\once \\hide"
+         ],
+         "pitch": {
+          "step": "b",
+          "alter": 1,
+          "octave": 4
+         },
+         "post": [
+          {
+           "kind": "markup",
+           "lily": "\\markup x"
+          },
+          {
+           "kind": "verbatim",
+           "lily": "y"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "tuplet",
+       "ratio": [
+        3,
+        2
+       ],
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "d",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "e",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 8
+         }
+        }
+       ],
+       "post": [
+        {
+         "kind": "slur",
+         "value": "("
+        }
+       ]
+      },
+      {
+       "type": "tuplet",
+       "ratio": [
+        5,
+        4
+       ],
+       "span": {
+        "base": 8,
+        "dots": 1
+       },
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 16
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 16
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 16
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 16
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 16
+         }
+        }
+       ]
+      },
+      {
+       "type": "tuplet",
+       "ratio": [
+        2,
+        3
+       ],
+       "items": [
+        {
+         "type": "tuplet",
+         "ratio": [
+          3,
+          2
+         ],
+         "items": [
+          {
+           "type": "note",
+           "pitch": {
+            "step": "c",
+            "alter": 0,
+            "octave": 4
+           },
+           "dur": {
+            "base": 8
+           }
+          },
+          {
+           "type": "note",
+           "pitch": {
+            "step": "c",
+            "alter": 0,
+            "octave": 4
+           },
+           "dur": {
+            "base": 8
+           }
+          },
+          {
+           "type": "note",
+           "pitch": {
+            "step": "c",
+            "alter": 0,
+            "octave": 4
+           },
+           "dur": {
+            "base": 8
+           }
+          }
+         ]
+        },
+        {
+         "type": "rest",
+         "dur": {
+          "base": 8
+         }
+        }
+       ]
+      },
+      {
+       "type": "grace",
+       "kind": "grace",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 5
+         },
+         "dur": {
+          "base": 16
+         }
+        },
+        {
+         "type": "note",
+         "pitch": {
+          "step": "d",
+          "alter": 0,
+          "octave": 5
+         },
+         "dur": {
+          "base": 16
+         }
+        }
+       ]
+      },
+      {
+       "type": "grace",
+       "kind": "acciaccatura",
+       "braced": false,
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "e",
+          "alter": 0,
+          "octave": 5
+         },
+         "dur": {
+          "base": 8
+         }
+        }
+       ]
+      },
+      {
+       "type": "grace",
+       "kind": "appoggiatura",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "e",
+          "alter": 0,
+          "octave": 5
+         },
+         "dur": {
+          "base": 8
+         }
+        }
+       ]
+      },
+      {
+       "type": "grace",
+       "kind": "slashedGrace",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "e",
+          "alter": 0,
+          "octave": 5
+         },
+         "dur": {
+          "base": 8
+         }
+        }
+       ]
+      },
+      {
+       "type": "after_grace",
+       "fraction": [
+        3,
+        4
+       ],
+       "main": {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 5
+        },
+        "dur": {
+         "base": 2
+        }
+       },
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "b",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 16
+         }
+        }
+       ]
+      },
+      {
+       "type": "after_grace",
+       "main": {
+        "type": "note",
+        "pitch": {
+         "step": "c",
+         "alter": 0,
+         "octave": 5
+        },
+        "dur": {
+         "base": 2
+        }
+       },
+       "braced": false,
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "b",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 16
+         }
+        }
+       ]
+      },
+      {
+       "type": "sim",
+       "items": [
+        {
+         "type": "seq",
+         "items": [
+          {
+           "type": "note",
+           "pitch": {
+            "step": "c",
+            "alter": 0,
+            "octave": 5
+           },
+           "dur": {
+            "base": 4
+           }
+          }
+         ]
+        },
+        {
+         "type": "voice_sep"
+        },
+        {
+         "type": "seq",
+         "items": [
+          {
+           "type": "note",
+           "pitch": {
+            "step": "e",
+            "alter": 0,
+            "octave": 4
+           },
+           "dur": {
+            "base": 4
+           }
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "seq",
+       "items": []
+      },
+      {
+       "type": "seq",
+       "items": [
+        {
+         "type": "note",
+         "pitch": {
+          "step": "c",
+          "alter": 0,
+          "octave": 4
+         },
+         "dur": {
+          "base": 4
+         }
+        }
+       ]
+      },
+      {
+       "type": "sim",
+       "items": []
+      },
+      {
+       "type": "barline",
+       "value": "|."
+      },
+      {
+       "type": "barcheck"
+      },
+      {
+       "type": "bar_ref",
+       "stream": "up",
+       "label": "1"
+      },
+      {
+       "type": "repeat",
+       "kind": "tremolo",
+       "count": 4,
+       "music": {
+        "type": "seq",
+        "items": [
+         {
+          "type": "note",
+          "pitch": {
+           "step": "c",
+           "alter": 0,
+           "octave": 4
+          },
+          "dur": {
+           "base": 16
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "comments": [
+      " first",
+      "second  "
+     ],
+     "trailing_comment": " tail words"
+    },
+    "lo": {
+     "items": [
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0,
+        "octave": 3
+       },
+       "dur": {
+        "base": 1
+       }
+      }
+     ]
+    },
+    "dr": {
+     "items": [
+      {
+       "type": "note",
+       "drum": "bd",
+       "dur": {
+        "base": 4
+       }
+      },
+      {
+       "type": "note",
+       "drum": "hh",
+       "dur": {
+        "base": 8
+       }
+      },
+      {
+       "type": "note",
+       "drum": "hh",
+       "dur": {
+        "base": 8
+       }
+      },
+      {
+       "type": "rest",
+       "dur": {
+        "base": 2
+       }
+      }
+     ],
+     "mode": "drum"
+    },
+    "other": {
+     "items": [
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 1
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "label": "2a",
+   "bars": {
+    "up": {
+     "text_only": true,
+     "reason": "relative",
+     "lily": "\\relative c' { c4 d e f }",
+     "comments": [
+      " why"
+     ],
+     "trailing_comment": ""
+    },
+    "lo": {
+     "items": [
+      {
+       "type": "clef",
+       "value": "bass"
+      },
+      {
+       "type": "verbatim",
+       "kind": "set",
+       "lily": "\\set x = 1"
+      }
+     ]
+    },
+    "dr": {
+     "items": [
+      {
+       "type": "rest",
+       "dur": {
+        "base": 1
+       }
+      }
+     ],
+     "mode": "drum",
+     "trailing_comment": " z"
+    }
+   }
+  },
+  {
+   "label": "x",
+   "bars": {
+    "lo": {
+     "items": [
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0,
+        "octave": 3
+       },
+       "dur": {
+        "base": 2
+       }
+      },
+      {
+       "type": "rest",
+       "dur": {
+        "base": 2
+       }
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "tail": [
+  {
+   "type": "assign",
+   "name": "oneLine",
+   "value": {
+    "type": "verbatim",
+    "kind": "x",
+    "lily": "\\foo"
+   }
+  },
+  {
+   "type": "expr",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "note",
+      "pitch": {
+       "step": "c",
+       "alter": 0,
+       "octave": 4
+      },
+      "dur": {
+       "base": 1
+      }
+     }
+    ]
+   }
+  },
+  {
+   "type": "score",
+   "items": [
+    {
+     "type": "sim",
+     "items": [
+      {
+       "type": "context",
+       "keyword": "new",
+       "context": "Staff",
+       "music": {
+        "type": "ref",
+        "name": "assembly"
+       },
+       "name": "upper"
+      },
+      {
+       "type": "context",
+       "keyword": "new",
+       "context": "Staff",
+       "music": {
+        "type": "ref",
+        "name": "helperVar"
+       }
+      }
+     ]
+    },
+    {
+     "type": "comment",
+     "text": " in score"
+    },
+    {
+     "type": "block",
+     "head": "\\layout",
+     "items": []
+    },
+    {
+     "type": "block",
+     "head": "\\midi",
+     "items": [
+      {
+       "type": "assign",
+       "name": "tempoWholesPerMinute",
+       "value": "#(ly:make-moment 90 4)"
+      }
+     ]
+    },
+    {
+     "type": "block",
+     "head": "\\header",
+     "items": [
+      {
+       "type": "assign",
+       "name": "piece",
+       "value": "\"P\""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "comment",
+   "text": " trailing lead"
+  }
+ ]
+}

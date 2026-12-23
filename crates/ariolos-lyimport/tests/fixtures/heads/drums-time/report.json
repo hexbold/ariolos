@@ -1,0 +1,14 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.heads_added",
+    "count": 2,
+    "details": [
+      "\\time",
+      "\\bar"
+    ]
+  }
+]

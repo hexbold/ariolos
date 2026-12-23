@@ -1,0 +1,22 @@
+[
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.heads_added",
+    "count": 2,
+    "details": [
+      "\\bar"
+    ]
+  },
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.heads_moved",
+    "count": 2,
+    "details": [
+      "\\bar"
+    ]
+  }
+]

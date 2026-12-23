@@ -1,0 +1,29 @@
+[
+  {
+    "bars": [],
+    "code": "ly.assembly_named",
+    "count": 2,
+    "details": [
+      "mel",
+      "bass"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.barchecks",
+    "count": 1,
+    "details": [
+      "mel"
+    ]
+  },
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.heads_added",
+    "count": 1,
+    "details": [
+      "\\bar"
+    ]
+  }
+]

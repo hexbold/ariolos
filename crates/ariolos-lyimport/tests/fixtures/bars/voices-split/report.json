@@ -1,0 +1,49 @@
+[
+  {
+    "bars": [],
+    "code": "ly.assembly_named",
+    "count": 3,
+    "details": [
+      "soprano",
+      "alto",
+      "organ"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.barified",
+    "count": 12,
+    "details": [
+      "soprano",
+      "alto",
+      "organ"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_added",
+    "count": 3,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.voices_split",
+    "count": 1,
+    "details": [
+      "organ"
+    ]
+  }
+]

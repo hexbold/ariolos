@@ -1,0 +1,45 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.barified",
+    "count": 4,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.block_comment",
+    "count": 2,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 6,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 2,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

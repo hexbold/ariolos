@@ -1,0 +1,111 @@
+[
+  {
+    "bars": [],
+    "code": "ly.absolute",
+    "count": 2,
+    "details": [
+      "\\relative"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 4,
+    "details": [
+      "highNotes",
+      "lowNotes"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.commands_merged",
+    "count": 2,
+    "details": [
+      "highNotes",
+      "lowNotes"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 6,
+    "details": [
+      "highNotes",
+      "lowNotes"
+    ]
+  },
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.heads_added",
+    "count": 1,
+    "details": [
+      "\\bar"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 2,
+    "details": [
+      "\\clef"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_moved",
+    "count": 2,
+    "details": [
+      "\\voiceOne",
+      "\\voiceTwo"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 2,
+    "details": [
+      "meterAndKey"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "highNotes"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.reordered",
+    "count": 3,
+    "details": [
+      "highNotes",
+      "highWords",
+      "lowNotes"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.tagline",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

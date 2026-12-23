@@ -1,0 +1,73 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "code": "ly.bar_header",
+    "count": 4,
+    "details": []
+  },
+  {
+    "bars": [
+      "5"
+    ],
+    "code": "ly.comment_renumbered",
+    "count": 2,
+    "details": []
+  },
+  {
+    "bars": [
+      "4",
+      "5"
+    ],
+    "code": "ly.relabelled",
+    "count": 6,
+    "details": [
+      "mel.3>4",
+      "mel.4>5",
+      "pno.3>4",
+      "pno.4>5",
+      "brass.3>4",
+      "brass.4>5"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.reordered",
+    "count": 4,
+    "details": [
+      "brass.1",
+      "brass.2",
+      "brass.3",
+      "brass.4"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.stream_banner",
+    "count": 1,
+    "details": [
+      "brass"
+    ]
+  },
+  {
+    "bars": [
+      "4"
+    ],
+    "code": "ly.unfolded",
+    "count": 3,
+    "details": [
+      "mel.3",
+      "pno.3",
+      "brass.3"
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "bars": [],
+    "code": "ly.assembly_named",
+    "count": 1,
+    "details": [
+      "sop"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 2,
+    "details": [
+      "sop"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 1,
+    "details": [
+      "score"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 2,
+    "details": [
+      "\\clef",
+      "\\key"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "sop"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.staff_added",
+    "count": 1,
+    "details": [
+      "sop"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "bars": [
+      "1",
+      "3"
+    ],
+    "code": "ly.bar_header",
+    "count": 2,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.relabelled",
+    "count": 4,
+    "details": [
+      "mel.17>1",
+      "mel.18>2",
+      "mel.1>3",
+      "mel.2>4"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

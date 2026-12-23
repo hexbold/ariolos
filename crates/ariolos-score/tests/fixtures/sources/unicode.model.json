@@ -1,0 +1,151 @@
+{
+ "format": "ariolos-score",
+ "version": 1,
+ "lilypond_version": "2.24.0",
+ "head": [
+  {
+   "type": "comment",
+   "text": " café 𝄞   end "
+  }
+ ],
+ "streams": [
+  "a",
+  "b"
+ ],
+ "measures": [
+  {
+   "label": "1",
+   "bars": {
+    "a": {
+     "items": [
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 4
+       },
+       "post": [
+        {
+         "kind": "text",
+         "text": "éé𝄞中"
+        }
+       ]
+      },
+      {
+       "type": "comment",
+       "text": "  padded 　 \u001f"
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "d",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 4
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "e",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 4
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "f",
+        "alter": 0,
+        "octave": 4
+       },
+       "dur": {
+        "base": 4
+       }
+      }
+     ],
+     "comments": [
+      " é"
+     ]
+    },
+    "b": {
+     "items": [
+      {
+       "type": "note",
+       "pitch": {
+        "step": "c",
+        "alter": 0,
+        "octave": 3
+       },
+       "dur": {
+        "base": 2
+       }
+      },
+      {
+       "type": "note",
+       "pitch": {
+        "step": "d",
+        "alter": 0,
+        "octave": 3
+       },
+       "dur": {
+        "base": 2
+       }
+      }
+     ],
+     "trailing_comment": " ü "
+    }
+   }
+  },
+  {
+   "label": "2",
+   "bars": {
+    "a": {
+     "text_only": true,
+     "reason": "x",
+     "lily": "\\relative c' { c4 }  \u001f  "
+    },
+    "b": {
+     "text_only": true,
+     "reason": "x",
+     "lily": "\\fixed c' { c4 }\t\r\n 　"
+    }
+   }
+  },
+  {
+   "label": "3",
+   "bars": {
+    "a": {
+     "text_only": true,
+     "reason": "x",
+     "lily": "\\transpose c d { c4 }",
+     "trailing_comment": " kept  "
+    }
+   }
+  }
+ ],
+ "tail": [
+  {
+   "type": "assign",
+   "name": "x",
+   "value": {
+    "type": "seq",
+    "items": [
+     {
+      "type": "comment",
+      "text": "    spaced   "
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.bar_header",
+    "count": 4,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.comment_renumbered",
+    "count": 6,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.relabelled",
+    "count": 4,
+    "details": [
+      "mel.17>1",
+      "mel.18>2",
+      "mel.1>3",
+      "mel.2>4"
+    ]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.reordered",
+    "count": 2,
+    "details": [
+      "vc.1",
+      "vc.2"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.stream_banner",
+    "count": 1,
+    "details": [
+      "vc"
+    ]
+  }
+]

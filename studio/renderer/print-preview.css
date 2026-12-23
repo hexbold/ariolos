@@ -1,0 +1,17 @@
+.paperChoice,.printBar,.printTurn{display:flex;align-items:center;gap:9px}
+.paperChoice select{border:1px solid var(--line);padding:6px 10px}
+.exportDialog .paperChoice button{margin-left:auto}
+#modal.printPreview{width:min(900px,95vw)}
+.printPreview #dialogBody{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.printInfo{margin-left:auto;font-size:14px;color:var(--dim);font-variant-numeric:tabular-nums}
+.printWarning{margin:0;padding:9px 13px;border-radius:8px;color:var(--amber);background:var(--warn)}
+.printSheet{
+  height:min(100vh - 330px,820px);min-height:180px;padding:16px;border:1px solid var(--line);border-radius:11px;
+  display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr);background:var(--bg)
+}
+.printSheet:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+.printSheet img{max-width:100%;max-height:100%;background:white;box-shadow:0 1px 9px #0003}
+.printSheet[aria-busy=true] img{opacity:.35}
+.printTurn button{border:1px solid var(--line);width:34px;height:34px;padding:0;justify-content:center}
+.printTurn #printBack svg{transform:rotate(180deg)}
+.printTurn output{min-width:64px;text-align:center;font-variant-numeric:tabular-nums}

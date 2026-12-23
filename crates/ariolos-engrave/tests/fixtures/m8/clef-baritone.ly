@@ -1,0 +1,16 @@
+\version "2.26.0"
+\language "english"
+
+\header { title = "baritone" tagline = ##f }
+
+mel.1 = { e8 fs8 gs8 a8 b8 cs'8 ds'8 e'8 }
+mel.2 = { af8 bf8 c'8 df'8 ef'8 f'8 g'8 af'8 }
+mel.3 = { c'4 d'4 \clef "baritone" e4 fs4 }
+mel.4 = { e1 }
+
+mel = {
+  \clef "baritone" \key e \major \time 4/4
+  \mel.1 | \key af \major \mel.2 | \clef treble \key e \major \mel.3 | \mel.4 | \bar "|."
+}
+
+\score { \new Staff \with { midiInstrument = "violin" } \mel \layout {} \midi {} }

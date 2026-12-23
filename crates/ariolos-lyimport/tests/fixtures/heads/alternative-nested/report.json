@@ -1,0 +1,19 @@
+[
+  {
+    "bars": [],
+    "code": "ly.alternative_lifted",
+    "count": 2,
+    "details": [
+      "up",
+      "lo"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.heads_ordered",
+    "count": 1,
+    "details": [
+      "up"
+    ]
+  }
+]

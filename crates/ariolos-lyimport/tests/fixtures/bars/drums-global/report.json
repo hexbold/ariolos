@@ -1,0 +1,43 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 2,
+    "details": [
+      "drumsPart"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.commands_merged",
+    "count": 1,
+    "details": [
+      "drumsPart"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 1,
+    "details": [
+      "global"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.tagline",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

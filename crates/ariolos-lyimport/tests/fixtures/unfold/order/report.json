@@ -1,0 +1,37 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "code": "ly.relabelled",
+    "count": 10,
+    "details": [
+      "mel.3>1",
+      "mel.1>2",
+      "mel.2>3",
+      "mel.1>4",
+      "mel.2>5",
+      "gtr.3>1",
+      "gtr.1>2",
+      "gtr.2>3"
+    ]
+  },
+  {
+    "bars": [
+      "4",
+      "5"
+    ],
+    "code": "ly.unfolded",
+    "count": 4,
+    "details": [
+      "mel.1",
+      "mel.2",
+      "gtr.1",
+      "gtr.2"
+    ]
+  }
+]

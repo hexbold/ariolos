@@ -1,0 +1,18 @@
+[
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 1,
+    "details": [
+      "pianoPart"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.unused_removed",
+    "count": 1,
+    "details": [
+      "pianoPart"
+    ]
+  }
+]

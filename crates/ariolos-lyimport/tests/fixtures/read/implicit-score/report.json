@@ -1,0 +1,17 @@
+[
+  {
+    "bars": [],
+    "code": "ly.blocks",
+    "count": 2,
+    "details": [
+      "\\layout",
+      "\\midi"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.score_wrapped",
+    "count": 1,
+    "details": []
+  }
+]

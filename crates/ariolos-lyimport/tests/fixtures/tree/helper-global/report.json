@@ -1,0 +1,36 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_added",
+    "count": 7,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time",
+      "\\tempo"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_moved",
+    "count": 8,
+    "details": [
+      "\\key",
+      "\\time",
+      "\\tempo",
+      "\\clef"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 2,
+    "details": [
+      "globalMusic"
+    ]
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "bars": [],
+    "code": "ly.mark_markup",
+    "count": 2,
+    "details": [
+      "\\bold"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.section_label",
+    "count": 2,
+    "details": [
+      "melody"
+    ]
+  }
+]

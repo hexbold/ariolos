@@ -1,0 +1,68 @@
+[
+  {
+    "bars": [],
+    "code": "ly.assembly_named",
+    "count": 1,
+    "details": [
+      "staffA"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 2,
+    "details": [
+      "staffA"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.blocks",
+    "count": 2,
+    "details": [
+      "\\layout",
+      "\\midi"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 3,
+    "details": [
+      "top"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 2,
+    "details": [
+      "\\score"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "staffA"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.score_wrapped",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.staff_added",
+    "count": 1,
+    "details": [
+      "staffA"
+    ]
+  }
+]

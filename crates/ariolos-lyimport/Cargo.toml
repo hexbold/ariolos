@@ -1,0 +1,20 @@
+[package]
+name = "ariolos-lyimport"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "LilyPond import: a LilyPond file to strict Ariolos notation, checked to mean and sound the same"
+
+[dependencies]
+# The engraver front decides `engravable` in the strict check (`front::from_parsed`).
+ariolos-engrave = { path = "../ariolos-engrave" }
+# Report entries, failure codes and the instrument catalogue, shared with the MusicXML import.
+ariolos-import = { path = "../ariolos-import" }
+# Tokens for the guard-adjacent scans of the read stage (`\relative` arguments, line numbers).
+ariolos-lex = { path = "../ariolos-lex" }
+# The sound check renders both files to MIDI (`render_source_with`).
+ariolos-midi = { path = "../ariolos-midi" }
+# The notation check and the reply's parts and bar starts read the interpreted timeline.
+ariolos-musicxml = { path = "../ariolos-musicxml" }
+ariolos-score = { path = "../ariolos-score" }
+serde_json.workspace = true

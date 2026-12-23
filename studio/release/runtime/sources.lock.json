@@ -1,0 +1,99 @@
+{
+  "electron": {
+    "version": "44.13.3",
+    "commit": "d08824bbf911dfe2cb78fde33935b3a2e01ba8a8",
+    "tree": "e46c7ec5b90f2181df5fa82261631b3ffead036f"
+  },
+  "chromium": {
+    "version": "152.0.7977.169",
+    "commit": "92a6f15143569cf59b340472d0b5030465d95722",
+    "tree": "8a33f630a02ecba75a278a5a077c95ad0d605233"
+  },
+  "external": {
+    "third_party/eigen3/src": {
+      "repository": "external/gitlab.com/libeigen/eigen.git",
+      "commit": "d53ac33805ba0a23fa139adaf24227fb6707e6fa",
+      "tree": "4bbb23b1b2a6d231e02391a571e0e6c4ab1320b2"
+    },
+    "third_party/ffmpeg": {
+      "repository": "chromium/third_party/ffmpeg",
+      "commit": "2b68d2babae73714846961fb0ee47e3b3d2e39a9",
+      "tree": "c60e6b597c312801ce91d81110442d40fbf4d672"
+    },
+    "third_party/wayland-protocols/kde": {
+      "repository": "external/github.com/KDE/plasma-wayland-protocols.git",
+      "commit": "0b07950714b3a36c9b9f71fc025fc7783e82926e",
+      "tree": "d6e0c9d9cefb12afd48a534352b7ea8f5dbad95d"
+    }
+  },
+  "trees": {
+    "base/third_party/nspr": "e3f7ff5d46595e39a877f710a90eae85d02573df",
+    "build": "9f0de54ea904b8016003de9821025cbbb03304f1",
+    "buildtools": "e8c2e82011631992a2678aa2ac42a460870e7b89",
+    "media/ffmpeg": "4d366049e08f7cd5c35d3fbd4f2e5540d70d3703",
+    "net/third_party/mozilla_security_manager": "6140d083dcbb76ae3419b17b8821676bb23fa035",
+    "net/third_party/mozilla_win": "70a837066bdd3a89745becabd227314cf7ed1936",
+    "third_party/axe-core": "98b94c70b8d4c6e39b0271edae8d7e166d98df57",
+    "third_party/blink/common": "80e8682e0b78941581da3d32992e7f5ef54dd4da",
+    "third_party/blink/public": "0120f7b901569b9e9bd3a3bc2901686d0889195b",
+    "third_party/blink/renderer": "4ea2eb8814cbf42d01290e6ee8d166d864388016",
+    "third_party/blink/tools": "c0ee686643a602b741b0a015db1955984a9aacbc",
+    "third_party/hunspell": "e978a47f824b0890aecdd43b93ceb87a1c0fa117",
+    "third_party/hyphenation-patterns": "34784441814347c7d386326888797dd317993051",
+    "third_party/isimpledom": "06a40b2d5063fad3c039b5b105917616833cb54b",
+    "third_party/libusb": "65c5cab8aa9b3515da2538ba11feaf062b182c2c",
+    "third_party/rust/chromium_crates_io/vendor/symphonia-bundle-flac-v0_6": "604b531f85393506731073cffe49f7f5d28a49dd",
+    "third_party/rust/chromium_crates_io/vendor/symphonia-bundle-mp3-v0_6": "7bd24748994f9c214d944d82ea5e546f24e18694",
+    "third_party/rust/chromium_crates_io/vendor/symphonia-codec-pcm-v0_6": "86a0175f28028f04a06310965722efe400d993ad",
+    "third_party/rust/chromium_crates_io/vendor/symphonia-codec-vorbis-v0_6": "0d071b3320ef5ad93ec459f4921e8dfb09ab673a",
+    "third_party/rust/chromium_crates_io/vendor/symphonia-common-v0_6": "9c04cad90b072188ca4fd03dd9e5603bfcfba0e5",
+    "third_party/rust/chromium_crates_io/vendor/symphonia-core-v0_6": "addc4db5d6b7a1d54bd286b7c1b87f71350c5e1a",
+    "third_party/rust/chromium_crates_io/vendor/symphonia-metadata-v0_6": "5e1178b6d564eed96f0556cea38f9a26e51bf453",
+    "third_party/rust/chromium_crates_io/vendor/symphonia-v0_6": "79fc8c3ffae03c02d2efbda94f0e3ef8420a4bd9",
+    "third_party/rust/symphonia": "83d77181e4dd4d6f2aa744ac8a4436c9f805975c",
+    "third_party/rust/symphonia_bundle_flac": "3514b2ca50b2e71d161343b1a42ef37884c45a14",
+    "third_party/rust/symphonia_bundle_mp3": "b7bc4acbaaccea5266654658cb8c7c860953f397",
+    "third_party/rust/symphonia_codec_pcm": "2ea664a88e552ee284bf2be39cbcd20edaf760fc",
+    "third_party/rust/symphonia_codec_vorbis": "2b6c5d5811a4feb6eba4c8a10c6b2ca0cf22caf1",
+    "third_party/rust/symphonia_common": "aa5dc9e66c9e45fb79d86caf6f7460587ca77b7b",
+    "third_party/rust/symphonia_core": "fd3313c5de573345182cb3bb334e5456b9370a0d",
+    "third_party/rust/symphonia_metadata": "8038831ec9e0e7aeed75c66c828c587dfb90e3d6",
+    "tools/clang/scripts": "e9acfb9af4aadf395c6917aac41a170a82c378af",
+    "tools/grit": "60ccb86acb266b4f7546be2da04f68fafc2f8412",
+    "tools/licenses": "500364d365b2f40e39cf5b00b5a93735ecef78b9",
+    "tools/rust": "9e82d22e6778fd5f1c72626fc9fa8f51619b798a",
+    "url/third_party/mozilla": "473ffe26547fb4ae07bec621dfa01fa1cc10be9d"
+  },
+  "blobs": {
+    ".gn": "66bd4aa035340330e8238bcb5dd946f538b6a973",
+    "BUILD.gn": "0bd5d40ff7086c14f4e74a573d7b9d4ab89f2c8e",
+    "DEPS": "3f29da4cf6dc12c4c3684c13016447682062d702",
+    "LICENSE": "2249a28657f86c645f8978b75babc1bd52aca318",
+    "chrome/VERSION": "e73027be9650736a12430aa678b39978833b4d74",
+    "media/BUILD.gn": "5c60f7e0807c8a88c9f5904aa85422f26f4a8093",
+    "media/media_options.gni": "66124b88ad7a751c1db741c2927a36340a3e14c7",
+    "third_party/blink/DEPS": "09aa579076b1484687b15076e7ae2bdb6055182a",
+    "third_party/blink/LICENSE_FOR_ABOUT_CREDITS": "fc77db598d5c89e6b8c8e9edc432c1290bb5ff75",
+    "third_party/blink/README.md": "ca5a615dd4d3eff121ce24bf2d7060ea9268eaff",
+    "third_party/eigen3/BUILD.gn": "826362337901912d3c14937fe7b2e77e2a2160c0",
+    "third_party/eigen3/LICENSE": "ee6256cdb62a765749a71aae3abea32884301cd1",
+    "third_party/eigen3/README.chromium": "8a3ebae3153e02eb52b97bef9b6a4da266f81e5f",
+    "third_party/rust/chromium_crates_io/Cargo.lock": "3b893fce582a3239cff8c29bc27150fde45deca4",
+    "third_party/rust/chromium_crates_io/Cargo.toml": "6f32758e223da42cc79109b21d4df10bcd7a3324"
+  },
+  "verify": {
+    "electron/.github/actions/build-electron/action.yml": "a8959d6bbd16c57723b6c91ef3f4631d0d306270",
+    "electron/.github/workflows/release-build.yml": "00e36255815f2b39f025f5696e9a56e67c96386d",
+    "electron/BUILD.gn": "ef5c8e2c13f875c84b12ccbcc312ad90e5a72f5f",
+    "electron/DEPS": "f8f0a75676bc8bef8bc15ab167c1c16c70597acb",
+    "electron/build/args/all.gn": "5e5fdd5777744ea3f5fec6b87d7ca8cfaafa33d6",
+    "electron/build/args/ffmpeg.gn": "c25abfd25fa4bcc5c52aac6c04bb2b7b95141139",
+    "electron/build/args/release.gn": "59326deae7980cbbe82e6305eb939e0a668ec20d",
+    "electron/patches/config.json": "b3f4f9f6bcb33bafd995553611b6d4b63ecde19f",
+    "electron/patches/ffmpeg/.patches": "4589cf97223beb2e9c856199d6e6183932e19d6c",
+    "electron/patches/ffmpeg/link_with_loader_path.patch": "2b0311ce5bca38db638f54b1ffc29d5325e6d3e7",
+    "third_party/ffmpeg/BUILD.gn": "19fa87fa99f4c5c6bbc57515cef2f0a1b1539ca3",
+    "third_party/ffmpeg/chromium/config/Chromium/mac/arm64/config.h": "a96b4ffe0b2b7574153aaab0ec3f2c3dac2f5682",
+    "build/config/BUILDCONFIG.gn": "2bd205bd7e85fcccf6c3ce308da2f93a622d578e"
+  }
+}

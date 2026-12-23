@@ -1,0 +1,12 @@
+[package]
+name = "ariolos-render"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "The self-confinement of score workers (POSIX)"
+
+[dependencies]
+ariolos-process = { path = "../ariolos-process" }
+
+[target.'cfg(unix)'.dependencies]
+libc.workspace = true

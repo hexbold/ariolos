@@ -1,0 +1,20 @@
+[
+  {
+    "bars": [],
+    "code": "ly.layout_removed",
+    "count": 3,
+    "details": [
+      "set-global-staff-size",
+      "set-default-paper-size",
+      "set-paper-size"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

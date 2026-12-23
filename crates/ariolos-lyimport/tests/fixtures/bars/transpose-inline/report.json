@@ -1,0 +1,48 @@
+[
+  {
+    "bars": [],
+    "code": "ly.assembly_named",
+    "count": 1,
+    "details": [
+      "staffA"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 2,
+    "details": [
+      "staffA"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 1,
+    "details": [
+      "theme"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.transposed",
+    "count": 2,
+    "details": [
+      "c>d"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.unused_removed",
+    "count": 1,
+    "details": [
+      "theme"
+    ]
+  }
+]

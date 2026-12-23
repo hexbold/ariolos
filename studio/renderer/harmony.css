@@ -1,0 +1,47 @@
+#editStrip [data-tool=harmony]{font:700 16px Georgia,serif;padding-inline:4px;min-width:28px;color:var(--deep)}
+#editStrip [data-tool=changeHarmony]{background:var(--panel);color:var(--deep)}
+@container(max-width:1140px){
+  #editStrip #noteTools .expression{gap:1px}
+  #editStrip #noteTools .stepper{min-width:0}
+  #editStrip #noteTools .expression button{padding-inline:3px}
+}
+@container(max-width:980px){
+  #editStrip #noteTools .expression button{padding-inline:2px}
+  #editStrip #noteTools .editGroup+.editGroup{padding-left:3px}
+  #editStrip #noteTools .expression select{padding-inline:1px;max-width:79px}
+}
+@container(max-width:940px){
+  #editStrip #markTools:has([data-tool=changeHarmony]:not([hidden])) #markHint{display:none}
+}
+
+dialog.harmonyDialog{inset:var(--chord-y,12px) auto auto var(--chord-x,12px);margin:0;width:min(398px,95vw);max-height:calc(100vh - 20px);border-radius:14px;box-shadow:0 12px 52px #0e201f33}
+dialog.harmonyDialog::backdrop{background:#03191608;backdrop-filter:none}
+.harmonyDialog>.panelTitle{padding:10px 15px 0}
+.harmonyDialog #dialogBody{padding:0 16px 14px}
+.harmonyForm{display:grid;min-width:0;gap:9px}
+.harmonyEntry,.harmonyShortcuts,.harmonyActions{display:flex;align-items:center;gap:5px}
+.harmonyForm button,.harmonyForm select{font-size:13px;border-radius:6px;min-width:30px;background:var(--soft);padding:0 8px;height:31px}
+.harmonyForm button:hover:not(:disabled),.harmonyShortcuts button[aria-pressed=true]{color:var(--deep);background:var(--pale)}
+.harmonyForm .primary{background:var(--deep);color:var(--panel);padding:0 16px;margin-left:auto}
+.harmonyForm .harmonyEntry :is(button,select){height:38px;font-size:18px}
+.harmonyEntry input{min-width:0;flex:1;font-size:20px;font-weight:600;line-height:1.2;padding:7px 10px;border:1px solid var(--line);border-radius:7px}
+.harmonyShortcuts button{font-size:13px;height:26px;flex:auto;padding-inline:3px}
+.harmonyWhere,.harmonyHint{color:var(--dim);font-size:12px}
+.harmonyWhere{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.harmonyLocation{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.harmonyLocation select{height:26px;flex:none;font-size:12px}
+.harmonySplit{font-size:13px;background:var(--pale);color:var(--deep);padding:7px 10px;border-radius:6px}
+.harmonyStatus{font-size:13px;min-height:18px;overflow-wrap:anywhere}
+.harmonyHint{white-space:pre-wrap}
+.harmonyActions{border-top:1px solid var(--line);padding-top:10px}
+.harmonyForm[aria-busy=true] .harmonyWhere{color:var(--deep)}
+.harmonyListen,.harmonyListen label,.harmonyDiagram,.gripChoice{display:flex;align-items:center;gap:7px}
+.harmonyListen label{margin-left:auto;font-size:13px;cursor:pointer}
+.harmonyListen input{accent-color:var(--deep);width:16px;height:16px;margin:0}
+.harmonyListen button svg,.gripOptions button svg{width:15px;height:15px}
+.harmonyListen button[aria-expanded=true]{background:var(--pale);color:var(--deep)}
+.harmonyDiagram{border:1px solid var(--line);border-radius:8px;justify-content:space-evenly;padding:8px 0;min-height:132px}
+.harmonyDiagram>svg{width:147px;height:115px;color:var(--fg)}
+.gripOptions{display:grid;gap:7px;text-align:center}
+.gripChoice{justify-content:space-between;font:12px Geist,monospace}
+.gripChoice button{height:25px}

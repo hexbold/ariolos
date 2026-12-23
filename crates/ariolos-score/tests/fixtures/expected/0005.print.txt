@@ -1,0 +1,17 @@
+\version "2.24.0"
+\language "english"
+
+% café 𝄞   end 
+
+% é
+a.1 = { c'4-"éé𝄞中" %{ padded %} d'4 e'4 f'4 }
+b.1 = { c2                           d2      } % ü 
+
+a.2 = \relative c' { c4 }
+b.2 = \fixed c' { c4 }
+
+a.3 = \transpose c d { c4 } % kept  
+
+x = {
+  %    spaced   
+}

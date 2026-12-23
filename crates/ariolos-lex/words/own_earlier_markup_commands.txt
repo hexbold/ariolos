@@ -1,0 +1,6 @@
+# Ariolos list: markup commands of LilyPond 2.24 that the importers read in older files.
+# LilyPond 2.26.0 does not define them. Each one takes one markup argument.
+# Format: <word> <argument count>. Comparison is exact (case-sensitive).
+medium 1
+roman 1
+text 1

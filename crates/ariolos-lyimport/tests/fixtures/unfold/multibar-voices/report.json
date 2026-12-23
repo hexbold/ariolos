@@ -1,0 +1,46 @@
+[
+  {
+    "bars": [],
+    "code": "ly.barchecks",
+    "count": 3,
+    "details": [
+      "organ"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "4"
+    ],
+    "code": "ly.multibar",
+    "count": 2,
+    "details": [
+      "org.1",
+      "org.4"
+    ]
+  },
+  {
+    "bars": [
+      "2",
+      "3",
+      "5"
+    ],
+    "code": "ly.relabelled",
+    "count": 3,
+    "details": [
+      "org.1>2",
+      "org.1>3",
+      "org.4>5"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.voices_split",
+    "count": 1,
+    "details": [
+      "org.1"
+    ]
+  }
+]

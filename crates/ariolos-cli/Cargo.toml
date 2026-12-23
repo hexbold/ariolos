@@ -1,0 +1,30 @@
+[package]
+name = "ariolos-studio-cli"
+version = "0.2.0"
+edition.workspace = true
+publish.workspace = true
+
+[[bin]]
+name = "ariolos"
+path = "src/main.rs"
+
+[dependencies]
+ariolos-audio = { path = "../ariolos-audio" }
+ariolos-core = { path = "../ariolos-core" }
+ariolos-engrave = { path = "../ariolos-engrave" }
+ariolos-import = { path = "../ariolos-import" }
+ariolos-lex = { path = "../ariolos-lex" }
+ariolos-lyimport = { path = "../ariolos-lyimport" }
+ariolos-midi = { path = "../ariolos-midi" }
+ariolos-mscz = { path = "../ariolos-mscz" }
+ariolos-musicxml = { path = "../ariolos-musicxml" }
+ariolos-score = { path = "../ariolos-score" }
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(unix)'.dependencies]
+ariolos-render = { path = "../ariolos-render" }
+
+[target.'cfg(unix)'.dev-dependencies]
+ariolos-process = { path = "../ariolos-process" }
+libc.workspace = true

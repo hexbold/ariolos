@@ -1,0 +1,77 @@
+'use strict'
+
+const test = require('node:test')
+const assert = require('node:assert/strict')
+const { emptyScore } = require('../templates.cjs')
+const { engrave } = require('../engine.cjs')
+const { openEditor } = require('./renderer-fixture.cjs')
+
+test('Cmd-click printed rests, extend the run, unpick, preview, refine by beat and save only plain rests', async t => {
+  const source = emptyScore('piano', 'Pausen').replace('upper.1 = { R1 }',
+    "upper.1 = { r4 c'4 r4 r4 }").replace('lower.1 = { R1 }',
+    'lower.1 = { r4 d4 r4\\p r4 }\nupper.2 = { R1 }\nlower.2 = { e2 r2 }')
+    .replace(/\\(upper|lower)\.1 \|/g, '\\$1.1 | \\$1.2 |')
+  const { $, key, read, editor, until, tool, session, window } = await openEditor(t, source, 'en')
+  const page = (await engrave(source)).pages[0], paper = $('.paper')
+  const width = 1800, height = width * page.height_mm / page.width_mm
+  paper.getBoundingClientRect = () => ({ x: 0, y: 0, width, height })
+  function click(id, options) {
+    const a = page.anchors.find(item => item.a === 'n:' + id)
+    assert.equal(a.role, 'rest')
+    paper.dispatchEvent(new window.MouseEvent('click', { bubbles: true, clientX: (a.left + a.width / 2) * width,
+      clientY: (a.top + a.height / 2) * height, ...options }))
+  }
+  click('upper.1:0')
+  click('lower.1:0', { metaKey: true })
+  assert.equal($('#pickCount').textContent, '2 rests')
+  assert.equal(tool('pickHide').hidden, false)
+  assert.equal(tool('pickUp').hidden, true)
+  assert.equal(tool('pickErase').hidden, true)
+  click('lower.1:3', { shiftKey: true })
+  assert.equal($('#pickCount').textContent, '3 rests')
+  assert.equal(window.document.querySelectorAll('.pickedItem').length, 3)
+  $('#pickList button:last-child').click()
+  assert.equal($('#pickCount').textContent, '2 rests')
+  await key('v')
+  await until(() => $('#rebarApply'), 'Hide with V')
+  assert.equal($('#rebarApply').textContent, 'Hide')
+  $('#rebarCancel').click()
+  assert.equal(await read(), source)
+  assert.equal($('#pickCount').textContent, '2 rests')
+  await key('Enter')
+  assert.equal($('.similarHeader [role=status]').textContent, '2 of 2 selected')
+  $('#similarAdd').click()
+  assert.equal($('.similarHeader [role=status]').textContent, '3 of 3 selected')
+  $('#similarBack').click()
+  $('#similarReset').click()
+  const menu = $('#setting-similarValue')
+  function choose(value) {
+    menu.value = value
+    menu.dispatchEvent(new window.Event('change', { bubbles: true }))
+  }
+  choose('full')
+  assert.equal($('.similarHeader [role=status]').textContent, '1 of 1 selected')
+  choose('all')
+  assert.equal($('.similarHeader [role=status]').textContent, '7 of 7 selected')
+  choose('exact')
+  $('#sameBeat').click()
+  assert.equal($('.similarHeader [role=status]').textContent, '2 of 2 selected')
+  $('#similarPreview').click()
+  await until(() => $('#rebarApply'), 'Preview only first beats')
+  assert.equal($('#rebarApply').textContent, 'Hide')
+  $('#rebarBack').click()
+  assert.equal($('#sameBeat').checked, true)
+  $('#similarPreview').click()
+  await until(() => $('#rebarApply'), 'Confirm first beats')
+  $('#rebarApply').click()
+  await until(() => $('#editStrip').getAttribute('aria-busy') === 'false' &&
+    $('#pickTools').hidden && tool('restVisibility').classList.contains('hasHidden'), 'Saved in both staves')
+  assert.equal(await read(), source.replaceAll('= { r4 ', '= { s4 '))
+  assert.equal(editor.editPoint().index, 1)
+  await key('v', { shiftKey: true })
+  assert.equal(window.document.querySelectorAll('#hiddenRests button[data-rest]').length, 2)
+  const state = await session.historyState()
+  await session.restore(state.previous, state.hash)
+  await until(() => editor.editPoint()?.bar && $('.noteRing'), 'Restored both rests')
+  assert.equal(await read(), source)
+})

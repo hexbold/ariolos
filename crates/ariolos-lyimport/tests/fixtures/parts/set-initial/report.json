@@ -1,0 +1,19 @@
+[
+  {
+    "bars": [],
+    "code": "ly.heads_ordered",
+    "count": 1,
+    "details": [
+      "cello"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.with",
+    "count": 2,
+    "details": [
+      "instrumentName",
+      "midiInstrument"
+    ]
+  }
+]

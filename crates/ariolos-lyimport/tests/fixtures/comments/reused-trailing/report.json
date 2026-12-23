@@ -1,0 +1,24 @@
+[
+  {
+    "bars": [
+      "3"
+    ],
+    "code": "ly.relabelled",
+    "count": 2,
+    "details": [
+      "mel.1>3",
+      "bass.1>3"
+    ]
+  },
+  {
+    "bars": [
+      "3"
+    ],
+    "code": "ly.unfolded",
+    "count": 2,
+    "details": [
+      "mel.1",
+      "bass.1"
+    ]
+  }
+]

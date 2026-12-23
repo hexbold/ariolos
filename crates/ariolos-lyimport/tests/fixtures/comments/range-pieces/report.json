@@ -1,0 +1,96 @@
+[
+  {
+    "bars": [
+      "2",
+      "4",
+      "7"
+    ],
+    "code": "ly.bar_barchecks",
+    "count": 3,
+    "details": [
+      "mel.2",
+      "mel.4",
+      "mel.7"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "3",
+      "5"
+    ],
+    "code": "ly.bar_header",
+    "count": 3,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.barchecks",
+    "count": 3,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "5"
+    ],
+    "code": "ly.comment_renumbered",
+    "count": 2,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "3",
+      "6"
+    ],
+    "code": "ly.multibar",
+    "count": 3,
+    "details": [
+      "mel.4",
+      "mel.1"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7"
+    ],
+    "code": "ly.relabelled",
+    "count": 7,
+    "details": [
+      "mel.4>1",
+      "mel.4>2",
+      "mel.1>3",
+      "mel.1>4",
+      "mel.3>5",
+      "mel.4>6",
+      "mel.4>7"
+    ]
+  },
+  {
+    "bars": [
+      "6"
+    ],
+    "code": "ly.unfolded",
+    "count": 1,
+    "details": [
+      "mel.4"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

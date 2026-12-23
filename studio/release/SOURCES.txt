@@ -1,0 +1,54 @@
+Third-party sources for Ariolos Studio
+======================================
+
+Extract electron-44.13.3-runtime-sources.tar.gz and follow the instructions in
+that archive. It contains upstream code, version pins and build definitions.
+The Chromium FFmpeg sources are under src/third_party/ffmpeg at revision
+2b68d2babae73714846961fb0ee47e3b3d2e39a9. Electron's corresponding patches
+are in src/electron/patches/ffmpeg, in the order given by its .patches file.
+Apply the patch series once, as part of Electron's normal build. Studio
+uses the upstream releases for macOS (arm64), Windows (x64) and Linux (x64),
+each with the matching FFmpeg library from Electron's official
+ffmpeg-v44.13.3-darwin-arm64.zip, -win32-x64.zip or -linux-x64.zip
+(build/args/ffmpeg.gn, Chromium branding, proprietary_codecs=false).
+Packaging also changes the executable name and the packaged application
+files, and on macOS app metadata, icons, helper names and signatures.
+
+The build commands in that archive are written for macOS. The archive holds
+the sources for all three systems, among them libusb for macOS. For Windows and Linux
+set target_cpu="x64", leave out v8_snapshot_toolchain and follow
+electron/docs/development/build-instructions-windows.md or
+build-instructions-linux.md there. The FFmpeg configurations are in
+third_party/ffmpeg/chromium/config/Chromium/win/x64 and linux/x64.
+
+Windows and Linux
+-----------------
+
+Work on a copy of the app folder. You may replace ffmpeg.dll next to
+Ariolos Studio.exe, or libffmpeg.so next to ariolos-studio, with a compatible
+build, and likewise the other files of the Electron runtime. Nothing is
+signed, and no Ariolos key is required.
+
+macOS
+-----
+
+The Electron Framework and its media library are replaceable components.
+For local experimentation, work on a copy of Ariolos Studio.app. You may
+substitute a compatible build of Electron Framework.framework in
+Contents/Frameworks or a compatible libffmpeg.dylib in
+Contents/Frameworks/Electron Framework.framework/Versions/A/Libraries.
+Keep the framework layout and install names. No Ariolos key is required.
+After changing a binary on Apple silicon, sign your own modified copy.
+For a local app copy in the current folder you can run
+
+    codesign --force --deep --sign - "Ariolos Studio.app"
+    codesign --verify --deep --strict "Ariolos Studio.app"
+
+This replaces the copy's signature with a local signature. It does not
+preserve a Developer ID signature or Apple notarization. Leave macOS
+security settings enabled. No changes to the system's trust store are needed.
+
+The Electron runtime remains under its own licenses.
+Ariolos Studio and the Ariolos engine are licensed under the PolyForm
+Noncommercial License 1.0.0. Their source code is not part of this archive.
+It is at https://github.com/hexbold/ariolos

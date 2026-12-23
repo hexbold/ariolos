@@ -1,0 +1,11 @@
+[package]
+name = "ariolos-mscz"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "MuseScore 4 .mscz from the Ariolos MusicXML export, written without MuseScore"
+
+[dependencies]
+ariolos-gm = { path = "../ariolos-gm" }
+# Read-only XML DOM, pure Rust, MIT OR Apache-2.0.
+roxmltree = { version = "=0.21.1", default-features = false, features = ["std"] }

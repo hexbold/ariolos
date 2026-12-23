@@ -1,0 +1,42 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.barified",
+    "count": 3,
+    "details": [
+      "music"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 3,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.heads_ordered",
+    "count": 1,
+    "details": [
+      "music"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "music"
+    ]
+  }
+]

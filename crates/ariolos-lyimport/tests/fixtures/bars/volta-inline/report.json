@@ -1,0 +1,44 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "code": "ly.barified",
+    "count": 5,
+    "details": [
+      "music"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 3,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "music"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.volta_removed",
+    "count": 1,
+    "details": [
+      "music"
+    ]
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_merged",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_moved",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_tagged",
+    "count": 3,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.reordered",
+    "count": 6,
+    "details": [
+      "ob.1",
+      "ob.2",
+      "vln.1",
+      "vln.2",
+      "vc.1",
+      "vc.2"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.stream_banner",
+    "count": 4,
+    "details": [
+      "fl",
+      "ob",
+      "vln",
+      "vc"
+    ]
+  }
+]

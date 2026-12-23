@@ -1,0 +1,5 @@
+#!/usr/bin/env node
+import {createRequire} from 'node:module';
+const run = createRequire(import.meta.url)('./cli.cjs');
+process.stdout.on('error',error=>{ if(error.code!=='EPIPE') throw error; });
+process.exitCode = await run(process.argv.slice(2));

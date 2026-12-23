@@ -1,0 +1,21 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 2,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.late_post",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  }
+]

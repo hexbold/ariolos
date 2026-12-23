@@ -1,0 +1,22 @@
+[workspace]
+members = ["crates/*"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace.dependencies]
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = { version = "=1.0.150", features = ["raw_value", "float_roundtrip", "arbitrary_precision"] }
+libc = "=0.2.186"
+
+[profile.release]
+debug = 0
+strip = "symbols"
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false

@@ -1,0 +1,29 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.bar_header",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 2,
+    "details": [
+      "sketch",
+      "alt.1"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.unused_removed",
+    "count": 3,
+    "details": [
+      "alt.1",
+      "mel.3",
+      "sketch"
+    ]
+  }
+]

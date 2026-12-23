@@ -1,0 +1,11 @@
+[
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 2,
+    "details": [
+      "toLower",
+      "toUpper"
+    ]
+  }
+]

@@ -1,0 +1,23 @@
+[package]
+name = "ariolos-import"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "MusicXML and MIDI import to the Ariolos score model at sounding pitch, and the import note check"
+
+[dependencies]
+ariolos-gm = { path = "../ariolos-gm" }
+ariolos-engrave = { path = "../ariolos-engrave" }
+ariolos-score = { path = "../ariolos-score" }
+# Raw deflate for .mxl members, pure Rust, MIT OR Zlib OR Apache-2.0.
+miniz_oxide = { version = "=0.9.1", default-features = false, features = ["with-alloc"] }
+# Read-only XML DOM, pure Rust, MIT OR Apache-2.0; the version ariolos-musicxml-check pins.
+roxmltree = { version = "=0.21.1", default-features = false, features = ["std"] }
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+# The round-trip tests export LilyPond source to MusicXML.
+ariolos-musicxml = { path = "../ariolos-musicxml" }
+# The MIDI import tests render reference MIDI with the MIDI writer.
+ariolos-midi = { path = "../ariolos-midi" }

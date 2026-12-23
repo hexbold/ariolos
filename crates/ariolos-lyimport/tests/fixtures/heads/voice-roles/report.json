@@ -1,0 +1,40 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.heads_added",
+    "count": 8,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time",
+      "\\tempo",
+      "\\bar"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_moved",
+    "count": 8,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time",
+      "\\tempo",
+      "\\voiceOne",
+      "\\voiceTwo"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 1,
+    "details": [
+      "global"
+    ]
+  }
+]

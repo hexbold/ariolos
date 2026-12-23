@@ -1,0 +1,64 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.bar_barchecks",
+    "count": 3,
+    "details": [
+      "mel.1",
+      "mel.2"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.barchecks",
+    "count": 2,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [
+      "0"
+    ],
+    "code": "ly.heads_added",
+    "count": 1,
+    "details": [
+      "\\partial"
+    ]
+  },
+  {
+    "bars": [
+      "0"
+    ],
+    "code": "ly.heads_moved",
+    "count": 1,
+    "details": [
+      "\\partial"
+    ]
+  },
+  {
+    "bars": [
+      "0"
+    ],
+    "code": "ly.multibar",
+    "count": 1,
+    "details": [
+      "mel.0"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.relabelled",
+    "count": 2,
+    "details": [
+      "mel.0>1",
+      "mel.0>2"
+    ]
+  }
+]

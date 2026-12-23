@@ -1,0 +1,32 @@
+[
+  {
+    "bars": [],
+    "code": "ly.block_comment",
+    "count": 6,
+    "details": []
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_moved",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.heads_ordered",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

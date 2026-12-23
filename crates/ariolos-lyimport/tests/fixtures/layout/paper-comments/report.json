@@ -1,0 +1,29 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.duration",
+    "count": 3,
+    "details": [
+      "mel.1"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.layout_removed",
+    "count": 3,
+    "details": [
+      "\\paper",
+      "\\layout"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

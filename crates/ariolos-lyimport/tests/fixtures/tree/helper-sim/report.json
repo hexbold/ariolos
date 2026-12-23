@@ -1,0 +1,32 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_added",
+    "count": 2,
+    "details": [
+      "\\key",
+      "\\time"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_moved",
+    "count": 2,
+    "details": [
+      "\\time",
+      "\\key"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 1,
+    "details": [
+      "global"
+    ]
+  }
+]

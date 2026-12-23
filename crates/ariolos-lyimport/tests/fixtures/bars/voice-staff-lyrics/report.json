@@ -1,0 +1,66 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.barified",
+    "count": 3,
+    "details": [
+      "mel"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 1,
+    "details": [
+      "mel"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 3,
+    "details": [
+      "\\clef",
+      "\\key",
+      "\\time"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.lyrics",
+    "count": 1,
+    "details": [
+      "vWords"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "mel"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.staff_added",
+    "count": 1,
+    "details": [
+      "mel"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.unfolded",
+    "count": 1,
+    "details": [
+      "mel"
+    ]
+  }
+]

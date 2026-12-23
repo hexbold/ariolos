@@ -1,0 +1,20 @@
+[
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 2,
+    "details": [
+      "vn",
+      "vb"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_equalizer",
+    "count": 2,
+    "details": [
+      "vn",
+      "vb"
+    ]
+  }
+]

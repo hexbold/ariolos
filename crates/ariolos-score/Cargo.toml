@@ -1,0 +1,19 @@
+[package]
+name = "ariolos-score"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[features]
+# Test-only: builds serde_json with `arbitrary_precision`, as the root workspace does, so the
+# suite can run in both number modes (see src/json_number.rs):
+#   cargo test -p ariolos-score
+#   cargo test -p ariolos-score --features test-arbitrary-precision
+test-arbitrary-precision = ["serde_json/arbitrary_precision"]
+
+[dependencies]
+ariolos-lex = { path = "../ariolos-lex" }
+serde = { version = "=1.0.228", features = ["derive"] }
+# Not the workspace entry, which always turns on `arbitrary_precision`: this crate is also
+# tested without it. `float_roundtrip` makes floats parse exactly as they do with it.
+serde_json = { version = "=1.0.150", features = ["float_roundtrip"] }

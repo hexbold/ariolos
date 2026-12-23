@@ -1,0 +1,15 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.reordered",
+    "count": 6,
+    "details": [
+      "bass.1",
+      "bass.2",
+      "\\header"
+    ]
+  }
+]

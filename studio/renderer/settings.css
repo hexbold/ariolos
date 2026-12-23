@@ -1,0 +1,48 @@
+dialog.scoreSettings{width:544px;max-width:92vw}
+.scoreSettings #dialogBody{grid-template-columns:minmax(0,1fr)}
+.settingsForm,.settingsForm fieldset{display:grid;gap:15px;min-width:0}
+.settingsForm fieldset{border:none;margin:0;padding:0;grid-template-columns:minmax(0,1fr) 116px 170px;column-gap:12px}
+.settingField{display:grid;min-width:0;grid-template-columns:minmax(0,1fr);gap:6px}
+.settingField:has(>input:not([type=number])){grid-column:1/-1}
+.settingField:has(>.tapTempo){grid-template-columns:minmax(0,1fr) 69px}
+.settingField label{font-size:14px;font-weight:600;grid-column:1/-1}
+.settingField input,.settingField select{
+  min-width:0;height:39px;border:1px solid var(--line);border-radius:8px;
+  background:var(--bg);color:var(--fg);font:500 15px Hanken,system-ui,sans-serif;padding:0 10px
+}
+.settingField select{padding-inline:6px}
+.settingField input:disabled,.settingField select:disabled{opacity:1;color:var(--dim);background:var(--soft);cursor:default}
+.settingField input[type=number]{font-family:Geist,monospace}
+.tapTempo{color:var(--deep);background:var(--pale);font-size:14px;padding-inline:5px}
+.tapTempo:hover:not(:disabled){box-shadow:inset 0 0 0 1px var(--deep);background:var(--pale)}
+.tapTempo:active:not(:disabled){color:var(--panel);background:var(--deep)}
+.settingHint{display:flex;align-items:flex-start;gap:7px;line-height:1.45}
+.settingHint svg{width:16px;height:16px;margin-top:1px}
+.settingsForm .errorText{font-size:13px;color:var(--red)}
+.settingsForm .errorText:empty{display:none}
+.settingControls{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding-top:15px;border-top:1px solid var(--line)}
+@media(max-width:550px){
+  .settingsForm fieldset{grid-template-columns:minmax(0,1fr) 116px}
+  .settingField:has(>.tapTempo){grid-column:1/-1}
+  .settingControls{flex-wrap:wrap}
+}
+
+.changeTabs{background:var(--soft);border-radius:8px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1.45fr;padding:3px;gap:4px}
+.localChanges .changeTabs button{padding-inline:3px;white-space:normal;height:auto;min-height:34px}
+@media(max-width:500px){.changeTabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.changeTabs button{font-size:14px}
+.changeTabs button[aria-pressed=true]{background:var(--deep);color:var(--panel)}
+.changeTabs button:not([aria-pressed=true]):hover{background:var(--panel)}
+.changePanels .changePanel{grid-template-columns:repeat(2,minmax(0,1fr))}
+.changePanel .settingField:first-child,.changePanel .settingHint{grid-column:1/-1}
+.localChanges .settingControls .danger{margin-right:auto;color:var(--red)}
+.groupChoices{display:flex;flex-wrap:wrap;gap:6px}
+.groupChoices button{height:30px;font-size:13px;font-variant-numeric:tabular-nums;background:var(--soft);border:1px solid transparent;padding:0 10px}
+.groupChoices button[aria-pressed=true]{color:var(--deep);background:var(--pale);border-color:var(--deep)}
+.groupChoices button:hover{border-color:var(--deep)}
+#setting-meterGroups[aria-invalid=true]{border-color:var(--red)}
+#editStrip [data-tool=changeSignature]{background:var(--panel);color:var(--deep);max-width:225px;overflow:hidden;text-overflow:ellipsis;display:block}
+#editStrip [data-tool=changes]{color:var(--deep);padding-inline:6px;gap:4px}
+@container(max-width:1150px){
+  #editStrip [data-tool=changes] .caption{display:none}
+}

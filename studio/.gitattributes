@@ -1,0 +1,2 @@
+# Distribute upstream license texts verbatim, including original line endings and spaces.
+licenses/*.txt -text whitespace=-trailing-space

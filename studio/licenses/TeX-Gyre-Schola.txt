@@ -1,0 +1,56 @@
+TeX Gyre Schola 2.005
+=====================
+
+Ariolos Studio partial distribution
+-----------------------------------
+Ariolos Studio distributes the following selection from the TeX Gyre
+Schola package as a Derived Work under the GUST Font License 1.0 and
+the LaTeX Project Public License 1.3c or later.
+
+Changes and supplied files (LPPL clauses 2, 6 and 7)
+---------------------------------------------------
+File                             Change to the original OpenType file
+texgyreschola-regular.otf        None
+texgyreschola-italic.otf         None
+texgyreschola-bold.otf           None
+texgyreschola-bolditalic.otf     None
+
+The only package change is the selection of these four fonts. The
+remaining components, including Type 1 fonts, font metrics, TeX support
+files, sources and package documentation, are omitted. Each font keeps
+its original data and name. The engraver embeds the four files and
+Ariolos Studio also supplies them individually with this notice.
+
+This selection is for the Ariolos Studio engraver. It supplies no TeX
+installation or replacement package. Direct questions and bug reports
+about this distribution to the Ariolos Studio maintainers. No support
+from the original authors or GUST is implied.
+
+Original Work
+-------------
+The complete TeX Gyre collection contains the original Schola package.
+The Schola manifest identifies all files belonging to version 2.005.
+
+https://ctan.org/pkg/tex-gyre-schola
+https://mirrors.ctan.org/fonts/tex-gyre.zip
+https://mirrors.ctan.org/fonts/tex-gyre/doc/MANIFEST-TeX-Gyre-Schola.txt
+
+Copyright notice in all four OpenType files
+--------------------------------------------
+Copyright 2006, 2009 for TeX Gyre extensions by B. Jackowski and J.M. Nowacki
+(on behalf of TeX users groups). This work is released under the GUST Font
+License --  see http://tug.org/fonts/licenses/GUST-FONT-LICENSE.txt for details.
+
+Additional attribution in the Schola 2.005 manifest
+---------------------------------------------------
+Copyright 2007--2009 for TeX Gyre extensions by B. Jackowski
+and J.M. Nowacki (on behalf of TeX Users Groups). Vietnamese
+characters were added by Han The Thanh.
+
+License texts supplied with this notice
+----------------------------------------
+GUST-FONT-LICENSE.txt
+https://www.gust.org.pl/fonts/licenses/GUST-FONT-LICENSE.txt
+
+LPPL-1.3c.txt
+https://www.latex-project.org/lppl/lppl-1-3c.txt

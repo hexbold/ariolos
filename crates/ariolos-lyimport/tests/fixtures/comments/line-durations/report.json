@@ -1,0 +1,30 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.barified",
+    "count": 3,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 15,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 3,
+    "details": [
+      "melody"
+    ]
+  }
+]

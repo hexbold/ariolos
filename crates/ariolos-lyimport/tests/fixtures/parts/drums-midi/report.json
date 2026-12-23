@@ -1,0 +1,23 @@
+[
+  {
+    "bars": [],
+    "code": "ly.drums_midi",
+    "count": 2,
+    "details": [
+      "cym",
+      "kit"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.reordered",
+    "count": 2,
+    "details": [
+      "kit.1",
+      "kit.2"
+    ]
+  }
+]

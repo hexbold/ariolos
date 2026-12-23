@@ -1,0 +1,67 @@
+name: Install and open Studio
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    name: Studio on ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: studio
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Set up a Linux desktop
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y xvfb xauth xdotool xdg-user-dirs desktop-file-utils dbus-x11 libgtk-3-0t64 libasound2t64 libnss3 libgbm1
+          mkdir -p "$HOME/Desktop"
+          xdg-user-dirs-update --set DESKTOP "$HOME/Desktop"
+      - run: rustup default stable
+      - run: npm ci
+      - run: npm run setup
+      - name: Allow the sandbox as setup tells Ubuntu users to
+        if: runner.os == 'Linux'
+        run: |
+          if [ -f bin/ariolos-studio.apparmor ]; then
+            sudo cp bin/ariolos-studio.apparmor /etc/apparmor.d/ariolos-studio
+            sudo apparmor_parser -r /etc/apparmor.d/ariolos-studio
+          fi
+      - run: npm link
+      - name: Start from PowerShell and the Windows desktop
+        if: runner.os == 'Windows'
+        run: ./test/installed-windows.ps1
+      - name: Start from the shell and the Linux desktop
+        if: runner.os == 'Linux'
+        run: xvfb-run -a -s '-screen 0 1600x1000x24' dbus-run-session -- bash test/installed-linux.sh
+      - name: Check score rendering in the Windows app
+        if: runner.os == 'Windows'
+        env:
+          ARIOLOS_TEST_PICTURES: ${{ runner.temp }}
+        run: node --test test/launch.e2e.cjs
+      - name: Check score rendering in the Linux app
+        if: runner.os == 'Linux'
+        env:
+          ARIOLOS_TEST_PICTURES: ${{ runner.temp }}
+        run: xvfb-run -a -s '-screen 0 1600x1000x24' dbus-run-session -- node --test test/launch.e2e.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Studio-${{ runner.os }}
+          path: ${{ runner.temp }}/studio-score.png
+          if-no-files-found: error
+          retention-days: 7

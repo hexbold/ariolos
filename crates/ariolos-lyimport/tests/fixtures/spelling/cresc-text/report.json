@@ -1,0 +1,20 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "code": "ly.text_cresc",
+    "count": 5,
+    "details": [
+      "\\cresc",
+      "\\dim",
+      "\\decresc",
+      "italic"
+    ]
+  }
+]

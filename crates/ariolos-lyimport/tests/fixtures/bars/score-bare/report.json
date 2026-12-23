@@ -1,0 +1,37 @@
+[
+  {
+    "bars": [],
+    "code": "ly.assembly_named",
+    "count": 1,
+    "details": [
+      "staffA"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 2,
+    "details": [
+      "staffA"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "staffA"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.staff_added",
+    "count": 1,
+    "details": [
+      "staffA"
+    ]
+  }
+]

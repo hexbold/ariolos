@@ -1,0 +1,45 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_added",
+    "count": 1,
+    "details": [
+      "\\clef"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_moved",
+    "count": 1,
+    "details": [
+      "\\clef"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 1,
+    "details": [
+      "global"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.sounding",
+    "count": 1,
+    "details": [
+      "c3",
+      "\\clef",
+      "cb",
+      "comment:9"
+    ]
+  }
+]

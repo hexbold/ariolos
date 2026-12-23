@@ -1,0 +1,24 @@
+[
+  {
+    "bars": [],
+    "code": "ly.block_comment",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_moved",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 1,
+    "details": [
+      "mel.1"
+    ]
+  }
+]

@@ -1,0 +1,69 @@
+#pianoDock{
+  height:clamp(94px,16vh,130px);max-height:28%;min-height:80px;flex:none;
+  display:flex;flex-direction:column;background:var(--panel);border-top:1px solid var(--line)
+}
+#pianoHeader{display:flex;align-items:center;gap:3px;padding:4px 12px;font-size:13px}
+#pianoHeader button{padding:0 7px;height:25px;border-radius:6px;gap:6px}
+#pianoHeader svg{width:16px;height:16px}
+#pianoLeft svg{transform:rotate(180deg)}
+#midiSetup{font-weight:600;letter-spacing:.03em}
+#midiSetup:before{content:'';border:1px solid currentColor;width:6px;height:6px;border-radius:50%}
+#midiSetup[aria-pressed=true]{background:var(--pale);color:var(--deep)}
+#midiSetup[aria-pressed=true]:before{background:currentColor}
+#pianoDock #pianoKeys .held{background:linear-gradient(#ec974c,#ffcd8d);color:#542a00;box-shadow:inset 0 -2px 3px #a54728aa}
+#pianoDock #pianoKeys .black.held{background:linear-gradient(#934315,#e98632)}
+.midiFields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.midiFields label{display:grid;gap:5px;font-weight:600;min-width:0;font-size:14px}
+.midiFields label:first-child,.midiFields .midiHear{grid-column:1/-1}
+.midiFields .midiHear,.midiActions{display:flex;align-items:center;gap:9px}
+.midiFields select{border:1px solid var(--line);border-radius:8px;font:inherit;color:var(--fg);background:var(--bg);height:36px;padding:0 10px;width:100%}
+.midiNotice{font-size:13px;color:var(--deep)}
+.midiActions{justify-content:flex-end}
+#midiDisconnect{margin-right:auto}
+#pianoCenter{font:12px Geist,monospace;background:var(--soft)}
+#pianoReadout{min-width:30px;max-width:35%;padding-left:12px;margin-left:6px;color:var(--deep);font-weight:700;border-left:1px solid var(--line);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pianoHint{color:var(--dim);margin-right:9px;white-space:nowrap}
+#pianoInput{color:var(--deep);background:var(--pale)}
+#pianoInput[aria-pressed=true]{color:var(--panel);background:var(--deep)}
+#pianoScroll{flex:1;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;background:#282c2b}
+#pianoKeys{position:relative;min-width:1456px;height:100%;isolation:isolate}
+#pianoKeys button{
+  position:absolute;top:0;padding:0 0 6px;align-items:end;line-height:1;font-size:11px;
+  border-radius:0 0 4px 4px;transition:none;touch-action:pan-x
+}
+#pianoKeys .white{
+  width:calc(100% / 52);height:100%;color:#676d69;border-right:1px solid #838982;
+  background:linear-gradient(#cfd1cd,#f7f7f4 12%,#fff 72%,#f2f1eb);
+  box-shadow:inset 0 -3px 0 #0002,inset 0 0 0 1px #fff9
+}
+#pianoKeys .black{
+  width:calc(62% / 52);height:61%;transform:translateX(-50%);z-index:1;
+  background:linear-gradient(100deg,#181c1b,#373c3b 24%,#222625 80%,#101312);
+  border:1px solid #0e1110;border-top:none;box-shadow:inset 0 -4px 0 #0008,inset 0 -5px 0 #fff2,1px 2px 3px #0005
+}
+#pianoKeys .white[data-midi="60"]{font-weight:700;color:#205d4b}
+#pianoKeys .white:empty:is(:hover,:focus-visible)::after{content:attr(aria-label)}
+#pianoKeys [aria-pressed=true]{background:linear-gradient(#509b80,#9ce0c3);color:#163d34}
+#pianoKeys .black[aria-pressed=true]{background:linear-gradient(#134e41,#318067);border-color:#163d34}
+#pianoKeys .head::before{content:'';position:absolute;bottom:24%;width:5px;height:5px;border-radius:50%;background:#124d3b}
+#pianoKeys .black.head::before{background:#dbfff2;bottom:16%}
+#pianoKeys .white:not(:disabled):hover{background:linear-gradient(#f5ba88,#ffe4c7);color:#743609}
+#pianoKeys .black:not(:disabled):hover{background:linear-gradient(#643014,#bd601c)}
+#pianoKeys .white:not(:disabled):active,#pianoKeys .black:not(:disabled):active{background:var(--accent);box-shadow:inset 0 3px 4px #0003}
+#pianoKeys button:focus-visible{outline:2px solid var(--accent);outline-offset:-3px}
+#pianoKeys button:disabled{opacity:.68}
+@container(max-width:680px){
+  #pianoHint{display:none}
+  #pianoKeys{min-width:1248px}
+  #pianoHeader{padding-inline:6px}
+}
+@container(max-width:390px){
+  #pianoInput .caption{display:none}
+  #pianoHeader button{padding-inline:4px}
+}
+@media(max-height:650px){
+  #pianoHeader{padding-block:2px}
+  #pianoHeader button{height:22px}
+  #pianoKeys .white{padding-bottom:4px;font-size:10px}
+  #pianoKeys .white.head::before{bottom:26%;width:4px;height:4px}
+}

@@ -1,0 +1,10 @@
+[package]
+name = "ariolos-audio"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "The offline sample mixer and the MP3 encoding of the audio export"
+
+[dependencies]
+lewton = "=0.10.2"
+rusty_mp3 = "=1.7.1"

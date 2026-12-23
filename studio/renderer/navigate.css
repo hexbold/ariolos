@@ -1,0 +1,41 @@
+/* Keep the search field still as the list contracts and expands. */
+#modal.navigateDialog{width:min(434px,94vw);margin:max(7vh,45vh - 150px) auto auto}
+.navigateDialog #dialogBody{grid-template-columns:minmax(0,1fr);gap:10px;padding-bottom:19px}
+.navigateDialog #navigateQuery{height:42px;font-size:16px;background:var(--panel)}
+.navigateInfo,.navigateHint{display:flex;align-items:center}
+.navigateInfo{justify-content:space-between;flex-wrap:wrap;gap:3px 12px;font-variant-numeric:tabular-nums}
+#navigateStatus{color:var(--red)}
+.navigateDialog .navigateTabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.navigateOption .editLocation,.navigateOption .editName{
+  min-width:0;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;font-size:14px
+}
+.navigateOption .editName{margin-left:auto;color:var(--deep);max-width:38%;flex-shrink:0}
+#navigateResults{
+  max-height:clamp(80px,calc(85vh - 260px),200px);overflow:auto;
+  overscroll-behavior:contain;scrollbar-width:thin;overflow-anchor:none
+}
+.navigateRows{position:relative}
+.navigateOption{
+  position:absolute;inset-inline:0;height:var(--navigateRow);padding:0 12px;gap:10px;display:flex;
+  align-items:center;border-radius:8px;cursor:pointer;font-variant-numeric:tabular-nums
+}
+.navigateOption:hover{background:var(--soft)}
+.navigateOption[aria-selected=true]{background:var(--pale);color:var(--deep)}
+.navigateOption[aria-selected=true] small{color:inherit}
+.navigateOption small{white-space:nowrap;margin-left:auto}
+.navigateSign{
+  display:block;min-width:26px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+  font-size:14px;line-height:24px;padding:0 7px;text-align:center;border-radius:3px;
+  border:1px solid color-mix(in srgb,currentColor 65%,transparent)
+}
+.navigateDialog .settingControls{padding-top:12px}
+.navigateHint{margin-right:auto;gap:4px}
+.navigateHint kbd{
+  display:grid;place-items:center;min-width:20px;height:20px;border-radius:5px;
+  background:var(--bg);border:1px solid var(--line);font:500 13px/1 system-ui
+}
+.navigateHint kbd:last-child{margin-right:3px}
+@media(max-width:415px){
+  .navigateHint{display:none}
+  .navigateDialog #dialogBody{padding-inline:16px}
+}

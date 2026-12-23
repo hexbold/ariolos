@@ -1,0 +1,33 @@
+[
+  {
+    "bars": [],
+    "code": "ly.barchecks",
+    "count": 2,
+    "details": [
+      "melody",
+      "guitar"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.multibar",
+    "count": 2,
+    "details": [
+      "mel.1",
+      "gtr.1"
+    ]
+  },
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.relabelled",
+    "count": 2,
+    "details": [
+      "mel.1>2",
+      "gtr.1>2"
+    ]
+  }
+]

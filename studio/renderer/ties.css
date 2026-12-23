@@ -1,0 +1,19 @@
+#modal.tieDialog{width:min(510px,95vw)}
+.tieDialog #dialogBody{grid-template-columns:minmax(0,1fr)}
+.tieSummary,.tieLengthSummary,.tieMembers,.tieDots,.tieLengths{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.tieSummary,.tieLengthSummary{justify-content:space-between}
+.tieSummary{color:var(--deep);padding:10px 13px;border-radius:9px;background:var(--pale)}
+.tieSummary strong{font-size:17px}
+.tieSummary span,.tieLengthSummary output{font-variant-numeric:tabular-nums}
+.tieLengthSummary,.tieDots,.tieChoices{width:100%}
+.tieLengthSummary output{font-weight:700;color:var(--deep)}
+.tieLengths{gap:11px;padding-top:5px}
+.tieMembers+.tieLengths{border-top:1px solid var(--line);padding-top:15px}
+.tieChoices{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}
+.tieChoices button,.tieDots button,.tieMembers button{padding:7px;min-width:0;border:1px solid var(--line);font-size:14px}
+.tieChoices button{flex-direction:column;gap:2px;font-size:12px}
+.tieChoices svg{width:22px;height:26px;stroke-width:1.55}
+.tieDots button{flex:1}
+.tieMembers .tieAll{margin-left:auto;color:var(--deep)}
+.tieDialog button[aria-pressed=true]{background:var(--pale);color:var(--deep);border-color:var(--deep)}
+.tieHint{font-size:14px;color:var(--dim)}

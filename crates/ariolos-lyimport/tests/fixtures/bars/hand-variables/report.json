@@ -1,0 +1,79 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "code": "ly.barified",
+    "count": 8,
+    "details": [
+      "upper",
+      "lower"
+    ]
+  },
+  {
+    "bars": [
+      "4"
+    ],
+    "code": "ly.comments_moved",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 39,
+    "details": [
+      "upper",
+      "lower"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 1,
+    "details": [
+      "upper"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "upper"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.section_label",
+    "count": 1,
+    "details": [
+      "upper"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.spelling",
+    "count": 12,
+    "details": [
+      "lower"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.tagline",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

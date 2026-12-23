@@ -1,0 +1,45 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_moved",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 1,
+    "details": [
+      "mel.1"
+    ]
+  },
+  {
+    "bars": [
+      "3",
+      "4",
+      "5"
+    ],
+    "code": "ly.relabelled",
+    "count": 3,
+    "details": [
+      "mel.1>3",
+      "mel.2>4",
+      "mel.1>5"
+    ]
+  },
+  {
+    "bars": [
+      "3",
+      "4",
+      "5"
+    ],
+    "code": "ly.unfolded",
+    "count": 3,
+    "details": [
+      "mel.1",
+      "mel.2"
+    ]
+  }
+]

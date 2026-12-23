@@ -1,0 +1,33 @@
+[
+  {
+    "bars": [],
+    "code": "ly.block_comment",
+    "count": 2,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.line_comment",
+    "count": 1,
+    "details": [
+      "alt.1"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.unused_removed",
+    "count": 2,
+    "details": [
+      "alt.1",
+      "alt.2"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

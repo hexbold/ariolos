@@ -1,0 +1,57 @@
+[
+ {
+  "id": "0000",
+  "path": "crates/ariolos-score/tests/fixtures/sources/empty.model.json",
+  "status": "ok",
+  "schema_errors": []
+ },
+ {
+  "id": "0001",
+  "path": "crates/ariolos-score/tests/fixtures/sources/errors.model.json",
+  "status": "ok",
+  "schema_errors": [],
+  "print_error": "print_empty_measure: measure has no bar in the listed streams"
+ },
+ {
+  "id": "0002",
+  "path": "crates/ariolos-score/tests/fixtures/sources/piano.ly",
+  "status": "ok",
+  "schema_errors": []
+ },
+ {
+  "id": "0003",
+  "path": "crates/ariolos-score/tests/fixtures/sources/repeats.ly",
+  "status": "ok",
+  "schema_errors": []
+ },
+ {
+  "id": "0004",
+  "path": "crates/ariolos-score/tests/fixtures/sources/rich.ly",
+  "status": "ok",
+  "schema_errors": []
+ },
+ {
+  "id": "0005",
+  "path": "crates/ariolos-score/tests/fixtures/sources/unicode.model.json",
+  "status": "ok",
+  "schema_errors": []
+ },
+ {
+  "id": "0006",
+  "path": "crates/ariolos-score/tests/fixtures/sources/variants.model.json",
+  "status": "ok",
+  "schema_errors": []
+ },
+ {
+  "id": "0007",
+  "path": "crates/ariolos-score/tests/fixtures/sources/written-posts.ly",
+  "status": "ok",
+  "schema_errors": []
+ },
+ {
+  "id": "0008",
+  "path": "crates/ariolos-score/tests/fixtures/sources/written-strings.ly",
+  "status": "ok",
+  "schema_errors": []
+ }
+]

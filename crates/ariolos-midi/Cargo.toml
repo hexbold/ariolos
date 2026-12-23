@@ -1,0 +1,11 @@
+[package]
+name = "ariolos-midi"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "Playback MIDI (Standard MIDI File) and bar map from the Ariolos score model"
+
+[dependencies]
+ariolos-musicxml = { path = "../ariolos-musicxml" }
+ariolos-score = { path = "../ariolos-score" }
+serde_json.workspace = true

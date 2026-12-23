@@ -1,0 +1,72 @@
+\version "2.26.0"
+\language "english"
+
+\header { title = "Accents On An Overfull Page" tagline = ##f }
+
+% More staves than the page holds: their ink nearly touches, never overlaps, and the page is
+% made longer for the rest. Accents of neighbouring staves.
+
+% Staves 1, 3, 5, ...: an accent under the staff. Staves 2, 4, 6, ...: an accent over it.
+
+sta.1  = { e4->    e4->  r2 }
+stb.1  = { g''4-> g''4-> r2 }
+stc.1  = { e4->    e4->  r2 }
+std.1  = { g''4-> g''4-> r2 }
+ste.1  = { e4->    e4->  r2 }
+stf.1  = { g''4-> g''4-> r2 }
+stg.1  = { e4->    e4->  r2 }
+sth.1  = { g''4-> g''4-> r2 }
+sti.1  = { e4->    e4->  r2 }
+stj.1  = { g''4-> g''4-> r2 }
+stk.1  = { e4->    e4->  r2 }
+stl.1  = { g''4-> g''4-> r2 }
+stm.1  = { e4->    e4->  r2 }
+stn.1  = { g''4-> g''4-> r2 }
+sto.1  = { e4->    e4->  r2 }
+stp.1  = { g''4-> g''4-> r2 }
+stq.1  = { e4->    e4->  r2 }
+str.1  = { g''4-> g''4-> r2 }
+
+staPart  = { \clef treble \key c \major \time 4/4 \sta.1 | \bar "|." }
+stbPart  = { \clef treble \key c \major \time 4/4 \stb.1 | \bar "|." }
+stcPart  = { \clef treble \key c \major \time 4/4 \stc.1 | \bar "|." }
+stdPart  = { \clef treble \key c \major \time 4/4 \std.1 | \bar "|." }
+stePart  = { \clef treble \key c \major \time 4/4 \ste.1 | \bar "|." }
+stfPart  = { \clef treble \key c \major \time 4/4 \stf.1 | \bar "|." }
+stgPart  = { \clef treble \key c \major \time 4/4 \stg.1 | \bar "|." }
+sthPart  = { \clef treble \key c \major \time 4/4 \sth.1 | \bar "|." }
+stiPart  = { \clef treble \key c \major \time 4/4 \sti.1 | \bar "|." }
+stjPart  = { \clef treble \key c \major \time 4/4 \stj.1 | \bar "|." }
+stkPart  = { \clef treble \key c \major \time 4/4 \stk.1 | \bar "|." }
+stlPart  = { \clef treble \key c \major \time 4/4 \stl.1 | \bar "|." }
+stmPart  = { \clef treble \key c \major \time 4/4 \stm.1 | \bar "|." }
+stnPart  = { \clef treble \key c \major \time 4/4 \stn.1 | \bar "|." }
+stoPart  = { \clef treble \key c \major \time 4/4 \sto.1 | \bar "|." }
+stpPart  = { \clef treble \key c \major \time 4/4 \stp.1 | \bar "|." }
+stqPart  = { \clef treble \key c \major \time 4/4 \stq.1 | \bar "|." }
+strPart  = { \clef treble \key c \major \time 4/4 \str.1 | \bar "|." }
+
+\score {
+  \new StaffGroup <<
+    \new Staff \with { instrumentName = "1" midiInstrument = "violin" } \staPart
+    \new Staff \with { instrumentName = "2" midiInstrument = "violin" } \stbPart
+    \new Staff \with { instrumentName = "3" midiInstrument = "violin" } \stcPart
+    \new Staff \with { instrumentName = "4" midiInstrument = "violin" } \stdPart
+    \new Staff \with { instrumentName = "5" midiInstrument = "violin" } \stePart
+    \new Staff \with { instrumentName = "6" midiInstrument = "violin" } \stfPart
+    \new Staff \with { instrumentName = "7" midiInstrument = "violin" } \stgPart
+    \new Staff \with { instrumentName = "8" midiInstrument = "violin" } \sthPart
+    \new Staff \with { instrumentName = "9" midiInstrument = "violin" } \stiPart
+    \new Staff \with { instrumentName = "10" midiInstrument = "violin" } \stjPart
+    \new Staff \with { instrumentName = "11" midiInstrument = "violin" } \stkPart
+    \new Staff \with { instrumentName = "12" midiInstrument = "violin" } \stlPart
+    \new Staff \with { instrumentName = "13" midiInstrument = "violin" } \stmPart
+    \new Staff \with { instrumentName = "14" midiInstrument = "violin" } \stnPart
+    \new Staff \with { instrumentName = "15" midiInstrument = "violin" } \stoPart
+    \new Staff \with { instrumentName = "16" midiInstrument = "violin" } \stpPart
+    \new Staff \with { instrumentName = "17" midiInstrument = "violin" } \stqPart
+    \new Staff \with { instrumentName = "18" midiInstrument = "violin" } \strPart
+  >>
+  \layout {}
+  \midi {}
+}

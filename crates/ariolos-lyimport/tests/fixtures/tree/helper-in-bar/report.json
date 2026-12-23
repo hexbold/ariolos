@@ -1,0 +1,30 @@
+[
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.heads_added",
+    "count": 1,
+    "details": [
+      "\\tempo"
+    ]
+  },
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.heads_moved",
+    "count": 1,
+    "details": [
+      "\\tempo"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 1,
+    "details": [
+      "faster"
+    ]
+  }
+]

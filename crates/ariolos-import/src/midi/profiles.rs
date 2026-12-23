@@ -1,0 +1,706 @@
+//! Generated data only: the fitted parameters and the learned tables, written by a learning
+//! run over a corpus of MIDI files with known notation, and read by the stages through
+//! [`Profiles`]. The learning tool and the corpus are not part of this repository. The run:
+//!
+//! - LilyPond: GNU LilyPond 2.26.0 (running Guile 3.0)
+//! - notation: 971 pieces read (0 not interpreted), 569 works, each work weighted 1
+//!
+//! Meter profiles (S5): not written; S5 keeps its built-in probabilities.
+//!
+//! Division priors (S8): log2 P(division | meter, beat, previous division), millionths, over
+//! the full bars of the known notation; contexts with at least 3 works (105 contexts; 101 of
+//! 79131 beats need a division outside `DIVISIONS` and are left out).
+//!
+//! Key profiles (S6): log2 of the duration-weighted share of each pitch class above the tonic
+//! of the key in force, millionths (major: 478 works, minor: 93 works).
+
+#![cfg_attr(rustfmt, rustfmt::skip)]
+
+use super::model::{DivisionPrior, KeyProfiles, Meter, MeterProfile, Params, Profiles};
+
+pub static PROFILES: Profiles = Profiles {
+    meters: METERS,
+    divisions: DIVISION_PRIORS,
+    keys: KeyProfiles {
+        major: [
+            -1_898_495, -7_281_625, -2_972_794, -7_716_564, -2_611_415, -3_265_767,
+            -7_154_529, -2_640_375, -7_356_340, -3_578_499, -7_350_821, -4_005_408,
+        ],
+        minor: [
+            -1_954_741, -6_877_111, -3_462_498, -2_888_496, -6_309_074, -3_369_645,
+            -6_552_428, -2_363_806, -3_848_457, -5_666_077, -3_887_309, -4_764_913,
+        ],
+    },
+    params: Params {
+        grid_hit_share_micro: 990_000,
+        grid_tail_log10_micro: -9_000_000,
+        grid_sample_min_onsets: 8,
+        exact_part_min_onsets: 32,
+        // fitted: theta of S3 (median absolute residual, millionths of a quarter). At 40_000
+        // about 90 % of freely played files with at least 16 isolated onsets are `free` (86 to
+        // 89 % at 45_000), and at most 4.53 % of files played to a click.
+        click_residual_max_micro: 40_000,
+        click_min_onsets: 16,
+        tempo_window_ms: 1_500,
+        tempo_bins: 24,
+        tempo_bin_step_micro: 30_000,
+        tempo_prior_bpm: 100,
+        fermata_ratio_micro: 750_000,
+        key_min_run_bars: 4,
+        grace_max_quarter_micro: 125_000,
+        grace_max_ms: 80,
+        grace_eps_ticks: 2,
+        grace_eps_ms: 20,
+        ornament_ioi_ms: 70,
+        ornament_fast_micro: 750_000,
+        group_window_ms: 40,
+        end_share_micro: 250_000,
+        gate_close_share_micro: 125_000,
+        staccato_min_micro: 400_000,
+        staccato_max_micro: 600_000,
+        swing_min_micro: 550_000,
+        swing_max_micro: 670_000,
+        split_share_micro: 100_000,
+        clef_min_bars: 4,
+        voice_beam_width: 16,
+        spell_pre: 10,
+        spell_post: 40,
+        grace_slash_ms: 50,
+    },
+};
+
+const METERS: &[MeterProfile] = &[
+];
+
+const DIVISION_PRIORS: &[DivisionPrior] = &[
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 0,
+        prev: 7,
+        logp: [-1_768_338, -1_463_310, -3_259_590, -3_808_302, -4_289_737, -4_289_737, -3_927_101],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 1,
+        prev: 0,
+        logp: [-1_473_330, -1_894_265, -4_118_259, -2_831_208, -4_118_259, -4_118_259, -4_118_259],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 1,
+        prev: 1,
+        logp: [-4_259_386, -596_408, -4_301_869, -3_580_597, -4_301_869, -4_301_869, -4_301_869],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 2,
+        prev: 0,
+        logp: [-1_133_882, -3_454_018, -2_977_800, -3_049_948, -3_868_619, -3_868_619, -3_868_619],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 2,
+        prev: 1,
+        logp: [-2_256_802, -969_906, -4_534_069, -3_216_595, -4_534_069, -4_534_069, -4_534_069],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 2,
+        prev: 3,
+        logp: [-2_168_367, -1_364_405, -2_517_500, -3_381_314, -4_661_632, -4_661_632, -4_661_632],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 3,
+        prev: 0,
+        logp: [-888_837, -3_260_032, -3_900_624, -3_510_628, -3_900_624, -3_900_624, -3_900_624],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 3,
+        prev: 1,
+        logp: [-3_202_110, -700_645, -4_339_330, -3_672_244, -4_339_330, -4_339_330, -4_339_330],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 2 },
+        beat: 3,
+        prev: 3,
+        logp: [-3_925_488, -1_254_562, -3_925_488, -1_989_562, -3_925_488, -3_925_488, -3_925_488],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 4 },
+        beat: 0,
+        prev: 7,
+        logp: [-1_740_625, -3_228_011, -3_689_595, -1_815_938, -3_689_595, -3_689_595, -3_689_595],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 4 },
+        beat: 1,
+        prev: 0,
+        logp: [-984_711, -3_600_415, -3_600_415, -3_600_415, -3_600_415, -3_600_415, -3_600_415],
+    },
+    DivisionPrior {
+        time: Meter { num: 2, den: 4 },
+        beat: 1,
+        prev: 3,
+        logp: [-2_443_680, -3_908_462, -3_997_646, -1_002_358, -3_997_646, -3_997_646, -3_997_646],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 2 },
+        beat: 0,
+        prev: 7,
+        logp: [-2_941_713, -937_578, -3_845_856, -3_845_856, -3_845_856, -3_845_856, -3_845_856],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 2 },
+        beat: 1,
+        prev: 1,
+        logp: [-3_712_521, -882_809, -3_712_521, -3_712_521, -3_712_521, -3_712_521, -3_712_521],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 2 },
+        beat: 2,
+        prev: 1,
+        logp: [-2_733_549, -1_094_691, -3_712_521, -3_712_521, -3_712_521, -3_712_521, -3_712_521],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 0,
+        prev: 7,
+        logp: [-1_194_028, -2_788_193, -3_776_454, -2_374_766, -4_128_302, -4_296_400, -4_496_713],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 1,
+        prev: 0,
+        logp: [-975_631, -2_676_445, -3_967_700, -3_654_787, -3_967_700, -3_967_700, -3_967_700],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 1,
+        prev: 1,
+        logp: [-3_441_258, -892_807, -4_095_417, -2_951_069, -3_953_200, -4_095_417, -4_095_417],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 1,
+        prev: 2,
+        logp: [-4_355_304, -3_421_964, -730_886, -4_355_304, -3_201_059, -4_355_304, -4_355_304],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 1,
+        prev: 3,
+        logp: [-4_747_716, -3_509_877, -5_245_221, -415_114, -5_245_221, -4_444_197, -5_245_221],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 1,
+        prev: 4,
+        logp: [-5_933_242, -4_538_457, -5_933_242, -5_933_242, -283_123, -3_842_732, -5_933_242],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 1,
+        prev: 5,
+        logp: [-3_560_989, -2_526_007, -3_560_989, -1_706_151, -2_666_971, -3_207_440, -3_560_989],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 2,
+        prev: 0,
+        logp: [-785_998, -3_476_939, -3_928_544, -3_888_058, -3_928_544, -3_928_544, -3_928_544],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 2,
+        prev: 1,
+        logp: [-2_375_204, -1_031_248, -4_277_718, -3_243_712, -4_303_889, -4_069_055, -4_303_889],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 2,
+        prev: 2,
+        logp: [-4_838_469, -4_838_469, -369_302, -4_838_469, -4_291_060, -4_838_469, -4_838_469],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 2,
+        prev: 3,
+        logp: [-3_759_991, -4_811_149, -5_260_269, -417_338, -4_311_997, -4_742_071, -5_160_631],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 4 },
+        beat: 2,
+        prev: 4,
+        logp: [-4_221_824, -4_593_092, -3_541_585, -3_713_779, -599_423, -4_593_092, -4_593_092],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 8 },
+        beat: 0,
+        prev: 7,
+        logp: [-2_438_560, -691_036, -4_705_163, -4_546_911, -4_705_163, -4_705_163, -4_705_163],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 8 },
+        beat: 1,
+        prev: 0,
+        logp: [-1_377_869, -2_094_556, -3_713_788, -3_713_788, -3_713_788, -3_713_788, -3_713_788],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 8 },
+        beat: 1,
+        prev: 1,
+        logp: [-4_878_347, -210_082, -5_622_199, -5_622_199, -5_622_199, -5_622_199, -5_622_199],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 8 },
+        beat: 2,
+        prev: 0,
+        logp: [-1_244_235, -2_840_060, -3_601_570, -3_201_638, -3_601_570, -3_601_570, -3_601_570],
+    },
+    DivisionPrior {
+        time: Meter { num: 3, den: 8 },
+        beat: 2,
+        prev: 1,
+        logp: [-3_564_388, -324_295, -5_644_204, -4_764_139, -5_644_204, -5_644_204, -5_644_204],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 0,
+        prev: 7,
+        logp: [-1_119_141, -2_735_695, -3_897_607, -2_933_433, -3_997_284, -3_845_090, -4_075_874],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 1,
+        prev: 0,
+        logp: [-911_030, -3_159_743, -3_833_735, -3_696_737, -3_836_034, -3_841_506, -3_851_803],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 1,
+        prev: 1,
+        logp: [-3_262_240, -948_797, -3_889_122, -3_240_677, -3_884_056, -3_853_038, -3_889_122],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 1,
+        prev: 2,
+        logp: [-2_420_119, -3_641_176, -1_516_983, -3_871_666, -2_501_803, -3_871_666, -3_828_079],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 1,
+        prev: 3,
+        logp: [-3_977_896, -2_775_555, -4_536_921, -775_146, -4_536_921, -3_731_273, -4_483_156],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 1,
+        prev: 4,
+        logp: [-4_855_997, -4_855_997, -4_855_997, -4_485_803, -544_701, -4_855_997, -2_924_513],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 1,
+        prev: 5,
+        logp: [-3_846_198, -3_094_590, -3_846_198, -2_260_825, -3_846_198, -1_335_860, -3_846_198],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 1,
+        prev: 7,
+        logp: [-1_667_733, -3_501_723, -3_501_723, -2_409_027, -2_797_479, -3_501_723, -3_501_723],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 2,
+        prev: 0,
+        logp: [-860_714, -3_537_523, -3_774_601, -3_722_207, -3_801_820, -3_809_371, -3_809_371],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 2,
+        prev: 1,
+        logp: [-2_078_767, -1_430_080, -3_957_503, -2_972_410, -3_854_170, -3_879_788, -3_981_373],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 2,
+        prev: 2,
+        logp: [-2_073_310, -3_926_141, -1_347_152, -3_235_320, -3_926_141, -3_926_141, -3_926_141],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 2,
+        prev: 3,
+        logp: [-3_274_481, -3_579_554, -4_530_478, -709_095, -4_526_215, -3_826_471, -4_501_461],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 2,
+        prev: 4,
+        logp: [-2_767_042, -3_506_426, -2_794_594, -4_020_526, -1_105_332, -4_402_622, -4_402_622],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 2,
+        prev: 5,
+        logp: [-3_119_946, -3_374_549, -3_703_875, -2_188_151, -3_703_875, -1_561_064, -3_703_875],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 2,
+        prev: 6,
+        logp: [-4_403_293, -4_403_293, -4_403_293, -3_283_658, -2_201_920, -4_403_293, -1_026_408],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 3,
+        prev: 0,
+        logp: [-856_991, -3_485_760, -3_784_585, -3_765_431, -3_823_581, -3_811_282, -3_822_788],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 3,
+        prev: 1,
+        logp: [-2_892_243, -1_049_064, -3_803_965, -3_329_419, -3_859_303, -3_769_843, -3_862_851],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 3,
+        prev: 2,
+        logp: [-2_195_599, -3_458_228, -1_315_846, -4_026_667, -3_376_146, -4_026_667, -3_836_498],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 3,
+        prev: 3,
+        logp: [-4_106_719, -2_908_961, -4_545_797, -705_033, -4_545_797, -3_908_251, -4_534_321],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 3,
+        prev: 4,
+        logp: [-2_962_228, -3_162_943, -3_405_217, -3_853_429, -1_100_576, -4_193_952, -3_727_538],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 3,
+        prev: 5,
+        logp: [-3_064_287, -2_968_657, -3_861_815, -2_197_865, -3_861_815, -1_606_496, -3_861_815],
+    },
+    DivisionPrior {
+        time: Meter { num: 4, den: 4 },
+        beat: 3,
+        prev: 6,
+        logp: [-3_884_264, -3_884_264, -3_884_264, -2_584_204, -3_884_264, -3_884_264, -1_015_539],
+    },
+    DivisionPrior {
+        time: Meter { num: 5, den: 4 },
+        beat: 0,
+        prev: 7,
+        logp: [-2_389_238, -1_444_100, -3_501_131, -3_501_131, -3_501_131, -3_501_131, -3_501_131],
+    },
+    DivisionPrior {
+        time: Meter { num: 5, den: 4 },
+        beat: 1,
+        prev: 1,
+        logp: [-3_356_338, -1_271_805, -3_356_338, -3_356_338, -3_356_338, -3_356_338, -3_356_338],
+    },
+    DivisionPrior {
+        time: Meter { num: 5, den: 4 },
+        beat: 2,
+        prev: 1,
+        logp: [-1_556_108, -2_541_894, -3_356_338, -3_356_338, -3_356_338, -3_356_338, -3_356_338],
+    },
+    DivisionPrior {
+        time: Meter { num: 5, den: 8 },
+        beat: 0,
+        prev: 7,
+        logp: [-1_013_367, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718],
+    },
+    DivisionPrior {
+        time: Meter { num: 5, den: 8 },
+        beat: 1,
+        prev: 0,
+        logp: [-1_013_367, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718],
+    },
+    DivisionPrior {
+        time: Meter { num: 5, den: 8 },
+        beat: 2,
+        prev: 0,
+        logp: [-1_013_367, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718],
+    },
+    DivisionPrior {
+        time: Meter { num: 5, den: 8 },
+        beat: 3,
+        prev: 0,
+        logp: [-1_013_367, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718],
+    },
+    DivisionPrior {
+        time: Meter { num: 5, den: 8 },
+        beat: 4,
+        prev: 0,
+        logp: [-1_013_367, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718, -3_571_718],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 4 },
+        beat: 0,
+        prev: 7,
+        logp: [-1_928_917, -2_271_805, -3_237_039, -3_237_039, -3_237_039, -3_237_039, -3_237_039],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 4 },
+        beat: 1,
+        prev: 0,
+        logp: [-1_584_963, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 4 },
+        beat: 2,
+        prev: 0,
+        logp: [-1_584_963, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 4 },
+        beat: 3,
+        prev: 0,
+        logp: [-1_584_963, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 4 },
+        beat: 4,
+        prev: 0,
+        logp: [-1_419_903, -3_260_123, -3_260_123, -3_260_123, -3_260_123, -3_260_123, -3_260_123],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 4 },
+        beat: 5,
+        prev: 0,
+        logp: [-1_419_903, -3_260_123, -3_260_123, -3_260_123, -3_260_123, -3_260_123, -3_260_123],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 8 },
+        beat: 0,
+        prev: 7,
+        logp: [-2_057_200, -3_929_549, -1_405_218, -4_517_881, -2_527_295, -4_517_881, -4_164_472],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 8 },
+        beat: 1,
+        prev: 0,
+        logp: [-1_404_964, -3_735_942, -2_016_797, -3_735_942, -3_735_942, -3_735_942, -3_735_942],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 8 },
+        beat: 1,
+        prev: 2,
+        logp: [-3_472_292, -4_204_913, -708_267, -4_204_913, -3_626_913, -4_204_913, -4_204_913],
+    },
+    DivisionPrior {
+        time: Meter { num: 6, den: 8 },
+        beat: 1,
+        prev: 4,
+        logp: [-4_779_387, -4_922_916, -1_524_153, -4_922_916, -1_057_109, -4_922_916, -4_779_387],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 4 },
+        beat: 0,
+        prev: 7,
+        logp: [-2_381_429, -1_722_466, -3_307_429, -3_307_429, -3_307_429, -3_307_429, -3_307_429],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 4 },
+        beat: 1,
+        prev: 1,
+        logp: [-3_169_925, -1_584_963, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 4 },
+        beat: 2,
+        prev: 1,
+        logp: [-2_169_925, -2_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 4 },
+        beat: 5,
+        prev: 1,
+        logp: [-2_169_925, -2_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925, -3_169_925],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 8 },
+        beat: 0,
+        prev: 7,
+        logp: [-897_885, -3_460_741, -3_746_614, -3_746_614, -3_746_614, -3_746_614, -3_746_614],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 8 },
+        beat: 1,
+        prev: 0,
+        logp: [-862_918, -3_736_451, -3_736_451, -3_736_451, -3_736_451, -3_736_451, -3_736_451],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 8 },
+        beat: 2,
+        prev: 0,
+        logp: [-918_496, -3_671_348, -3_671_348, -3_671_348, -3_671_348, -3_671_348, -3_671_348],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 8 },
+        beat: 3,
+        prev: 0,
+        logp: [-823_602, -3_785_973, -3_785_973, -3_785_973, -3_785_973, -3_785_973, -3_785_973],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 8 },
+        beat: 4,
+        prev: 0,
+        logp: [-823_602, -3_785_973, -3_785_973, -3_785_973, -3_785_973, -3_785_973, -3_785_973],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 8 },
+        beat: 5,
+        prev: 0,
+        logp: [-803_707, -3_812_233, -3_812_233, -3_812_233, -3_812_233, -3_812_233, -3_812_233],
+    },
+    DivisionPrior {
+        time: Meter { num: 7, den: 8 },
+        beat: 6,
+        prev: 0,
+        logp: [-803_707, -3_812_233, -3_812_233, -3_812_233, -3_812_233, -3_812_233, -3_812_233],
+    },
+    DivisionPrior {
+        time: Meter { num: 9, den: 8 },
+        beat: 0,
+        prev: 7,
+        logp: [-2_759_418, -4_575_601, -1_336_755, -4_575_601, -1_836_860, -4_575_601, -4_302_952],
+    },
+    DivisionPrior {
+        time: Meter { num: 9, den: 8 },
+        beat: 1,
+        prev: 0,
+        logp: [-1_760_940, -3_452_698, -2_010_005, -3_452_698, -3_452_698, -3_452_698, -3_452_698],
+    },
+    DivisionPrior {
+        time: Meter { num: 9, den: 8 },
+        beat: 1,
+        prev: 2,
+        logp: [-3_856_894, -4_390_346, -747_716, -4_390_346, -2_957_916, -4_390_346, -3_972_922],
+    },
+    DivisionPrior {
+        time: Meter { num: 9, den: 8 },
+        beat: 1,
+        prev: 4,
+        logp: [-3_814_959, -4_939_358, -2_386_395, -4_939_358, -719_469, -4_939_358, -4_939_358],
+    },
+    DivisionPrior {
+        time: Meter { num: 9, den: 8 },
+        beat: 2,
+        prev: 0,
+        logp: [-1_670_787, -3_433_268, -2_164_535, -3_433_268, -3_433_268, -3_433_268, -3_433_268],
+    },
+    DivisionPrior {
+        time: Meter { num: 9, den: 8 },
+        beat: 2,
+        prev: 2,
+        logp: [-2_429_216, -4_119_597, -1_078_605, -4_119_597, -3_406_391, -4_119_597, -3_757_302],
+    },
+    DivisionPrior {
+        time: Meter { num: 9, den: 8 },
+        beat: 2,
+        prev: 4,
+        logp: [-5_914_264, -5_914_264, -2_275_994, -5_914_264, -548_028, -5_914_264, -4_531_210],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 0,
+        prev: 7,
+        logp: [-2_935_039, -3_763_415, -1_194_031, -4_181_307, -2_433_673, -4_136_103, -4_024_688],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 1,
+        prev: 0,
+        logp: [-1_282_554, -3_424_998, -3_424_998, -3_424_998, -3_018_492, -3_424_998, -3_424_998],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 1,
+        prev: 2,
+        logp: [-4_041_371, -4_041_371, -797_865, -4_041_371, -3_254_882, -4_041_371, -3_696_926],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 1,
+        prev: 4,
+        logp: [-4_061_119, -4_061_119, -4_061_119, -4_061_119, -862_550, -4_061_119, -2_732_330],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 2,
+        prev: 0,
+        logp: [-1_407_845, -2_939_988, -3_342_806, -3_342_806, -3_342_806, -3_342_806, -3_342_806],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 2,
+        prev: 2,
+        logp: [-3_154_873, -4_013_401, -829_426, -4_013_401, -3_693_724, -4_013_401, -4_013_401],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 2,
+        prev: 4,
+        logp: [-4_057_716, -4_057_716, -1_584_011, -4_057_716, -1_449_290, -4_057_716, -4_057_716],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 2,
+        prev: 6,
+        logp: [-3_639_860, -3_639_860, -1_169_438, -3_639_860, -2_696_227, -3_639_860, -3_639_860],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 3,
+        prev: 0,
+        logp: [-1_082_977, -3_506_500, -3_506_500, -3_506_500, -3_506_500, -3_506_500, -3_506_500],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 3,
+        prev: 2,
+        logp: [-4_144_606, -4_144_606, -681_712, -4_144_606, -3_506_403, -4_144_606, -4_001_813],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 8 },
+        beat: 3,
+        prev: 4,
+        logp: [-3_625_507, -3_625_507, -2_662_487, -3_625_507, -1_194_516, -3_625_507, -3_625_507],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 16 },
+        beat: 0,
+        prev: 7,
+        logp: [-5_860_492, -6_787_248, -93_080, -6_787_248, -6_787_248, -6_787_248, -6_787_248],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 16 },
+        beat: 1,
+        prev: 2,
+        logp: [-6_779_142, -6_779_142, -81_048, -6_779_142, -6_779_142, -6_779_142, -6_779_142],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 16 },
+        beat: 2,
+        prev: 2,
+        logp: [-6_779_142, -6_779_142, -81_048, -6_779_142, -6_779_142, -6_779_142, -6_779_142],
+    },
+    DivisionPrior {
+        time: Meter { num: 12, den: 16 },
+        beat: 3,
+        prev: 2,
+        logp: [-5_243_261, -6_782_406, -176_751, -6_782_406, -4_354_455, -6_782_406, -6_291_373],
+    },
+];

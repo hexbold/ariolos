@@ -1,0 +1,32 @@
+[
+  {
+    "bars": [],
+    "code": "ly.addlyrics",
+    "count": 2,
+    "details": [
+      "melody",
+      "low"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.lyrics",
+    "count": 2,
+    "details": [
+      "melodyWords",
+      "lowWords"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.reordered",
+    "count": 2,
+    "details": [
+      "alt.1",
+      "alt.2"
+    ]
+  }
+]

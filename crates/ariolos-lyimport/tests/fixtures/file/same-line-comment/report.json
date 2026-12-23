@@ -1,0 +1,15 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.reordered",
+    "count": 3,
+    "details": [
+      "mel.1",
+      "mel.2",
+      "words"
+    ]
+  }
+]

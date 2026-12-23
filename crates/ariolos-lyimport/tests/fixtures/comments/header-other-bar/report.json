@@ -1,0 +1,21 @@
+[
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.bar_header",
+    "count": 3,
+    "details": []
+  },
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.relabelled",
+    "count": 1,
+    "details": [
+      "mel.3>2"
+    ]
+  }
+]

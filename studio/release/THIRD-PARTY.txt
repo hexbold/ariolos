@@ -1,0 +1,96 @@
+Ariolos Studio — third-party software and materials
+===================================================
+
+Ariolos Studio and the Ariolos engine are licensed under the PolyForm
+Noncommercial License 1.0.0.
+https://polyformproject.org/licenses/noncommercial/1.0.0
+Required Notice: Copyright (c) 2026 Lukas Bold (https://github.com/hexbold/ariolos)
+Their source code is at https://github.com/hexbold/ariolos
+
+The third-party components listed below keep their own licenses. Those
+licenses apply to them independently of the Ariolos license. You may
+modify the combined work for your own use and reverse engineer it to
+debug those modifications, as the GNU LGPL requires. For the
+corresponding sources of the LGPL and MPL components, patches, rebuild
+and replacement instructions, download the Third-Party-Sources.zip asset
+of the same Ariolos Studio release on GitHub.
+
+Choose Help > Licenses and sources. All paths below start in the folder
+Contents/Resources of the Mac app (Show Package Contents in Finder) and in
+the folder resources of the Windows and the Linux app.
+
+Studio components
+-----------------
+
+Rust libraries, including build tools and the standard library
+Licenses/Rust.txt and Licenses/Rust-library.html
+
+Unicode character data
+Licenses/Unicode-3.0.txt
+
+JavaScript bundling helpers (esbuild 0.25.11, MIT)
+Licenses/esbuild.txt
+
+Music fonts
+Licenses/Emmentaler.txt (SIL Open Font License 1.1 option)
+Licenses/Bravura.txt and Licenses/Bravura-FONTLOG.txt
+
+TeX Gyre Schola 2.005, four unmodified OpenType files
+Licenses/TeX-Gyre-Schola.txt, Licenses/GUST-FONT-LICENSE.txt,
+Licenses/LPPL-1.3c.txt and Licenses/texgyreschola-*.otf
+
+Geist Mono, Hanken Grotesk, Instrument Serif
+app/studio/assets/fonts/LICENSES.txt
+
+MuseScore General HQ SoundFont (MUSFE 1.2.0, SF3 version 0.2)
+Licenses/MuseScore_General_HQ.txt and Licenses/MuseScore_General_HQ-Debian.txt
+The unmodified SF3 is from the MuseScore extension, not a Muse Sounds pack.
+https://s3.amazonaws.com/extensions.musescore.org/3.5/extensions/MUSFE.muxt
+
+Sample decoding and MP3 encoding (Rust crates, in Licenses/Rust.txt)
+lewton 0.10.2 (MIT option) and rusty_mp3 1.7.1 (Apache License 2.0)
+
+Desktop runtime
+---------------
+
+Electron 44.13.3 (MIT)
+https://github.com/electron/electron/releases/tag/v44.13.3
+https://github.com/electron/electron/tree/v44.13.3
+The runtime's licenses are retained as LICENSE.electron.txt and
+LICENSES.chromium.html. The Mac app also uses Mantle, Proton and
+ReactiveObjC: Licenses/Mantle.txt and Licenses/ReactiveObjC.txt.
+
+This runtime uses FFmpeg, licensed under the GNU LGPL version 2.1 or later.
+The media library is the official Chromium-branded FFmpeg variant with
+proprietary_codecs=false from the Electron release.
+https://github.com/electron/electron/releases/download/v44.13.3/ffmpeg-v44.13.3-darwin-arm64.zip
+https://github.com/electron/electron/releases/download/v44.13.3/ffmpeg-v44.13.3-win32-x64.zip
+https://github.com/electron/electron/releases/download/v44.13.3/ffmpeg-v44.13.3-linux-x64.zip
+https://github.com/electron/electron/blob/v44.13.3/build/args/ffmpeg.gn
+See Licenses/LGPL-2.1.txt and https://ffmpeg.org/legal.html
+Chromium's FFmpeg revision and Electron's patches
+https://chromium.googlesource.com/chromium/third_party/ffmpeg/+/2b68d2babae73714846961fb0ee47e3b3d2e39a9/
+https://github.com/electron/electron/tree/v44.13.3/patches/ffmpeg
+https://github.com/electron/electron/blob/v44.13.3/BUILD.gn
+
+Chromium 152.0.7977.169, including Blink (BSD and LGPL portions)
+https://chromium.googlesource.com/chromium/src/+/refs/tags/152.0.7977.169/
+https://github.com/electron/electron/tree/v44.13.3/patches/chromium
+
+libusb, in the Mac app (GNU LGPL version 2.1)
+See Licenses/LGPL-2.1.txt
+https://chromium.googlesource.com/chromium/src/+/92a6f15143569cf59b340472d0b5030465d95722/third_party/libusb/
+
+Mozilla certificate code, in the Windows app (Mozilla Public License 2.0)
+See Licenses/MPL-2.0.txt
+https://chromium.googlesource.com/chromium/src/+/92a6f15143569cf59b340472d0b5030465d95722/net/third_party/mozilla_win/
+
+ISimpleDOM interfaces, in the Windows app (MPL 1.1, GPL 2.0 or LGPL 2.1)
+https://chromium.googlesource.com/chromium/src/+/92a6f15143569cf59b340472d0b5030465d95722/third_party/isimpledom/
+
+plasma-wayland-protocols, in the Linux app (GNU LGPL version 2.1 or later)
+https://chromium.googlesource.com/external/github.com/KDE/plasma-wayland-protocols.git/+/0b07950714b3a36c9b9f71fc025fc7783e82926e/
+
+Symphonia components (Mozilla Public License 2.0)
+See Licenses/MPL-2.0.txt. Source for Symphonia and related Rust crates
+https://chromium.googlesource.com/chromium/src/+/refs/tags/152.0.7977.169/third_party/rust/chromium_crates_io/vendor/

@@ -1,0 +1,18 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_moved",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.comments_tagged",
+    "count": 2,
+    "details": []
+  }
+]

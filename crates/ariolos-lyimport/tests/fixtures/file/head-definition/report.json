@@ -1,0 +1,40 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.bar_header",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 2,
+    "details": [
+      "\\clef",
+      "\\key"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.reordered",
+    "count": 2,
+    "details": [
+      "mel.1",
+      "words"
+    ]
+  }
+]

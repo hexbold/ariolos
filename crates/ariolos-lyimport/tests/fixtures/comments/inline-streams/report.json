@@ -1,0 +1,42 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.barified",
+    "count": 6,
+    "details": [
+      "melody",
+      "bassline"
+    ]
+  },
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.comments_merged",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.comments_moved",
+    "count": 3,
+    "details": []
+  },
+  {
+    "bars": [
+      "1",
+      "3"
+    ],
+    "code": "ly.comments_tagged",
+    "count": 2,
+    "details": []
+  }
+]

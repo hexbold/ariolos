@@ -1,0 +1,29 @@
+[
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.drum_part",
+    "count": 1,
+    "details": [
+      "bd",
+      "bassdrum"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2",
+      "3"
+    ],
+    "code": "ly.reordered",
+    "count": 3,
+    "details": [
+      "tp.1",
+      "tp.2",
+      "tp.3"
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "bars": [],
+    "code": "ly.blocks",
+    "count": 1,
+    "details": [
+      "\\midi"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.header_markup",
+    "count": 1,
+    "details": [
+      "subtitle",
+      "\\center-column",
+      "\\abs-fontsize",
+      "\\vspace"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.tagline",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

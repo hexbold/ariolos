@@ -1,0 +1,21 @@
+[
+  {
+    "bars": [],
+    "code": "ly.absolute",
+    "count": 4,
+    "details": [
+      "\\relative",
+      "\\fixed",
+      "\\absolute"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.relative_expanded",
+    "count": 4,
+    "details": [
+      "motif",
+      "phrase"
+    ]
+  }
+]

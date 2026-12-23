@@ -1,0 +1,30 @@
+[
+  {
+    "bars": [],
+    "code": "ly.lyrics_alias",
+    "count": 1,
+    "details": [
+      "altWords"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.reordered",
+    "count": 2,
+    "details": [
+      "alt.1",
+      "alt.2"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.unused_removed",
+    "count": 1,
+    "details": [
+      "altWords"
+    ]
+  }
+]

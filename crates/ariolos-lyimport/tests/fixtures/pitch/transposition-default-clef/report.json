@@ -1,0 +1,45 @@
+[
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_added",
+    "count": 1,
+    "details": [
+      "\\clef"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_default",
+    "count": 1,
+    "details": [
+      "\\key"
+    ]
+  },
+  {
+    "bars": [
+      "1"
+    ],
+    "code": "ly.heads_moved",
+    "count": 1,
+    "details": [
+      "\\clef"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.sounding",
+    "count": 1,
+    "details": [
+      "c3",
+      "\\clef",
+      "gtr"
+    ]
+  }
+]

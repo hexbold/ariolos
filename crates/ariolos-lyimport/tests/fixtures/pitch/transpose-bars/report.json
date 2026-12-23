@@ -1,0 +1,42 @@
+[
+  {
+    "bars": [
+      "4",
+      "5",
+      "6"
+    ],
+    "code": "ly.relabelled",
+    "count": 3,
+    "details": [
+      "mel.1>4",
+      "mel.2>5",
+      "mel.3>6"
+    ]
+  },
+  {
+    "bars": [
+      "4",
+      "5",
+      "6"
+    ],
+    "code": "ly.transposed",
+    "count": 3,
+    "details": [
+      "g>af"
+    ]
+  },
+  {
+    "bars": [
+      "4",
+      "5",
+      "6"
+    ],
+    "code": "ly.unfolded",
+    "count": 3,
+    "details": [
+      "mel.1",
+      "mel.2",
+      "mel.3"
+    ]
+  }
+]

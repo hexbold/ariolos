@@ -1,0 +1,20 @@
+[
+  {
+    "bars": [
+      "2"
+    ],
+    "code": "ly.bar_barchecks",
+    "count": 1,
+    "details": [
+      "mel.2"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.barchecks",
+    "count": 2,
+    "details": [
+      "mel"
+    ]
+  }
+]

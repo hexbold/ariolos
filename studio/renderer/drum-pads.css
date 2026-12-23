@@ -1,0 +1,109 @@
+#pianoDock.drumMode{
+  --drum-columns:8;
+  --drum-row:clamp(54px,calc(14vh - 29px),74px);
+  height:calc(58px + 2 * var(--drum-row));max-height:28vh;min-height:0;
+  padding-bottom:10px;background:var(--bg);color:var(--fg)
+}
+.drumMode :is(#pianoLeft,#pianoRight,#pianoCenter,#pianoReadout,#pianoHint,#pianoScroll),
+.drumMode #pianoHeader>.flex{display:none}
+.drumMode #pianoHeader{padding:6px 12px;gap:6px;min-height:41px}
+#drumControls{display:flex;align-items:center;gap:8px;min-width:0;flex:1}
+#drumSearch,#drumGroup{
+  height:28px;padding:0 9px;border:1px solid var(--line);border-radius:7px;
+  font:inherit;font-weight:600;background:var(--panel);color:var(--fg);min-width:0
+}
+#drumGroup{width:148px}
+#drumSearch{width:clamp(150px,17cqw,220px);font-weight:500;user-select:text}
+#drumSearch::placeholder{color:var(--dim)}
+#drumReadout{
+  flex:1;font-weight:700;color:var(--deep);min-width:0;padding-left:4px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis
+}
+#drumReadout.held{color:var(--amber)}
+#drumHint{font-size:13px;color:var(--dim);white-space:nowrap}
+#pianoHeader #drumReplace{flex:none;border:1px solid var(--line);background:var(--panel);color:var(--deep)}
+#pianoHeader #drumReplace:hover:not(:disabled){background:var(--pale);border-color:var(--deep)}
+#pianoHeader #drumReplace[aria-pressed=true]{color:var(--amber);background:var(--warn);border-color:var(--accent)}
+#drumPads{
+  display:grid;grid-template-columns:repeat(var(--drum-columns),minmax(0,1fr));
+  grid-auto-rows:minmax(var(--drum-row),auto);gap:6px;align-content:start;flex:1;min-height:0;
+  padding:0 12px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;
+  scrollbar-color:var(--dim) transparent
+}
+#drumPads .drumRow{
+  display:grid;grid-template-columns:subgrid;grid-column:1/-1;align-items:stretch
+}
+.drumRow h3{display:none}
+#drumPads.searching .drumRow{display:contents}
+#drumPads .noDrums{grid-column:1/-1;align-self:center;text-align:center;font-size:14px}
+#drumPads button{
+  background:var(--panel);border:1px solid var(--line);border-radius:9px;
+  box-shadow:inset 0 -2px 0 var(--soft);display:flex;flex-direction:column;align-items:stretch;
+  justify-content:space-between;gap:3px;padding:7px 10px 9px;
+  white-space:normal;text-align:left;overflow-wrap:anywhere;line-height:1.13;
+  transition:background .08s,border-color .08s;touch-action:manipulation
+}
+#drumPads .drumMeta{display:flex;align-items:center;gap:4px;font:11px/1 Geist,monospace;color:var(--dim)}
+.drumMeta span{margin-left:auto}
+.drumMeta kbd{
+  display:grid;place-items:center;min-width:18px;height:17px;border-radius:4px;
+  background:var(--soft);font:inherit;color:var(--fg)
+}
+.drumName{font-size:14px;font-weight:600;text-wrap:balance}
+[data-drum=hc] .drumName{hyphens:auto}
+#drumPads button:focus-visible{outline-offset:-3px}
+#drumPads button:disabled{opacity:.68}
+#drumPads button[aria-pressed=true]{
+  background:var(--pale);color:var(--deep);border-color:color-mix(in srgb,var(--deep) 46%,var(--line));
+  box-shadow:inset 0 -3px 0 var(--deep)
+}
+#drumPads button.head{background:var(--deep);color:var(--panel);border-color:var(--deep);box-shadow:none}
+#drumPads button.head .drumMeta{color:inherit}
+#drumPads button:is(.head,.held) kbd{background:color-mix(in srgb,currentColor 16%,transparent);color:inherit}
+#drumPads button:hover:not(:disabled){border-color:var(--deep);box-shadow:inset 0 0 0 1px var(--deep)}
+#drumPads button.head:hover:not(:disabled){box-shadow:inset 0 0 0 1px var(--panel)}
+#pianoDock:has(#drumReplace[aria-pressed=true]) #drumPads button.head{box-shadow:inset 0 0 0 2px var(--accent)}
+#drumPads button.held,#drumPads button:active:not(:disabled){
+  background:var(--accent);border-color:#b95814;color:#35200d;box-shadow:inset 0 2px 3px #8e3f1926;transition:none
+}
+#drumPads button.held .drumMeta,#drumPads button:active:not(:disabled) .drumMeta{color:inherit}
+@container(min-width:1120px){
+  #drumPads:not(.searching){grid-template-columns:100px repeat(var(--drum-columns),minmax(0,1fr))}
+  #drumPads:not(.searching) h3{
+    display:block;align-self:center;padding-right:8px;color:var(--dim);font-size:12px;line-height:1.25
+  }
+}
+@container(max-width:1010px){
+  #drumPads button{padding-inline:5px}
+  .drumName{font-size:13px}
+}
+@container(max-width:840px){
+  #drumHint{display:none}
+  #drumControls,.drumMode #pianoHeader{gap:4px}
+  #drumPads button{padding-inline:4px}
+  .drumName{font-size:12px}
+}
+@container(max-width:745px){
+  #pianoDock.drumMode{--drum-columns:4}
+  #drumPads button{padding-inline:8px}
+  #drumGroup{width:124px}
+  #drumSearch{width:130px}
+}
+@container(max-width:625px){
+  .drumMode #pianoHeader{padding-inline:6px}
+  #drumPads{padding-inline:6px}
+  #drumReadout{display:none}
+  #drumControls{margin-right:auto}
+  #drumSearch{flex:1}
+  .drumMode #pianoInput .caption{display:none}
+}
+@container(max-width:445px){
+  .drumMode #pianoHeader{flex-wrap:wrap;justify-content:flex-end}
+  #drumControls{flex-basis:100%}
+  #pianoDock.drumMode{--drum-columns:3}
+}
+@media(max-height:705px){
+  #drumPads button{padding-block:4px 6px;gap:2px}
+  .drumName{font-size:12px}
+  .drumMeta kbd{height:15px;min-width:16px}
+}

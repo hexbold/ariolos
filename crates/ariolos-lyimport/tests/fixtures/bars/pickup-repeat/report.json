@@ -1,0 +1,127 @@
+[
+  {
+    "bars": [],
+    "code": "ly.absolute",
+    "count": 2,
+    "details": [
+      "\\relative"
+    ]
+  },
+  {
+    "bars": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "code": "ly.barified",
+    "count": 20,
+    "details": [
+      "melody",
+      "bassline"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.duration",
+    "count": 11,
+    "details": [
+      "melody",
+      "bassline"
+    ]
+  },
+  {
+    "bars": [
+      "0",
+      "5",
+      "8",
+      "9"
+    ],
+    "code": "ly.heads_added",
+    "count": 12,
+    "details": [
+      "\\key",
+      "\\time",
+      "\\bar",
+      "\\partial"
+    ]
+  },
+  {
+    "bars": [
+      "0"
+    ],
+    "code": "ly.heads_default",
+    "count": 1,
+    "details": [
+      "\\clef"
+    ]
+  },
+  {
+    "bars": [
+      "0",
+      "5",
+      "8"
+    ],
+    "code": "ly.heads_moved",
+    "count": 9,
+    "details": [
+      "\\key",
+      "\\time",
+      "\\bar"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.inlined",
+    "count": 2,
+    "details": [
+      "global"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.language",
+    "count": 1,
+    "details": [
+      "nederlands"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.midi_default",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.tagline",
+    "count": 1,
+    "details": []
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  },
+  {
+    "bars": [
+      "5"
+    ],
+    "code": "ly.voices_split",
+    "count": 1,
+    "details": [
+      "melody"
+    ]
+  }
+]

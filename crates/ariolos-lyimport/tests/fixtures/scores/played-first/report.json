@@ -1,0 +1,19 @@
+[
+  {
+    "bars": [],
+    "code": "ly.scores_merged",
+    "count": 1,
+    "details": [
+      "articulate",
+      "unfoldRepeats"
+    ]
+  },
+  {
+    "bars": [],
+    "code": "ly.version",
+    "count": 1,
+    "details": [
+      "2.24.0"
+    ]
+  }
+]

@@ -1,0 +1,21 @@
+#modal.lyricsDialog{width:min(690px,95vw)}
+.lyricsDialog #dialogBody{grid-template-columns:minmax(0,1fr)}
+.verseForm{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+.verseHeader,.syllableRow,.lyricFeedback,.lyricNotes,.verseForm .settingControls{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.verseHeader,.lyricFeedback{justify-content:space-between}
+.verseForm input,.verseForm textarea,.verseForm select{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--fg);padding:8px;font:inherit;outline-color:var(--deep)}
+.verseForm input{flex:1;min-width:85px}
+.verseForm textarea{width:100%;height:auto;min-height:84px;resize:vertical;line-height:1.55;padding:12px}
+.verseForm .errorText:empty{display:none}
+.verseForm .errorText{color:var(--red)}
+.verseForm .settingControls{justify-content:flex-end}
+#lyricRemove{margin-right:auto}
+.lyricNotes{gap:4px;flex-wrap:nowrap;overflow-x:auto;padding:3px}
+.lyricNotes button{display:grid;flex:1;gap:6px;min-width:73px;height:auto;justify-items:center;grid-template-columns:minmax(0,1fr);padding:9px 5px;border:1px solid var(--line)}
+.lyricNotes small,.lyricFeedback{font-size:12px;color:var(--dim)}
+.lyricNotes strong{max-width:100%;text-overflow:ellipsis;overflow:hidden;font-size:17px}
+.lyricNotes [aria-pressed=true],.syllableRow [aria-pressed=true]{color:var(--deep);background:var(--pale);border-color:var(--deep)}
+.lyricFeedback{font-weight:500;line-height:1.5}
+.lyricFeedback span{font-variant-numeric:tabular-nums}
+.lyricFeedback small{font-size:inherit}
+.verseForm .syllableRow button{padding:0 10px;font-size:13px;border:1px solid var(--line);border-radius:7px}

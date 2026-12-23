@@ -1,0 +1,21 @@
+[
+  {
+    "bars": [],
+    "code": "ly.assembly_named",
+    "count": 1,
+    "details": [
+      "drumStaffA"
+    ]
+  },
+  {
+    "bars": [
+      "1",
+      "2"
+    ],
+    "code": "ly.barified",
+    "count": 2,
+    "details": [
+      "drumStaffA"
+    ]
+  }
+]

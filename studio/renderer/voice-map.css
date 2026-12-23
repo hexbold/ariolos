@@ -1,0 +1,31 @@
+dialog.voiceMapDialog{width:508px}
+.settingsForm.voiceMapForm{gap:12px;grid-template-columns:minmax(0,1fr)}
+.voiceMapRoute,.voiceMapPair,.voiceMapOptions{
+  display:grid;align-items:center;grid-template-columns:minmax(0,1fr) 42px minmax(0,1fr);
+  padding-inline:12px;font-variant-numeric:tabular-nums
+}
+.voiceMapRoute{border-radius:10px;padding-block:9px;color:var(--deep);background:var(--pale)}
+.voiceMapRoute .label{display:block;color:inherit;font-size:10px;margin-bottom:1px}
+.voiceMapRoute strong{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.voiceMapArrow{display:grid;place-items:center;color:var(--deep)}
+.voiceMapOptions{grid-template-columns:minmax(0,1fr) 36%;gap:10px}
+.voiceMapForm label{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;cursor:pointer;min-height:32px}
+.voiceMapForm input{flex:none;accent-color:var(--deep);width:16px;height:16px;cursor:inherit;margin:0}
+.voiceMapForm select{min-width:0;height:34px;background:var(--bg);padding-inline:7px;border:1px solid var(--line);font-size:14px}
+.voiceMapForm select:disabled,.voiceMapForm label:has(input:disabled){cursor:default;color:var(--dim)}
+.voiceMapForm select:disabled{background:var(--soft)}
+.voiceMapPairs{border:1px solid var(--line);border-radius:10px}
+.voiceMapPair{padding-block:6px}
+.voiceMapPair+.voiceMapPair{border-top:1px solid var(--line)}
+.voiceMapPair label{display:grid;grid-template-columns:auto 1fr;row-gap:0}
+.voiceMapPair label small{grid-column:2;font-size:12px}
+.voiceMapPair:has(select:disabled) .voiceMapArrow{visibility:hidden}
+.voiceMapPair.invalid select{border-color:var(--red)}
+.voiceMapPair.invalid .voiceMapArrow{color:var(--red)}
+.voiceMapHint{margin-inline:2px}
+.voiceMapForm .settingControls{padding-top:10px}
+@media(max-height:650px){
+  .voiceMapDialog #dialogBody{padding-bottom:14px}
+  .settingsForm.voiceMapForm{gap:8px}
+  .voiceMapPair{padding-block:4px}
+}
